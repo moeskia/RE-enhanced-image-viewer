@@ -26,10 +26,10 @@
     return el('p', { className: 'description-text', text });
   }
 
-  function browserDemo(imageClass, imageStyle) {
+  function browserDemo(imageClass, imageStyle, src = 'images/tutorial.jpg') {
     const image = el('img', {
       className: imageClass ? 'browser-window-image ' + imageClass : 'browser-window-image',
-      attrs: { src: 'images/tutorial.jpg' },
+      attrs: { src },
       style: imageStyle,
     });
     return el('div', { className: 'browser' }, [
@@ -42,14 +42,8 @@
     return el('img', { className: 'icon', attrs: { src } });
   }
 
-  function buttonPrevious(onClick) {
-    const node = el('button', { className: 'button-previous', text: '上一步' });
-    node.addEventListener('click', onClick);
-    return node;
-  }
-
-  function buttonNext(onClick) {
-    const node = el('button', { className: 'button-next', text: '下一步' });
+  function button(className, text, onClick) {
+    const node = el('button', { className, text });
     node.addEventListener('click', onClick);
     return node;
   }
@@ -65,59 +59,49 @@
   const STEPS = [
     () => ({
       description: [paragraph('感谢您安装 Enhanced Image Viewer！'), paragraph('Enhanced Image Viewer 替换了内置的图片查看器。这个简短的教程将指导您使用此扩展。')],
-      buttons: [buttonNext(() => go(1))],
+      buttons: [button('button-next', '下一步', () => go(1))],
     }),
     () => ({
       description: [paragraph('滚动鼠标滚轮可以放大和缩小图片。图片会朝着光标位置进行缩放。')],
       browser: browserDemo('zoom'),
       icons: [icon('images/scroll.png')],
-      buttons: [buttonPrevious(() => go(0)), buttonNext(() => go(2))],
+      buttons: [button('button-previous', '上一步', () => go(0)), button('button-next', '下一步', () => go(2))],
     }),
     () => ({
       description: [paragraph('放大时，按住鼠标左键并移动鼠标可以平移图片。')],
       browser: browserDemo('pan'),
       icons: [icon('images/left-click-move.png')],
-      buttons: [buttonPrevious(() => go(1)), buttonNext(() => go(3))],
+      buttons: [button('button-previous', '上一步', () => go(1)), button('button-next', '下一步', () => go(3))],
     }),
     () => ({
       description: [paragraph('放大时，按住 Ctrl 键并滚动鼠标滚轮可以垂直滚动图片。')],
       browser: browserDemo('scroll-vertically'),
       icons: [icon('images/ctrl.png'), icon('images/scroll.png')],
-      buttons: [buttonPrevious(() => go(2)), buttonNext(() => go(4))],
+      buttons: [button('button-previous', '上一步', () => go(2)), button('button-next', '下一步', () => go(4))],
     }),
     () => ({
       description: [paragraph('放大时，按住 Shift 键并滚动鼠标滚轮可以水平滚动图片。')],
       browser: browserDemo('scroll-horizontally'),
       icons: [icon('images/shift.png'), icon('images/scroll.png')],
-      buttons: [buttonPrevious(() => go(3)), buttonNext(() => go(5))],
+      buttons: [button('button-previous', '上一步', () => go(3)), button('button-next', '下一步', () => go(5))],
     }),
     () => ({
       description: [paragraph('点击图片可以重置缩放级别。缩放重置会在填充窗口和图片实际大小之间切换。')],
       browser: browserDemo('reset-zoom'),
       icons: [icon('images/left-click.png')],
-      buttons: [buttonPrevious(() => go(4)), buttonNext(() => go(6))],
+      buttons: [button('button-previous', '上一步', () => go(4)), button('button-next', '下一步', () => go(6))],
     }),
     () => ({
       description: [paragraph('按住 Alt 键并滚动鼠标滚轮可以旋转图片。')],
       browser: browserDemo('rotate'),
       icons: [icon('images/alt.png'), icon('images/scroll.png')],
-      buttons: [buttonPrevious(() => go(5)), buttonNext(() => go(7))],
+      buttons: [button('button-previous', '上一步', () => go(5)), button('button-next', '下一步', () => go(7))],
     }),
     () => ({
       description: [paragraph('您可以在设置页面自定义刚才学到的控制方式。'), paragraph('Enhanced Image Viewer 教程到此结束。完成后您可以关闭此标签页。')],
-      browser: (() => {
-        const image = el('img', {
-          className: 'browser-window-image',
-          attrs: { src: 'images/options.png' },
-          style: 'width: 100%; height: auto;',
-        });
-        return el('div', { className: 'browser' }, [
-          el('img', { className: 'browser-bar', attrs: { src: 'images/chrome-window-transparent.png' } }),
-          el('div', { className: 'browser-window' }, [image]),
-        ]);
-      })(),
+      browser: browserDemo('', 'width: 100%; height: auto;', 'images/options.png'),
       icons: [icon('images/settings.png')],
-      buttons: [buttonPrevious(() => go(6)), buttonSettings()],
+      buttons: [button('button-previous', '上一步', () => go(6)), buttonSettings()],
     }),
   ];
 
@@ -138,7 +122,7 @@
   }
 
   function go(step) {
-    currentStep = Math.max(0, Math.min(STEPS.length - 1, step));
+    currentStep = step;
     render();
   }
 
@@ -150,9 +134,6 @@
     render();
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', start, { once: true });
-  } else {
-    start();
-  }
+  // Deferred script: the DOM is already parsed when this runs.
+  start();
 })();

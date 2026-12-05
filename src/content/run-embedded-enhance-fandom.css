@@ -12,18 +12,12 @@
   max-height: unset !important;
 }
 
-.LightboxHeader {
-  opacity: 0 !important;
-  transition: 0.1s linear !important;
-}
-.LightboxHeader:hover {
-  opacity: unset !important;
-}
-
+.LightboxHeader,
 .LightboxCarousel {
   opacity: 0 !important;
   transition: 0.1s linear !important;
 }
+.LightboxHeader:hover,
 .LightboxCarousel:hover {
   opacity: unset !important;
 }

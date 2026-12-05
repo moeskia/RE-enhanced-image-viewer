@@ -38,34 +38,10 @@ function getSettings() {
     chrome.storage.sync.get(DEFAULT_SETTINGS, (items) => {
       if (chrome.runtime.lastError) {
         console.error('Error getting data from storage', chrome.runtime.lastError.message);
-        resolve({ ...DEFAULT_SETTINGS });
+        resolve(DEFAULT_SETTINGS);
         return;
       }
-      resolve({ ...DEFAULT_SETTINGS, ...items });
-    });
-  });
-}
-
-function createMenuItem(options) {
-  return new Promise((resolve, reject) => {
-    chrome.contextMenus.create(options, () => {
-      if (chrome.runtime.lastError) {
-        reject(new Error(chrome.runtime.lastError.message));
-        return;
-      }
-      resolve();
-    });
-  });
-}
-
-function removeAllMenuItems() {
-  return new Promise((resolve, reject) => {
-    chrome.contextMenus.removeAll(() => {
-      if (chrome.runtime.lastError) {
-        reject(new Error(chrome.runtime.lastError.message));
-        return;
-      }
-      resolve();
+      resolve(items);
     });
   });
 }
@@ -97,76 +73,26 @@ function isBrowserInternalUrl(url) {
 /* Context menus                                                       */
 /* ------------------------------------------------------------------ */
 
-async function createViewInCurrentTabMenuItem() {
-  try {
-    await removeViewInCurrentTabMenuItem();
-  } catch (error) {
-    /* not created yet */
-  }
-  return createMenuItem({
-    id: MENU_ITEM_VIEW_IN_CURRENT_TAB,
-    title: '在当前标签页查看图片',
-    contexts: ['image'],
-  });
-}
-
-async function createOpenInCurrentTabMenuItem() {
-  try {
-    await removeOpenInCurrentTabMenuItem();
-  } catch (error) {
-    /* not created yet */
-  }
-  return createMenuItem({
-    id: MENU_ITEM_OPEN_IN_CURRENT_TAB,
-    title: '在当前标签页打开图片',
-    contexts: ['image'],
-  });
-}
-
-async function removeViewInCurrentTabMenuItem() {
-  return api((done) => chrome.contextMenus.remove(MENU_ITEM_VIEW_IN_CURRENT_TAB, done));
-}
-
-async function removeOpenInCurrentTabMenuItem() {
-  return api((done) => chrome.contextMenus.remove(MENU_ITEM_OPEN_IN_CURRENT_TAB, done));
-}
+const MENU_TITLES = {
+  [MENU_ITEM_VIEW_IN_CURRENT_TAB]: '在当前标签页查看图片',
+  [MENU_ITEM_OPEN_IN_CURRENT_TAB]: '在当前标签页打开图片',
+};
 
 async function createContextMenus() {
   const settings = await getSettings();
   try {
-    await removeAllMenuItems();
-    if (settings.viewInCurrentTabShown) await createViewInCurrentTabMenuItem();
-    if (settings.openInCurrentTabShown) await createOpenInCurrentTabMenuItem();
+    await api((done) => chrome.contextMenus.removeAll(done));
+    for (const id of Object.keys(MENU_TITLES)) {
+      if (!settings[id + 'Shown']) continue;
+      await api((done) => chrome.contextMenus.create({ id, title: MENU_TITLES[id], contexts: ['image'] }, done));
+    }
   } catch (error) {
     console.error('Error creating context menu items', error.message);
   }
 }
 
-/* The options page manipulates the two menu items directly when the
- * corresponding toggles change, so it needs the same primitives. */
-
-chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
-  if (!request || typeof request !== 'object') return false;
-
-  if (request.viewInCurrentTab === true || request.viewInCurrentTab === false) {
-    const action = request.viewInCurrentTab
-      ? createViewInCurrentTabMenuItem()
-      : removeViewInCurrentTabMenuItem();
-    action.catch(logError('Error updating view in current tab menu item'));
-    sendResponse(true);
-    return false;
-  }
-
-  if (request.openInCurrentTab === true || request.openInCurrentTab === false) {
-    const action = request.openInCurrentTab
-      ? createOpenInCurrentTabMenuItem()
-      : removeOpenInCurrentTabMenuItem();
-    action.catch(logError('Error updating open in current tab menu item'));
-    sendResponse(true);
-    return false;
-  }
-
-  return false;
+chrome.storage.onChanged.addListener((changes, area) => {
+  if (area === 'sync' && Object.keys(MENU_TITLES).some((id) => changes[id + 'Shown'])) createContextMenus();
 });
 
 /* ------------------------------------------------------------------ */
@@ -174,18 +100,8 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
 /* ------------------------------------------------------------------ */
 
 function openImageInCurrentTab(tabId, srcUrl) {
-  const isDataOrBlob = srcUrl.startsWith('data:image') || srcUrl.startsWith('blob:');
-  const url = isDataOrBlob
-    ? chrome.runtime.getURL(VIEWER_PAGE) + '?image-url=' + encodeURIComponent(srcUrl)
-    : srcUrl;
-  chrome.tabs.update(tabId, { url }, () => {
-    if (chrome.runtime.lastError) {
-      console.error(
-        'Error updating tab url to data/blob image enhancement page url | Data/blob url: ' + srcUrl,
-        chrome.runtime.lastError.message
-      );
-    }
-  });
+  if (srcUrl.startsWith('data:image') || srcUrl.startsWith('blob:')) openViewerForBlobOrDataUrl(tabId, srcUrl);
+  else updateTabUrl(tabId, srcUrl, 'Error opening image in current tab');
 }
 
 function viewImageInCurrentTab(tabId, srcUrl, retried) {
@@ -252,14 +168,11 @@ function openOptionsPage() {
 
 function openViewerForBlobOrDataUrl(tabId, url) {
   if (!url) return;
-  chrome.tabs.update(tabId, { url: chrome.runtime.getURL(VIEWER_PAGE) + '?image-url=' + encodeURIComponent(url) }, () => {
-    if (chrome.runtime.lastError) {
-      console.error(
-        'Error updating tab url to data/blob image enhancement page url | Data/blob url: ' + url,
-        chrome.runtime.lastError.message
-      );
-    }
-  });
+  updateTabUrl(
+    tabId,
+    chrome.runtime.getURL(VIEWER_PAGE) + '?image-url=' + encodeURIComponent(url),
+    'Error updating tab url to data/blob image enhancement page url'
+  );
 }
 
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
@@ -286,7 +199,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     hasTransparentPixels(src, width, height)
       .then((transparent) => sendResponse({ transparent }))
       .catch((error) => {
-        console.error('Error checking image transparency | Url: ' + src, error && error.message ? error.message : error);
+        logError('Error checking image transparency | Url: ' + src)(error);
         sendResponse({ transparent: false });
       });
     return true;
@@ -318,8 +231,7 @@ async function hasTransparentPixels(src, width, height) {
 
 const GOOGLE_PHOTOS_REGEX = /photos\.fife\.usercontent\.google\.com\/pw\/([A-Za-z0-9_-]+)/;
 const GOOGLE_DRIVE_REGEX = /lh3\.googleusercontent\.com\/drive-storage\/([A-Za-z0-9_-]+)/;
-const BILIBILI_IMAGE_REGEX = /^(https:\/\/i\d+\.hdslb\.com\/[^@]+)@/;
-const BILIBILI_STATIC_REGEX = /^(https:\/\/pic\.bstarstatic\.com\/[^@]+)@/;
+const BILIBILI_REGEX = /^(https:\/\/(?:i\d+\.hdslb\.com|pic\.bstarstatic\.com)\/[^@]+)@/;
 
 function updateTabUrl(tabId, url, errorMessage) {
   chrome.tabs.update(tabId, { url }, () => {
@@ -351,16 +263,8 @@ chrome.webNavigation.onBeforeNavigate.addListener((details) => {
     return;
   }
 
-  const bilibiliImage = url.match(BILIBILI_IMAGE_REGEX);
-  if (bilibiliImage && bilibiliImage.length === 2) {
-    updateTabUrl(details.tabId, bilibiliImage[1], 'Error redirecting Bilibili image url to its full-sized url');
-    return;
-  }
-
-  const bilibiliStatic = url.match(BILIBILI_STATIC_REGEX);
-  if (bilibiliStatic && bilibiliStatic.length === 2) {
-    updateTabUrl(details.tabId, bilibiliStatic[1], 'Error redirecting Bilibili image url to its full-sized url');
-  }
+  const bilibili = url.match(BILIBILI_REGEX);
+  if (bilibili) updateTabUrl(details.tabId, bilibili[1], 'Error redirecting Bilibili image url to its full-sized url');
 }, {
   // Without a filter every navigation in every tab wakes the service worker.
   url: [
@@ -387,9 +291,7 @@ chrome.webNavigation.onCommitted.addListener((details) => {
           openViewerForBlobOrDataUrl(details.tabId, url);
         }
       })
-      .catch((error) => {
-        console.error('Error fetching blob url', error && error.message ? error.message : error);
-      });
+      .catch(logError('Error fetching blob url'));
     return;
   }
 
@@ -432,7 +334,7 @@ chrome.webNavigation.onHistoryStateUpdated.addListener((details) => {
   if (details.frameId !== 0) return;
   if (isBrowserInternalUrl(details.url)) return;
 
-  chrome.tabs.sendMessage(details.tabId, { historyStateUpdated: { wut: true } }, () => {
+  chrome.tabs.sendMessage(details.tabId, { historyStateUpdated: true }, () => {
     if (!chrome.runtime.lastError) return;
     const text = chrome.runtime.lastError.message || '';
 
@@ -463,17 +365,7 @@ function injectIntoAllTabs() {
       for (const tab of tabs) {
         if (tab.id === undefined) continue;
         if (isBrowserInternalUrl(tab.url)) continue;
-        chrome.scripting.executeScript(
-          { target: { tabId: tab.id }, files: ['src/defaults.js', CONTENT_SCRIPT] },
-          () => {
-            if (chrome.runtime.lastError) {
-              console.error(
-                'Error injecting script after installation | Tab url: ' + tab.url,
-                chrome.runtime.lastError.message
-              );
-            }
-          }
-        );
+        injectContentScript(tab.id);
       }
     });
   }, TURBO_INJECTION_DELAY);

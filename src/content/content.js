@@ -45,9 +45,9 @@
   const BLUR_STYLE_ID = 'eiv-blur-style';
 
   const BLUR_STYLE = `
-                <style id="eiv-blur-style">
-                .eiv-blurred-bg { position: relative; overflow: hidden; }
-                .eiv-blurred-bg::before {
+                <style id="${BLUR_STYLE_ID}">
+                .${BLURRED_CLASS} { position: relative; overflow: hidden; }
+                .${BLURRED_CLASS}::before {
                     content: '';
                     position: absolute;
                     inset: -100px;
@@ -59,20 +59,14 @@
   const CHECKERED_IMAGE = 'repeating-conic-gradient(#808080 0 25%, #fff 0 50%)';
   const CHECKER_SIZE = 20;
 
-  const OVERLAY_BACKGROUND = 'rgb(0 0 0 / 85%)';
-
   const OVERLAY_STYLE =
-    '\n        width: 100vw;\n        height: 100vh;\n        position: fixed;\n        top: 0;\n' +
-    '        left: 0;\n        overflow: hidden;\n        background: ' + OVERLAY_BACKGROUND + ';\n' +
-    '        z-index: 1000000;\n    ';
+    'width: 100vw; height: 100vh; position: fixed; top: 0; left: 0; overflow: hidden; ' +
+    'background: rgb(0 0 0 / 85%); z-index: 1000000;';
 
   const CLOSE_BUTTON_STYLE =
-    '\n        width: 30px;\n        height: 30px;\n        border: 0;\n        border-radius: 7px;\n' +
-    '        background: hsl(0 0% 30% / 1);\n        color: white;\n        font-size: 20px;\n' +
-    '        font-weight: 400;\n        font-family: system-ui, sans-serif;\n        line-height: 1;\n' +
-    '        padding: 0 0 3px;\n        display: flex;\n' +
-    '        align-items: center;\n        justify-content: center;\n        position: fixed;\n' +
-    '        top: 20px;\n        right: 20px;\n        cursor: pointer;\n    ';
+    'width: 30px; height: 30px; border: 0; border-radius: 7px; background: hsl(0 0% 30% / 1); color: white; ' +
+    'font-size: 20px; font-weight: 400; font-family: system-ui, sans-serif; line-height: 1; padding: 0 0 3px; ' +
+    'display: flex; align-items: center; justify-content: center; position: fixed; top: 20px; right: 20px; cursor: pointer;';
 
   // transition: none overrides site CSS that would animate every transform write during panning.
   // The box resets stop site `img` rules from resizing the image away from the intrinsic size the
@@ -82,22 +76,12 @@
     'width: auto; height: auto; min-width: 0; min-height: 0; max-width: none; max-height: none; ' +
     'top: 0; left: 0; transform-origin: 50% 50%; position: absolute; transition: none !important;';
   const EMBEDDED_IMAGE_STYLE = 'margin: 0; max-width: unset; position: absolute; transition: none !important;';
-  const EMBEDDED_IMAGE_STYLE_MAX =
-    'margin: 0; max-width: unset; max-height: unset; position: absolute; transition: none !important;';
-
-  const EMBEDDED_BOX_100VW =
-    'width: 100vw; height: 100vh; position: absolute; color-scheme: light dark; ' +
-    'overflow: hidden; background: transparent;';
-  const EMBEDDED_BOX_100VW_TOP =
-    'width: 100vw; height: 100vh; position: absolute; top: 0; color-scheme: light dark; ' +
-    'overflow: hidden; background: transparent;';
-  const EMBEDDED_BOX_100 =
-    'width: 100%; height: 100%; position: absolute; color-scheme: light dark; ' +
-    'overflow: hidden; background: transparent;';
+  const EMBEDDED_IMAGE_STYLE_MAX = EMBEDDED_IMAGE_STYLE + ' max-height: unset;';
+  // Each site prepends the box size.
+  const EMBEDDED_BOX_STYLE = 'position: absolute; color-scheme: light dark; overflow: hidden; background: transparent;';
 
   const IMAGE_PAGE_CONTAINER_STYLE =
-    '\n            width: 100vw;\n            height: 100vh;\n            position: relative;\n' +
-    '            color-scheme: light dark;\n            overflow: hidden;';
+    'width: 100vw; height: 100vh; position: relative; color-scheme: light dark; overflow: hidden;';
 
   const isSiteEnabled = (value) => value === 'enabled';
 
@@ -108,18 +92,7 @@
   /* Storage                                                          */
   /* ================================================================ */
 
-  function getSettings() {
-    return new Promise((resolve) => {
-      chrome.storage.sync.get(DEFAULT_SETTINGS, (items) => {
-        if (chrome.runtime.lastError) {
-          console.error('Error getting data from storage', chrome.runtime.lastError.message);
-          resolve({ ...DEFAULT_SETTINGS });
-          return;
-        }
-        resolve({ ...DEFAULT_SETTINGS, ...items });
-      });
-    });
-  }
+  const getSettings = () => getStored(DEFAULT_SETTINGS);
 
   function getStored(defaults) {
     return new Promise((resolve) => {
@@ -129,7 +102,7 @@
           resolve({ ...defaults });
           return;
         }
-        resolve({ ...defaults, ...items });
+        resolve(items);
       });
     });
   }
@@ -146,15 +119,17 @@
   }
 
   function sendMessage(message, errorMessage) {
-    try {
-      chrome.runtime.sendMessage(message, () => {
-        if (chrome.runtime.lastError && errorMessage) {
-          console.error(errorMessage, chrome.runtime.lastError.message);
-        }
-      });
-    } catch (error) {
-      if (errorMessage) console.error(errorMessage, error && error.message ? error.message : error);
-    }
+    return new Promise((resolve) => {
+      try {
+        chrome.runtime.sendMessage(message, (response) => {
+          if (chrome.runtime.lastError && errorMessage) console.error(errorMessage, chrome.runtime.lastError.message);
+          resolve(response);
+        });
+      } catch (error) {
+        if (errorMessage) console.error(errorMessage, error && error.message ? error.message : error);
+        resolve();
+      }
+    });
   }
 
   /* ================================================================ */
@@ -174,14 +149,6 @@
 
   const queryAll = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const queryOne = (selector, root = document) => root.querySelector(selector);
-
-  function addClass(node, className) {
-    if (node) node.classList.add(className);
-  }
-
-  function removeClass(node, className) {
-    if (node) node.classList.remove(className);
-  }
 
   function clickAll(selector) {
     for (const node of queryAll(selector)) node.click();
@@ -251,33 +218,28 @@
   function showNotification(messages, buttons) {
     const container = createElement('div', {
       style:
-        '\n        background: #8A0638;\n        color: white;\n        font-family: system-ui, sans-serif;\n' +
-        '        font-size: 16px;\n        position: fixed;\n        bottom: 20px;\n        left: 20px;\n' +
-        '        padding: 20px;\n        border-radius: 5px;\n        z-index: 1000001;\n' +
-        '        direction: ltr;\n    ',
+        'background: #8A0638; color: white; font-family: system-ui, sans-serif; font-size: 16px; position: fixed; ' +
+        'bottom: 20px; left: 20px; padding: 20px; border-radius: 5px; z-index: 1000001; direction: ltr;',
     });
 
     const close = () => container.remove();
 
     for (const text of messages) {
       container.appendChild(
-        createElement('p', { text, style: '\n            font: inherit;\n            margin: 0 0 20px 0;\n        ' })
+        createElement('p', { text, style: 'font: inherit; margin: 0 0 20px 0;' })
       );
     }
 
     const row = createElement('div', {
-      style: '\n        display: flex;\n        flex-direction: row;\n        justify-content: end;\n        gap: 20px;\n    ',
+      style: 'display: flex; flex-direction: row; justify-content: end; gap: 20px;',
     });
 
     for (const { buttonText, buttonCallback } of buttons) {
       const button = createElement('button', {
         text: buttonText,
         style:
-          '\n            border-radius: 5px;\n            border: 0;\n            padding: 10px 10px;\n' +
-          '            background: #510925;\n            color: white;\n' +
-          '            font-family: system-ui, sans-serif;\n            font-size: 16px;\n' +
-          '            font-weight: 400;\n            line-height: 1;\n            height: unset;\n' +
-          '            cursor: pointer;\n        ',
+          'border-radius: 5px; border: 0; padding: 10px 10px; background: #510925; color: white; ' +
+          'font-family: system-ui, sans-serif; font-size: 16px; font-weight: 400; line-height: 1; height: unset; cursor: pointer;',
       });
       button.addEventListener('click', () => {
         close();
@@ -309,7 +271,7 @@
     if (stored[storageKey]) return;
 
     showNotification([`Enhanced Image Viewer 也改进了 ${siteName}！`], [
-      { buttonText: '关闭', buttonCallback: () => {} },
+      { buttonText: '关闭' },
       {
         buttonText: '打开设置',
         buttonCallback: () => sendMessage({ openOptionsPage: true }, 'Error sending openOptionsPage message to background'),
@@ -398,11 +360,23 @@
     return background;
   }
 
+  let pendingImagesEnhanced = 0;
+  let reviewCountTimer = 0;
+
+  // Batched: a gallery mounts many viewers at once, and every sync write costs quota.
+  function countEnhancedImage() {
+    pendingImagesEnhanced += 1;
+    if (!reviewCountTimer) reviewCountTimer = setTimeout(maybeShowReviewModal, 1000);
+  }
+
   async function maybeShowReviewModal() {
+    const count = pendingImagesEnhanced;
+    pendingImagesEnhanced = 0;
+    reviewCountTimer = 0;
     const stored = await getStored({ imagesEnhanced: 0, reviewModalShown: false });
     // The counter is only read here; once the modal was shown, stop spending sync write quota on it.
     if (stored.reviewModalShown === true) return;
-    const imagesEnhanced = (stored.imagesEnhanced | 0) + 1;
+    const imagesEnhanced = (stored.imagesEnhanced | 0) + count;
 
     if (imagesEnhanced >= REVIEW_MODAL_THRESHOLD) {
       injectStyleSheet('src/content/show-review-modal.css');
@@ -419,9 +393,6 @@
 
   function createViewer(container, image, options) {
     const state = {
-      container,
-      image,
-      options,
       intrinsicSize: { width: 0, height: 0 },
       adjustAfterResize: true,
       animationInProgress: null,
@@ -703,12 +674,12 @@
       const svg = isSvgSource(image.src);
       if (options.backgroundMode === 'blurredImage' && !svg) {
         container.style.background = 'url(' + image.src + ') center/cover';
-        addClass(container, BLURRED_CLASS);
+        container.classList.add(BLURRED_CLASS);
         ensureBlurStyle();
         return;
       }
       container.style.background = svg ? options.backgroundColorSvg : options.backgroundColor;
-      removeClass(container, BLURRED_CLASS);
+      container.classList.remove(BLURRED_CLASS);
     }
 
     // Limited to the image area; the container keeps its own background.
@@ -942,7 +913,7 @@
             buttonText: '不再显示',
             buttonCallback: () => setStored({ dragOutsideWindowNotificationDismissed: true }),
           },
-          { buttonText: '关闭', buttonCallback: () => {} },
+          { buttonText: '关闭' },
         ]);
       });
     }
@@ -1131,25 +1102,13 @@
       }
       if (!window.location.href.startsWith(extensionOrigin)) return;
 
-      const head = document.querySelector('head');
-      if (!head) return;
-
       let hostname = '';
       try {
         hostname = new URL(image.src, document.baseURI).hostname;
       } catch (error) {
         hostname = '';
       }
-      head.insertAdjacentHTML(
-        'beforeend',
-        '<title>' +
-          hostname +
-          ' (' +
-          state.intrinsicSize.width +
-          '\xD7' +
-          state.intrinsicSize.height +
-          ')</title>'
-      );
+      document.title = hostname + ' (' + state.intrinsicSize.width + '\xD7' + state.intrinsicSize.height + ')';
     }
 
     function observeImageMutations() {
@@ -1217,7 +1176,7 @@
 
       registerEvents();
 
-      maybeShowReviewModal();
+      countEnhancedImage();
     }
 
     initialize();
@@ -1273,16 +1232,10 @@
     }
 
     // Cross-origin pixels can't be read here; the service worker fetches them with host permissions.
-    return new Promise((resolve) => {
-      chrome.runtime.sendMessage({ checkImageTransparency: { src: image.src, ...size } }, (response) => {
-        if (chrome.runtime.lastError) {
-          console.error('Error sending checkImageTransparency message to background', chrome.runtime.lastError.message);
-          resolve(false);
-          return;
-        }
-        resolve(Boolean(response && response.transparent));
-      });
-    });
+    return sendMessage(
+      { checkImageTransparency: { src: image.src, ...size } },
+      'Error sending checkImageTransparency message to background'
+    ).then((response) => Boolean(response && response.transparent));
   }
 
   // SVGs keep their own background setting; JPEGs can't carry alpha.
@@ -1301,24 +1254,13 @@
   /* Overlay factory (full-screen viewer)                             */
   /* ================================================================ */
 
-  const overlayClosers = [];
-
-  function closeAllOverlays() {
-    while (overlayClosers.length) {
-      const close = overlayClosers.pop();
-      try {
-        close();
-      } catch (error) {
-        /* the overlay may already be gone */
-      }
-    }
-    removeAll('.' + OVERLAY_CLASS);
-  }
+  let closeOverlay = null;
 
   function openOverlay(source, settings) {
     const src = typeof source === 'string' ? source : source.src;
 
-    closeAllOverlays();
+    if (closeOverlay) closeOverlay();
+    removeAll('.' + OVERLAY_CLASS);
     const rootStyle = document.documentElement.style;
     // Longhands: the `overflow` shorthand reads as '' when only overflow-y is set inline.
     const previousOverflow = ['overflow-x', 'overflow-y'].map((name) => [
@@ -1353,8 +1295,7 @@
         closeKeyHandler = null;
       }
       if (viewer) viewer.destroy();
-      const index = overlayClosers.indexOf(close);
-      if (index >= 0) overlayClosers.splice(index, 1);
+      if (closeOverlay === close) closeOverlay = null;
     };
 
     // These capture listeners are registered before createViewer, so they run first. A press is a click
@@ -1397,7 +1338,7 @@
 
     viewer = createViewer(overlay, image, settings);
     showCheckeredIfTransparent(viewer, image);
-    overlayClosers.push(close);
+    closeOverlay = close;
     return close;
   }
 
@@ -1410,11 +1351,7 @@
       await new Promise((resolve) => document.addEventListener('DOMContentLoaded', resolve, { once: true }));
     }
 
-    let image = queryOne('img');
-    for (let attempt = 0; !image && attempt < 40; attempt += 1) {
-      await new Promise((resolve) => setTimeout(resolve, 50));
-      image = queryOne('img');
-    }
+    const image = queryOne('img');
     if (!image) {
       console.error('Error enhancing image on an image page', 'Expected an img element, but found none');
       return;
@@ -1435,26 +1372,23 @@
     showCheckeredIfTransparent(viewer, image);
   }
 
-  function enhanceViewerPage(settings) {
-    const image = document.getElementById('eiv-image');
-    if (!image) return;
-    const url = new URL(window.location.href);
-    const imageUrl = url.searchParams.get('image-url');
-    if (imageUrl) image.src = imageUrl;
-    enhanceImagePage(settings);
-  }
-
-  function enhanceTutorialPage(settings) {
-    if (!document.getElementById('eiv-image-tutorial')) return;
-    enhanceImagePage(settings);
-  }
-
   /* ================================================================ */
   /* Generic image-hosting sites (35 rows, source order)              */
   /* ================================================================ */
 
+  const clickedOnce = new WeakSet();
+
+  // Submit buttons: clicking again on every poll would resubmit the form.
+  function clickOnce(selector) {
+    for (const node of queryAll(selector)) {
+      if (clickedOnce.has(node)) continue;
+      clickedOnce.add(node);
+      node.click();
+    }
+  }
+
   function enhanceFirst(selector, settings, prepare) {
-    const image = queryOne(selector);
+    const image = queryOne(selector + ':not(.' + ORIGINAL_IMAGE_CLASS + ')');
     if (!image) return false;
     if (prepare && prepare(image) === false) return false;
     openOverlay(image, settings);
@@ -1467,14 +1401,14 @@
       run: (settings) => {
         clickAll('#continue a');
         clickAll('a[title="Continue to Imagebam.com..."]');
-        enhanceFirst('.main-image:not(.eiv-original-image)', settings);
+        enhanceFirst('.main-image', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://imagetwist.com/'),
       run: (settings) => {
         clickAll('.cnt');
-        enhanceFirst('a:not(.items) img.pic:not(.eiv-original-image)', settings);
+        enhanceFirst('a:not(.items) img.pic', settings);
       },
     },
     {
@@ -1482,25 +1416,25 @@
       run: (settings) => {
         clickAll('#continuetoimage input');
         clickAll('#continuebutton');
-        enhanceFirst('#container a img.centred:not(.eiv-original-image)', settings);
+        enhanceFirst('#container a img.centred', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://vipr.im/'),
       run: (settings) => {
         clickAll('.cnt');
-        enhanceFirst('#body a img.pic.img:not(.eiv-original-image)', settings);
+        enhanceFirst('#body a img.pic.img', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://photosex.biz/v.php'),
-      run: (settings) => enhanceFirst('#img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#img', settings),
     },
     {
       match: (url) => url.startsWith('https://pixhost.to/show/'),
       run: (settings) => {
         clickAll('#js a');
-        enhanceFirst('#image:not(.eiv-original-image)', settings);
+        enhanceFirst('#image', settings);
       },
     },
     {
@@ -1510,7 +1444,7 @@
         for (const node of queryAll('.row.collapsing-content')) node.style = 'display: unset;';
         const wrapper = queryOne('.main-image-wrapper');
         const src = wrapper && wrapper.getAttribute('data-src');
-        enhanceFirst('#overflow-wrapper img:not(.eiv-original-image)', settings, (image) => {
+        enhanceFirst('#overflow-wrapper img', settings, (image) => {
           if (src) image.src = src;
         });
       },
@@ -1519,46 +1453,46 @@
       match: (url) => url.startsWith('https://imgbox.com/'),
       run: (settings) => {
         clickAll('#full-page-redirect a');
-        enhanceFirst('#img:not(.eiv-original-image)', settings);
+        enhanceFirst('#img', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://fastpic.org/view/'),
-      run: (settings) => enhanceFirst('#imglink img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#imglink img', settings),
     },
     {
       match: (url) => url.startsWith('https://picstate.com/view/'),
-      run: (settings) => enhanceFirst('#image_container img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#image_container img', settings),
     },
     {
       match: (url) => url.startsWith('https://www.imagevenue.com/'),
-      run: (settings) => enhanceFirst('#main-image:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#main-image', settings),
     },
     {
       match: (url) => url.startsWith('https://imgcredit.xyz/image/') || url.startsWith('https://radikal.host/i/'),
-      run: (settings) => enhanceFirst('#image-viewer-container img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#image-viewer-container img', settings),
     },
     {
       match: (url) => url.startsWith('https://www.turboimagehost.com/p/'),
-      run: (settings) => enhanceFirst('#imageid:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#imageid', settings),
     },
     {
       match: (url) => url.startsWith('https://postimg.cc/'),
       run: (settings) =>
-        enhanceFirst('img.img-fluid:not(.eiv-original-image)', settings, (image) => {
+        enhanceFirst('img.img-fluid', settings, (image) => {
           const download = queryOne('#download');
           if (download) image.src = download.href;
         }),
     },
     {
       match: (url) => url.startsWith('https://depic.me/'),
-      run: (settings) => enhanceFirst('#pic:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#pic', settings),
     },
     {
       match: (url) => url.startsWith('https://fappic.com/') || url.startsWith('https://www.fappic.com/'),
       run: (settings) => {
         removeAll('#ifrm');
-        enhanceFirst('.pic:not(.eiv-original-image)', settings);
+        enhanceFirst('.pic', settings);
       },
     },
     {
@@ -1566,20 +1500,17 @@
         /^https:\/\/jpg\d+\.(su|cr)\/img\//.test(url) ||
         url.startsWith('https://imagewnine.net/image/') ||
         url.startsWith('https://ibb.co/'),
-      run: (settings) => enhanceFirst('#image-viewer-container img:not(.eiv-original-image)', settings, (image) => !image.src.includes('assets/loading.svg')),
+      run: (settings) => enhanceFirst('#image-viewer-container img', settings, (image) => !image.src.includes('assets/loading.svg')),
     },
     {
       match: (url) => url.startsWith('https://truepic.org/'),
-      run: (settings) => enhanceFirst('.show_image a img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('.show_image a img', settings),
     },
     {
       match: (url) => url.startsWith('https://imgbaron.com/'),
       run: (settings) => {
-        for (const input of queryAll('input[type="submit"][name="next"]')) {
-          input.click();
-          input.setAttribute('disabled', '');
-        }
-        enhanceFirst('.main-content-image img:not(.eiv-original-image)', settings, (image) => {
+        clickOnce('input[type="submit"][name="next"]');
+        enhanceFirst('.main-content-image img', settings, (image) => {
           image.style = '';
           const previous = image.previousElementSibling;
           if (previous && previous.tagName === 'SPAN') previous.remove();
@@ -1588,17 +1519,17 @@
     },
     {
       match: (url) => url.startsWith('https://www.imagepond.net/image/'),
-      run: (settings) => enhanceFirst('img.media:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('img.media', settings),
     },
     {
       match: (url) => url.startsWith('https://servimg.com/view/'),
-      run: (settings) => enhanceFirst('img.img-responsive:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('img.img-responsive', settings),
     },
     {
       match: (url) => url.startsWith('https://picshick.com/') || url.startsWith('https://picturelol.com/'),
       run: (settings) => {
         removeAll('#rang2');
-        enhanceFirst('img.pic.img:not(.eiv-original-image)', settings);
+        enhanceFirst('img.pic.img', settings);
       },
     },
     {
@@ -1618,85 +1549,71 @@
             input.click();
           }
         }
-        enhanceFirst('.picview:not(.eiv-original-image)', settings, (image) => {
+        enhanceFirst('.picview', settings, (image) => {
           image.removeAttribute('width');
           image.removeAttribute('height');
         });
       },
     },
     {
-      match: (url) => url.startsWith('https://imgtaxi.com/'),
+      match: (url) => url.startsWith('https://imgtaxi.com/') || url.startsWith('https://imgadult.com/'),
       run: (settings) => {
         clickAll('a.overlay_ad_link');
-        enhanceFirst('div.showcase img.centred:not(.eiv-original-image)', settings);
-        enhanceFirst('div.showcase img.centred_resized:not(.eiv-original-image)', settings);
+        enhanceFirst('div.showcase img.centred', settings);
+        enhanceFirst('div.showcase img.centred_resized', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://cyberdrop.me/f/'),
-      run: (settings) => enhanceFirst('#imageContainer img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#imageContainer img', settings),
     },
     {
       match: (url) => /^https:\/\/bunkr\..+\/f\//.test(url),
-      run: (settings) => enhanceFirst('img.w-full.h-full:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('img.w-full.h-full', settings),
     },
     {
       match: (url) => url.startsWith('https://fastpic.top/'),
       run: (settings) => {
-        for (const input of queryAll('input[type="submit"]')) {
-          input.click();
-          input.setAttribute('disabled', '');
-        }
-        enhanceFirst('img.boomer:not(.eiv-original-image)', settings);
+        clickOnce('input[type="submit"]');
+        enhanceFirst('img.boomer', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://imageshimage.com/'),
       run: (settings) => {
         removeAll('#rang2');
-        enhanceFirst('a img.pic:not(.eiv-original-image)', settings);
-      },
-    },
-    {
-      match: (url) => url.startsWith('https://imgadult.com/'),
-      run: (settings) => {
-        clickAll('a.overlay_ad_link');
-        enhanceFirst('div.showcase img.centred:not(.eiv-original-image)', settings);
-        enhanceFirst('div.showcase img.centred_resized:not(.eiv-original-image)', settings);
+        enhanceFirst('a img.pic', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://pixfap.com/image/'),
-      run: (settings) => enhanceFirst('#image-viewer img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('#image-viewer img', settings),
     },
     {
       match: (url) => url.startsWith('https://imgporn.to/'),
       run: (settings) => {
         removeAll('#overlay');
         clickAll('.download-timer a');
-        enhanceFirst('.image-preview:not(.eiv-original-image)', settings);
+        enhanceFirst('.image-preview', settings);
       },
     },
     {
       match: (url) => url.startsWith('https://www.boobieblog.com/'),
-      run: (settings) => enhanceFirst('body > img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('body > img', settings),
     },
     {
       match: (url) => url.startsWith('https://up2img.com/'),
-      run: (settings) => enhanceFirst('body > center > a > img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('body > center > a > img', settings),
     },
     {
       match: (url) => url.startsWith('https://imgtraffic.com/'),
-      run: (settings) => enhanceFirst('body center table a > img:not(.eiv-original-image)', settings),
+      run: (settings) => enhanceFirst('body center table a > img', settings),
     },
     {
       match: (url) => url.startsWith('https://pics4you.org/'),
       run: (settings) => {
-        for (const input of queryAll('input[type="submit"]:not(.eiv-continue-button)')) {
-          input.click();
-          input.classList.add('eiv-continue-button');
-        }
-        enhanceFirst('.main-content-image img:not(.eiv-original-image)', settings);
+        clickOnce('input[type="submit"]');
+        enhanceFirst('.main-content-image img', settings);
       },
     },
   ];
@@ -1705,9 +1622,8 @@
     {
       match: (url) => url.startsWith('https://danbooru.donmai.us/posts/'),
       setting: 'danbooruEmbeddedEnhance',
-      siteName:'Danbooru 图片',
-      notificationKey: 'danbooruNotificationDismissed',
-      selector: '#image:not(.eiv-original-image)',
+      siteName: 'Danbooru 图片',
+      selector: '#image',
       prepare: (image) => {
         const section = image.closest('section[data-file-url]');
         const src = section && section.getAttribute('data-file-url');
@@ -1717,9 +1633,8 @@
     {
       match: (url) => url.startsWith('https://gelbooru.com/'),
       setting: 'gelbooruEmbeddedEnhance',
-      siteName:'Gelbooru 图片',
-      notificationKey: 'gelbooruNotificationDismissed',
-      selector: '#image:not(.eiv-original-image)',
+      siteName: 'Gelbooru 图片',
+      selector: '#image',
       prepare: (image) => {
         let source = image.src.replace('sample_', '');
         source = source.replace(/\/\/samples\//g, '/images/');
@@ -1736,31 +1651,27 @@
     {
       match: (url) => url.startsWith('https://rule34.xxx/'),
       setting: 'rule34EmbeddedEnhance',
-      siteName:'Rule34 图片',
-      notificationKey: 'rule34NotificationDismissed',
-      selector: '#image:not(.eiv-original-image)',
+      siteName: 'Rule34 图片',
+      selector: '#image',
     },
     {
       match: (url) => url.startsWith('https://rule34hentai.net/post/view/'),
       setting: 'rule34HentaiEmbeddedEnhance',
-      siteName:'Rule34Hentai 图片',
-      notificationKey: 'rule34HentaiNotificationDismissed',
-      selector: '#main_image:not(.eiv-original-image)',
+      siteName: 'Rule34Hentai 图片',
+      selector: '#main_image',
     },
     {
       match: (url) => /^https:\/\/fapello\.com\/.+\/.+\//.test(url),
       setting: 'fapelloEmbeddedEnhance',
-      siteName:'Fapello 图片',
-      notificationKey: 'fapelloNotificationDismissed',
-      selector: 'a.uk-align-center > img:not(.eiv-original-image)',
+      siteName: 'Fapello 图片',
+      selector: 'a.uk-align-center > img',
     },
     {
       match: (url) => url.startsWith('https://www.imagefap.com/'),
       setting: 'imageFapEmbeddedEnhance',
-      siteName:'ImageFap 图片',
-      notificationKey: 'imageFapNotificationDismissed',
-      selector: '#slideshow img:not(.eiv-original-image)',
-      extra: () => {
+      siteName: 'ImageFap 图片',
+      selector: '#slideshow img',
+      prepare: () => {
         for (const thumb of queryAll('.gal_thumb._lazy:not(.eiv-original-image)')) {
           thumb.classList.add(ORIGINAL_IMAGE_CLASS);
           thumb.style = 'width: 150px; max-width: unset;';
@@ -1776,37 +1687,19 @@
     },
   ];
 
-  function runImageHostingEnhance(settings) {
-    const url = window.location.href;
-
-    for (const row of IMAGE_HOSTING_ROWS) {
-      if (!row.match(url)) continue;
-      if (!isSiteEnabled(settings.imageHostingEmbeddedEnhance)) return;
-      showWorksOnNotification('imageHostingNotificationDismissed', '图片托管网站');
-      row.run(settings);
-      return;
-    }
-
-    for (const site of NSFW_IMAGE_SITES) {
-      if (!site.match(url)) continue;
-      if (!isSiteEnabled(settings[site.setting])) return;
-      showWorksOnNotification(site.notificationKey, site.siteName);
-      const image = queryOne(site.selector);
-      if (!image) return;
-      if (site.prepare) site.prepare(image);
-      if (site.extra) site.extra();
-      openOverlay(image, settings);
-      return;
-    }
-  }
-
   /* ================================================================ */
   /* Embedded viewer registry                                         */
   /* ================================================================ */
 
   const embeddedViewers = [];
 
-  function mountEmbeddedViewer(box, image, settings) {
+  // `place` must attach the box to the page: createViewer measures it.
+  function mountEmbeddedViewer(place, src, boxStyle, imageStyle, settings) {
+    const image = createElement('img', { className: ORIGINAL_IMAGE_CLASS, style: imageStyle });
+    image.src = src;
+    const box = createElement('div', { className: EMBEDDED_CLASS, style: boxStyle + EMBEDDED_BOX_STYLE });
+    box.appendChild(image);
+    place(box);
     embeddedViewers.push({ box, viewer: createViewer(box, image, settings) });
   }
 
@@ -1827,14 +1720,7 @@
   let redditKeyHandler = null;
 
   function fixRedditSource(src) {
-    if (!src.startsWith('https://')) return src;
-    const rest = src.slice(8);
-    const slash = rest.indexOf('/');
-    if (slash < 0) return src;
-    const host = rest.slice(0, slash);
-    const after = rest.slice(slash);
-    if (host === 'preview.redd.it' || host.endsWith('.preview.redd.it')) return 'https://i.redd.it' + after;
-    return src;
+    return src.replace(/^https:\/\/(?:[^/]+\.)?preview\.redd\.it(?=\/)/, 'https://i.redd.it');
   }
 
   function enhanceRedditBanner(selector, property) {
@@ -1851,11 +1737,6 @@
 
   function runRedditEnhance(settings) {
     const url = window.location.href;
-    if (!isSiteEnabled(settings.redditEmbeddedEnhance)) return;
-
-    showWorksOnNotification('redditNotificationDismissed', 'Reddit 图片');
-    injectStyleSheet('src/content/run-embedded-enhance-reddit.css');
-
     const isMediaPage = url.startsWith('https://www.reddit.com/media') || url.startsWith('https://sh.reddit.com/media');
     if (isMediaPage) {
       addClassToAll('reddit-header-large', 'eiv-hidden-with-hover');
@@ -1866,12 +1747,8 @@
       const tracker = queryOne("faceplate-tracker[action='view'][noun='image']");
       const source = tracker && tracker.querySelector('img');
       if (source && !tracker.querySelector('.' + EMBEDDED_CLASS)) {
-        const image = createElement('img', { className: ORIGINAL_IMAGE_CLASS, style: EMBEDDED_IMAGE_STYLE });
-        image.src = source.src;
-        const box = createElement('div', { className: EMBEDDED_CLASS, style: EMBEDDED_BOX_100VW_TOP });
-        box.appendChild(image);
-        source.replaceWith(box);
-        mountEmbeddedViewer(box, image, settings);
+        const place = (box) => source.replaceWith(box);
+        mountEmbeddedViewer(place, source.src, 'width: 100vw; height: 100vh; top: 0; ', EMBEDDED_IMAGE_STYLE, settings);
       }
     }
 
@@ -1897,25 +1774,22 @@
       for (const source of queryAll('li figure > img', lightbox).concat(queryAll('zoomable-img > img', lightbox))) {
         if (source.classList.contains(ORIGINAL_IMAGE_CLASS)) continue;
         if (source.nextElementSibling && source.nextElementSibling.classList.contains(EMBEDDED_CLASS)) continue;
-        const lazy = source.getAttribute('data-lazy-src') || '';
-        const realSource = source.src === '' ? lazy : source.src;
-        const image = createElement('img', { className: ORIGINAL_IMAGE_CLASS, style: EMBEDDED_IMAGE_STYLE });
-        image.src = fixRedditSource(realSource);
-        const box = createElement('div', { className: EMBEDDED_CLASS + ' ' + REDDIT_LIGHTBOX_CLASS, style: EMBEDDED_BOX_100VW });
-        box.appendChild(image);
-        source.insertAdjacentElement('afterend', box);
-        mountEmbeddedViewer(box, image, settings);
+        const realSource = source.src === '' ? source.getAttribute('data-lazy-src') || '' : source.src;
+        const place = (box) => {
+          box.classList.add(REDDIT_LIGHTBOX_CLASS);
+          source.insertAdjacentElement('afterend', box);
+        };
+        mountEmbeddedViewer(place, fixRedditSource(realSource), 'width: 100vw; height: 100vh; ', EMBEDDED_IMAGE_STYLE, settings);
       }
-    } else {
-      // Only lightbox leftovers: the /media page viewer and its hidden originals must survive.
+    } else if (redditKeyHandler) {
+      // The lightbox just closed (the handler exists only while it is open). Only remove its leftovers:
+      // the /media page viewer and its hidden originals must survive.
       removeAll('.' + REDDIT_LIGHTBOX_CLASS);
       if (!isMediaPage) {
         for (const node of queryAll('.eiv-removed')) node.classList.remove('eiv-removed');
       }
-      if (redditKeyHandler) {
-        document.removeEventListener('keydown', redditKeyHandler, { capture: true });
-        redditKeyHandler = null;
-      }
+      document.removeEventListener('keydown', redditKeyHandler, { capture: true });
+      redditKeyHandler = null;
     }
 
     enhanceRedditBanner('.community-banner:not(.eiv-original-image)', '--original-banner');
@@ -1974,26 +1848,17 @@
   }
 
   function runInstagramEnhance(settings) {
-    if (!isSiteEnabled(settings.instagramEmbeddedEnhance)) return;
-
-    showWorksOnNotification('instagramNotificationDismissed', 'Instagram 图片');
-
     enhanceInstagramProfilePicture();
 
-    const primary = queryAll('img[alt][crossorigin][srcset]:not(.eiv-full-size-loaded)');
-    const thumbnails = new Set(queryAll('a img[alt][crossorigin][srcset]:not(.eiv-thumbnail)'));
-    for (const node of primary) node.classList.add('eiv-full-size-loaded');
-    for (const node of thumbnails) node.classList.add('eiv-thumbnail');
-
-    for (const source of primary) {
-      if (thumbnails.has(source)) continue;
+    for (const source of queryAll('img[alt][crossorigin][srcset]:not(.eiv-full-size-loaded)')) {
+      source.classList.add('eiv-full-size-loaded');
+      if (source.matches('a img')) continue;
       const clone = source.cloneNode(false);
       clone.srcset = '';
       source.replaceWith(clone);
     }
 
     for (const node of queryAll('img[alt][crossorigin]')) {
-      node.classList.add('eiv-right-click-unblocked');
       const parent = node.parentElement;
       const sibling = parent && parent.nextElementSibling;
       if (sibling && sibling.hasChildNodes()) sibling.remove();
@@ -2004,15 +1869,16 @@
   /* Pinterest                                                        */
   /* ================================================================ */
 
-  function probeImage(url) {
-    return fetch(url).then((response) => response.status === 200);
+  async function loadLargestPinterestImage(image) {
+    for (const candidate of [image.src.replace(/\d+x/, '/originals/'), image.src.replace(/\d+x/, '/1200x/')]) {
+      if ((await fetch(candidate)).status !== 200) continue;
+      image.src = candidate;
+      image.srcset = '';
+      return;
+    }
   }
 
   function runPinterestEnhance(settings) {
-    if (!isSiteEnabled(settings.pinterestEmbeddedEnhance)) return;
-
-    showWorksOnNotification('pinterestNotificationDismissed', 'Pinterest 图片');
-
     const avatar = queryOne("[data-test-id='gestalt-avatar-svg'] img:not(.eiv-full-size-loaded)");
     if (avatar) {
       avatar.classList.add('eiv-full-size-loaded');
@@ -2029,23 +1895,7 @@
 
     for (const image of targets) {
       image.classList.add('eiv-full-size-loaded');
-      const originals = image.src.replace(/\d+x/, '/originals/');
-      const fallback = image.src.replace(/\d+x/, '/1200x/');
-      probeImage(originals).then((ok) => {
-        if (ok) {
-          image.src = originals;
-          image.srcset = '';
-          image.classList.add('eiv-ready-to-enhance');
-          return;
-        }
-        probeImage(fallback).then((fallbackOk) => {
-          if (fallbackOk) {
-            image.src = fallback;
-            image.srcset = '';
-          }
-          image.classList.add('eiv-ready-to-enhance');
-        });
-      });
+      loadLargestPinterestImage(image);
     }
   }
 
@@ -2054,26 +1904,16 @@
   /* ================================================================ */
 
   function runFandomEnhance(settings) {
-    if (!isSiteEnabled(settings.fandomEmbeddedEnhance)) return;
-
-    showWorksOnNotification('fandomNotificationDismissed', 'Fandom 图片');
-
     // Only the first link can take effect: replaceWith detaches the image, so later replacements were no-ops.
     const link = queryOne('.see-full-size-link');
     const href = link && link.href;
     if (href) {
       for (const image of queryAll('.WikiaLightbox > .media > img:not(.eiv-original-image)')) {
         image.classList.add(ORIGINAL_IMAGE_CLASS);
-        const replacement = createElement('img', { style: EMBEDDED_IMAGE_STYLE_MAX });
-        replacement.src = href;
-        const box = createElement('div', { className: EMBEDDED_CLASS, style: EMBEDDED_BOX_100 });
-        box.appendChild(replacement);
-        image.replaceWith(box);
-        mountEmbeddedViewer(box, replacement, settings);
+        const place = (box) => image.replaceWith(box);
+        mountEmbeddedViewer(place, href, 'width: 100%; height: 100%; ', EMBEDDED_IMAGE_STYLE_MAX, settings);
       }
     }
-
-    injectStyleSheet('src/content/run-embedded-enhance-fandom.css');
   }
 
   /* ================================================================ */
@@ -2081,10 +1921,6 @@
   /* ================================================================ */
 
   function runPixivEnhance(settings) {
-    if (!isSiteEnabled(settings.pixivEmbeddedEnhance)) return;
-
-    showWorksOnNotification('pixivNotificationDismissed', 'Pixiv 图片');
-
     const images = queryAll('main section figure a img:not(.eiv-original-image)').concat(
       queryAll('div[dir] a img:not(.eiv-original-image)')
     );
@@ -2109,14 +1945,10 @@
   /* ================================================================ */
 
   function runXEnhance(settings) {
-    if (!isSiteEnabled(settings.xEmbeddedEnhance)) return;
-
-    showWorksOnNotification('xNotificationDismissed', 'X 图片');
-    injectStyleSheet('src/content/run-embedded-enhance-x.css');
-
-    const primary = queryAll("div[aria-label='Image'] img[alt='Image'][draggable='true']:not(.eiv-original-image)");
+    const primary = queryAll(
+      "div[aria-label='Image'] img[alt='Image'][draggable='true']:not(.eiv-original-image):not(a div[aria-label='Image'] img)"
+    );
     for (const source of primary) {
-      if (source.matches("a div[aria-label='Image'] img")) continue;
       source.classList.add(ORIGINAL_IMAGE_CLASS);
 
       let full = source.src;
@@ -2139,32 +1971,28 @@
         parent.parentElement.parentElement.classList.add('eiv-x-ancestor');
       }
 
-      const image = createElement('img', { style: EMBEDDED_IMAGE_STYLE_MAX });
-      image.src = full;
-      const box = createElement('div', { className: EMBEDDED_CLASS, style: EMBEDDED_BOX_100 });
-      box.appendChild(image);
-
-      box.addEventListener(
-        'click',
-        (event) => {
-          if (event.target === box) return;
-          const close = document.querySelector("button[aria-label='Close']");
-          if (close) close.click();
-        },
-        { capture: true }
-      );
-      box.addEventListener(
-        'mouseup',
-        (event) => {
-          if (event.target === box) return;
-          event.stopPropagation();
-          event.stopImmediatePropagation();
-        },
-        { capture: true }
-      );
-
-      source.replaceWith(box);
-      mountEmbeddedViewer(box, image, settings);
+      const place = (box) => {
+        box.addEventListener(
+          'click',
+          (event) => {
+            if (event.target === box) return;
+            const close = document.querySelector("button[aria-label='Close']");
+            if (close) close.click();
+          },
+          { capture: true }
+        );
+        box.addEventListener(
+          'mouseup',
+          (event) => {
+            if (event.target === box) return;
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+          },
+          { capture: true }
+        );
+        source.replaceWith(box);
+      };
+      mountEmbeddedViewer(place, full, 'width: 100%; height: 100%; ', EMBEDDED_IMAGE_STYLE_MAX, settings);
     }
   }
 
@@ -2173,18 +2001,12 @@
   /* ================================================================ */
 
   function runBilibiliEnhance(settings) {
-    if (!isSiteEnabled(settings.bilibiliEmbeddedEnhance)) return;
-
-    showWorksOnNotification('bilibiliNotificationDismissed', 'Bilibili 图片');
-
     for (const source of queryAll('img.pswp__img:not(.eiv-original-image)')) {
-      const image = createElement('img', { style: EMBEDDED_IMAGE_STYLE });
-      image.src = source.src;
-      const box = createElement('div', { className: EMBEDDED_CLASS, style: EMBEDDED_BOX_100VW });
-      box.appendChild(image);
-      source.parentElement.replaceWith(box);
-      box.addEventListener('pointerdown', (event) => event.stopPropagation(), { capture: true, passive: false });
-      mountEmbeddedViewer(box, image, settings);
+      const place = (box) => {
+        source.parentElement.replaceWith(box);
+        box.addEventListener('pointerdown', (event) => event.stopPropagation(), { capture: true, passive: false });
+      };
+      mountEmbeddedViewer(place, source.src, 'width: 100vw; height: 100vh; ', EMBEDDED_IMAGE_STYLE, settings);
     }
   }
 
@@ -2192,21 +2014,55 @@
   /* Boot                                                             */
   /* ================================================================ */
 
+  // The notification key is derived from `setting`; `css` is re-injected each tick in case the site removed it.
   const EMBEDDED_SITES = [
-    {
-      match: (url) => IMAGE_HOSTING_ROWS.some((row) => row.match(url)) || NSFW_IMAGE_SITES.some((site) => site.match(url)),
-      run: runImageHostingEnhance,
-    },
+    ...IMAGE_HOSTING_ROWS.map((row) => ({ ...row, setting: 'imageHostingEmbeddedEnhance', siteName: '图片托管网站' })),
+    ...NSFW_IMAGE_SITES.map((site) => ({ ...site, run: (settings) => enhanceFirst(site.selector, settings, site.prepare) })),
     {
       match: (url) => url.startsWith('https://www.reddit.com') || url.startsWith('https://sh.reddit.com'),
+      setting: 'redditEmbeddedEnhance',
+      siteName: 'Reddit 图片',
+      css: 'src/content/run-embedded-enhance-reddit.css',
       run: runRedditEnhance,
     },
-    { match: (url) => url.startsWith('https://www.instagram.com/'), run: runInstagramEnhance },
-    { match: (url) => url.startsWith('https://www.pinterest.com/'), run: runPinterestEnhance },
-    { match: (url) => /^https:\/\/.+.fandom\.com\//.test(url), run: runFandomEnhance },
-    { match: (url) => url.startsWith('https://www.pixiv.net/'), run: runPixivEnhance },
-    { match: (url) => url.startsWith('https://x.com/'), run: runXEnhance },
-    { match: (url) => url.startsWith('https://www.bilibili.com/'), run: runBilibiliEnhance },
+    {
+      match: (url) => url.startsWith('https://www.instagram.com/'),
+      setting: 'instagramEmbeddedEnhance',
+      siteName: 'Instagram 图片',
+      run: runInstagramEnhance,
+    },
+    {
+      match: (url) => url.startsWith('https://www.pinterest.com/'),
+      setting: 'pinterestEmbeddedEnhance',
+      siteName: 'Pinterest 图片',
+      run: runPinterestEnhance,
+    },
+    {
+      match: (url) => /^https:\/\/.+.fandom\.com\//.test(url),
+      setting: 'fandomEmbeddedEnhance',
+      siteName: 'Fandom 图片',
+      css: 'src/content/run-embedded-enhance-fandom.css',
+      run: runFandomEnhance,
+    },
+    {
+      match: (url) => url.startsWith('https://www.pixiv.net/'),
+      setting: 'pixivEmbeddedEnhance',
+      siteName: 'Pixiv 图片',
+      run: runPixivEnhance,
+    },
+    {
+      match: (url) => url.startsWith('https://x.com/'),
+      setting: 'xEmbeddedEnhance',
+      siteName: 'X 图片',
+      css: 'src/content/run-embedded-enhance-x.css',
+      run: runXEnhance,
+    },
+    {
+      match: (url) => url.startsWith('https://www.bilibili.com/'),
+      setting: 'bilibiliEmbeddedEnhance',
+      siteName: 'Bilibili 图片',
+      run: runBilibiliEnhance,
+    },
   ];
 
   let embeddedTimer = null;
@@ -2220,14 +2076,20 @@
     turboFrame = 0;
 
     const url = window.location.href;
-    const sites = EMBEDDED_SITES.filter((site) => site.match(url));
+    const sites = EMBEDDED_SITES.filter((site) => site.match(url) && isSiteEnabled(settings[site.setting]));
     if (!sites.length) return;
+    for (const site of sites) {
+      showWorksOnNotification(site.setting.replace('EmbeddedEnhance', 'NotificationDismissed'), site.siteName);
+    }
 
     const run = () => {
       if (embeddedPollingPaused || document.hidden) return;
       try {
         destroyDetachedViewers();
-        for (const site of sites) site.run(settings);
+        for (const site of sites) {
+          if (site.css) injectStyleSheet(site.css);
+          site.run(settings);
+        }
       } catch (error) {
         console.error('Uncaught error in content script', error && error.message ? error.message : error);
       }
@@ -2253,29 +2115,24 @@
   }
 
   async function boot() {
-    const settings = await getSettings();
-
-    if (document.contentType && document.contentType.startsWith('image/svg')) {
+    const type = document.contentType || '';
+    if (type.startsWith('image/svg')) {
       sendMessage({ enhanceSvgImage: true }, 'Error sending enhanceSvgImage message to background');
       return;
     }
 
-    if (document.contentType && document.contentType.startsWith('image')) {
+    // The extension pages load this script with `defer`, so their <img> already exists here.
+    const viewerImage = document.getElementById('eiv-image');
+    if (type.startsWith('image') || viewerImage || document.getElementById('eiv-image-tutorial')) {
+      const settings = await getSettings();
+      const imageUrl = viewerImage && new URL(window.location.href).searchParams.get('image-url');
+      if (imageUrl) viewerImage.src = imageUrl;
       enhanceImagePage(settings);
       return;
     }
 
-    if (document.getElementById('eiv-image')) {
-      enhanceViewerPage(settings);
-      return;
-    }
-
-    if (document.getElementById('eiv-image-tutorial')) {
-      enhanceTutorialPage(settings);
-      return;
-    }
-
-    startEmbeddedPolling(settings);
+    // Skip the storage read on the many pages no site row matches.
+    if (EMBEDDED_SITES.some((site) => site.match(window.location.href))) startEmbeddedPolling(await getSettings());
   }
 
   boot();

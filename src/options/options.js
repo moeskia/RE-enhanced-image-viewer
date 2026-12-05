@@ -41,14 +41,6 @@
     });
   }
 
-  function notifyBackground(patch) {
-    chrome.runtime.sendMessage(patch, () => {
-      if (chrome.runtime.lastError) {
-        /* The background worker may be asleep; the message still wakes it. */
-      }
-    });
-  }
-
   function checkboxRow(text, checked, onChange) {
     const input = el('input', { attrs: { type: 'checkbox' } });
     input.checked = checked;
@@ -167,7 +159,7 @@
     let hsv = rgbToHsv(hexToRgb(color));
 
     const popover = el('div', { className: 'alwan__popover-container' });
-    const picker = el('div', { className: 'alwan alwan--open' });
+    const picker = el('div', { className: 'alwan' });
     popover.appendChild(picker);
     document.body.appendChild(popover);
 
@@ -178,10 +170,6 @@
     const hueSlider = el('input', {
       className: 'alwan__slider alwan__hue',
       attrs: { type: 'range', min: '0', max: '360', 'aria-label': 'Change hue' },
-    });
-    const alphaSlider = el('input', {
-      className: 'alwan__slider alwan__alpha',
-      attrs: { type: 'range', min: '0', max: '1', step: '0.01', 'aria-label': 'Change opacity' },
     });
 
     const hexInput = el('input', { className: 'alwan__input' });
@@ -219,8 +207,6 @@
     function syncUi() {
       const rgb = hexToRgb(color);
       hsv = rgbToHsv(rgb);
-      picker.style.setProperty('--rgb', `${Math.round(rgb.r)},${Math.round(rgb.g)},${Math.round(rgb.b)}`);
-      picker.style.setProperty('--a', '1');
       picker.style.setProperty('--h', String(Math.round(hsv.h)));
       hueSlider.value = String(Math.round(hsv.h));
       cursor.style.left = hsv.s * 100 + '%';
@@ -239,10 +225,7 @@
     }
 
     function updateFromHsv() {
-      const rgb = hsvToRgb(hsv);
-      color = rgbToHex(rgb);
-      syncUi();
-      onColorChange(color);
+      setColor(rgbToHex(hsvToRgb(hsv)));
     }
 
     let dragging = false;
@@ -287,9 +270,7 @@
     hexInput.addEventListener('change', () => {
       const value = hexInput.value.startsWith('#') ? hexInput.value : '#' + hexInput.value;
       if (/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(value)) {
-        setColor(value.toLowerCase().length === 4
-          ? rgbToHex(hexToRgb(value))
-          : value.toLowerCase());
+        setColor(rgbToHex(hexToRgb(value)));
       } else {
         syncUi();
       }
@@ -297,18 +278,13 @@
 
     syncUi();
 
-    const api = {
+    return {
       element: picker,
       container: popover,
-      setColor,
       destroy() {
         popover.remove();
       },
-      getColor() {
-        return color;
-      },
     };
-    return api;
   }
 
   let openPicker = null;
@@ -338,14 +314,11 @@
         clearTimeout(saveTimer);
         saveTimer = setTimeout(() => onChange(next), 300);
       });
-      instance.container.style.display = 'block';
       // The container's transform makes it the containing block of the fixed picker, so offsets are relative to it.
       const rect = reference.getBoundingClientRect();
       const base = instance.container.getBoundingClientRect();
-      instance.element.style.position = 'fixed';
       instance.element.style.top = rect.bottom + 4 - base.top + 'px';
       instance.element.style.left = rect.left - base.left + 'px';
-      instance.element.style.zIndex = '999999';
       openPicker = { anchor: reference, picker: instance };
     });
 
@@ -438,13 +411,6 @@
     return formRow('图片位置', el('div', { className: 'position-picker' }, [grid, current]));
   }
 
-  function menuItemToggleRow(text, key, messageKey) {
-    return checkboxRow(text, settings[key], (checked) => {
-      save({ [key]: checked });
-      notifyBackground({ [messageKey]: checked });
-    });
-  }
-
   function enhanceImagesRow() {
     const sites = [
       ['Reddit', 'redditEmbeddedEnhance'],
@@ -455,8 +421,6 @@
       ['Fandom', 'fandomEmbeddedEnhance'],
       ['Bilibili', 'bilibiliEmbeddedEnhance'],
       ['图片托管网站', 'imageHostingEmbeddedEnhance'],
-    ];
-    const nsfwSites = [
       ['Danbooru', 'danbooruEmbeddedEnhance'],
       ['Gelbooru', 'gelbooruEmbeddedEnhance'],
       ['Rule 34', 'rule34EmbeddedEnhance'],
@@ -470,7 +434,7 @@
         save({ [key]: checked ? 'enabled' : 'disabled' })
       );
 
-    const grid = el('div', { className: 'check-grid cols-4' }, [...sites, ...nsfwSites].map(siteRow));
+    const grid = el('div', { className: 'check-grid cols-4' }, sites.map(siteRow));
 
     return formRow('增强以下网站的图片', grid);
   }
@@ -492,16 +456,16 @@
         positionRow(),
         enhanceImagesRow(),
       ]),
-      el('div', { className: 'check-grid cols-2 divided' }, [
-        menuItemToggleRow('显示"在当前标签页打开图片"右键菜单项', 'openInCurrentTabShown', 'openInCurrentTab'),
-        menuItemToggleRow('显示"在当前标签页查看图片"右键菜单项', 'viewInCurrentTabShown', 'viewInCurrentTab'),
-        checkboxRow('保持图片定位并在浏览器窗口内', settings.keepInsideViewport, (checked) =>
-          save({ keepInsideViewport: checked })
-        ),
-        checkboxRow('启用平滑动作动画', settings.enableSmoothActions, (checked) =>
-          save({ enableSmoothActions: checked })
-        ),
-      ]),
+      el(
+        'div',
+        { className: 'check-grid cols-2 divided' },
+        [
+          ['显示"在当前标签页打开图片"右键菜单项', 'openInCurrentTabShown'],
+          ['显示"在当前标签页查看图片"右键菜单项', 'viewInCurrentTabShown'],
+          ['保持图片定位并在浏览器窗口内', 'keepInsideViewport'],
+          ['启用平滑动作动画', 'enableSmoothActions'],
+        ].map(([text, key]) => checkboxRow(text, settings[key], (checked) => save({ [key]: checked })))
+      ),
     ];
   }
 
@@ -606,9 +570,6 @@
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', start, { once: true });
-  } else {
-    start();
-  }
+  // options.html loads this script synchronously in <head>, before #options-spa exists.
+  document.addEventListener('DOMContentLoaded', start);
 })();

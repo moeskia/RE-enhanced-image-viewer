@@ -25,7 +25,6 @@
 }
 
 .description-text {
-  font-family: system-ui, sans-serif;
   margin-top: 0;
 }
 
@@ -51,7 +50,6 @@
   height: 100%;
   margin: auto;
   display: block;
-  transition: 0.5s linear;
 }
 @keyframes zoomAnimation {
   0%, 16.6666666667% {
