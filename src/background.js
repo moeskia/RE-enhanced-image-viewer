@@ -275,8 +275,36 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     return false;
   }
 
+  if (request.checkImageTransparency) {
+    const { src, width, height } = request.checkImageTransparency;
+    hasTransparentPixels(src, width, height)
+      .then((transparent) => sendResponse({ transparent }))
+      .catch((error) => {
+        console.error('Error checking image transparency | Url: ' + src, error && error.message ? error.message : error);
+        sendResponse({ transparent: false });
+      });
+    return true;
+  }
+
   return false;
 });
+
+/* The content script can't read cross-origin pixels; host permissions let the worker fetch them. */
+async function hasTransparentPixels(src, width, height) {
+  const response = await fetch(src, { credentials: 'include' });
+  if (!response.ok) return false;
+  const bitmap = await createImageBitmap(await response.blob(), {
+    resizeWidth: width,
+    resizeHeight: height,
+    resizeQuality: 'high',
+  });
+  const context = new OffscreenCanvas(width, height).getContext('2d');
+  context.drawImage(bitmap, 0, 0);
+  bitmap.close();
+  const data = context.getImageData(0, 0, width, height).data;
+  for (let index = 3; index < data.length; index += 4) if (data[index] < 250) return true;
+  return false;
+}
 
 /* ------------------------------------------------------------------ */
 /* Full-size URL redirects (webNavigation)                             */

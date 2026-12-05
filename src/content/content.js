@@ -705,6 +705,10 @@
         if (!isOverlay) applyConfiguredBackground();
         return;
       }
+      showCheckeredBackground();
+    }
+
+    function showCheckeredBackground() {
       removeClass(container, BLURRED_CLASS);
       container.style.background = CHECKERED_BACKGROUND;
     }
@@ -1215,7 +1219,67 @@
         if (resizeTimer) clearTimeout(resizeTimer);
       },
       applyConfiguredBackground,
+      showCheckeredBackground,
     };
+  }
+
+  /* ================================================================ */
+  /* Transparency detection                                           */
+  /* ================================================================ */
+
+  const ALPHA_SAMPLE_SIZE = 512;
+
+  // 'high' resize quality averages pixels, so transparent areas survive the downscale.
+  function alphaSampleSize(width, height) {
+    const scale = Math.min(1, ALPHA_SAMPLE_SIZE / Math.max(width, height));
+    return { width: Math.max(1, Math.round(width * scale)), height: Math.max(1, Math.round(height * scale)) };
+  }
+
+  async function hasTransparentPixels(image) {
+    const size = alphaSampleSize(image.naturalWidth, image.naturalHeight);
+    try {
+      const bitmap = await createImageBitmap(image, {
+        resizeWidth: size.width,
+        resizeHeight: size.height,
+        resizeQuality: 'high',
+      });
+      const context = new OffscreenCanvas(size.width, size.height).getContext('2d');
+      context.drawImage(bitmap, 0, 0);
+      bitmap.close();
+      const data = context.getImageData(0, 0, size.width, size.height).data;
+      // Below 250 rather than 255 so resampling rounding on opaque images doesn't count.
+      for (let index = 3; index < data.length; index += 4) if (data[index] < 250) return true;
+      return false;
+    } catch (error) {
+      if (!error || error.name !== 'SecurityError') {
+        console.error('Error checking image transparency', error && error.message ? error.message : error);
+        return false;
+      }
+    }
+
+    // Cross-origin pixels can't be read here; the service worker fetches them with host permissions.
+    return new Promise((resolve) => {
+      chrome.runtime.sendMessage({ checkImageTransparency: { src: image.src, ...size } }, (response) => {
+        if (chrome.runtime.lastError) {
+          console.error('Error sending checkImageTransparency message to background', chrome.runtime.lastError.message);
+          resolve(false);
+          return;
+        }
+        resolve(Boolean(response && response.transparent));
+      });
+    });
+  }
+
+  // SVGs keep their own background setting; JPEGs can't carry alpha.
+  function showCheckeredIfTransparent(viewer, image) {
+    const src = image.src;
+    if (isSvgSource(src) || src.startsWith('data:image/svg') || /\.jpe?g([?#]|$)/i.test(src)) return;
+    image
+      .decode()
+      .then(() => hasTransparentPixels(image), () => false)
+      .then((transparent) => {
+        if (transparent) viewer.showCheckeredBackground();
+      });
   }
 
   /* ================================================================ */
@@ -1298,6 +1362,7 @@
     closeButton.blur();
 
     viewer = createViewer(overlay, image, settings);
+    showCheckeredIfTransparent(viewer, image);
     overlayClosers.push(close);
     return close;
   }
@@ -1333,6 +1398,7 @@
 
     const viewer = createViewer(container, image, settings);
     viewer.applyConfiguredBackground();
+    showCheckeredIfTransparent(viewer, image);
   }
 
   function enhanceViewerPage(settings) {
