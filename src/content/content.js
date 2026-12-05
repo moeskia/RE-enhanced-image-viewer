@@ -319,10 +319,16 @@
   /* Review modal                                                     */
   /* ================================================================ */
 
+  // Called on every polling tick; avoid a document-wide selector scan each time.
+  const injectedStyleSheets = new Map();
+
   function injectStyleSheet(fileName) {
+    const existing = injectedStyleSheets.get(fileName);
+    // Without a head the existing link is still waiting for DOMContentLoaded.
+    if (existing && (existing.isConnected || !document.head)) return;
     const url = chrome.runtime.getURL(fileName);
-    if (document.querySelector('link[href="' + url + '"]')) return;
     const link = createElement('link', { attrs: { rel: 'stylesheet', type: 'text/css', href: url } });
+    injectedStyleSheets.set(fileName, link);
     if (document.head) document.head.appendChild(link);
     else document.addEventListener('DOMContentLoaded', () => document.head && document.head.appendChild(link), { once: true });
   }
@@ -390,9 +396,11 @@
 
   async function maybeShowReviewModal() {
     const stored = await getStored({ imagesEnhanced: 0, reviewModalShown: false });
+    // The counter is only read here; once the modal was shown, stop spending sync write quota on it.
+    if (stored.reviewModalShown === true) return;
     const imagesEnhanced = (stored.imagesEnhanced | 0) + 1;
 
-    if (stored.reviewModalShown !== true && imagesEnhanced >= REVIEW_MODAL_THRESHOLD) {
+    if (imagesEnhanced >= REVIEW_MODAL_THRESHOLD) {
       injectStyleSheet('src/content/show-review-modal.css');
       appendToBody(buildReviewModal());
       await setStored({ imagesEnhanced, reviewModalShown: true });
@@ -1077,15 +1085,21 @@
 
     function waitForImage() {
       return new Promise((resolve) => {
-        const step = () => {
-          if (destroyed) return;
-          if (!image.complete && image.naturalWidth === 0) {
-            requestAnimationFrame(step);
-            return;
-          }
+        if (image.complete || image.naturalWidth !== 0) {
+          resolve();
+          return;
+        }
+        const detach = () => {
+          image.removeEventListener('load', done);
+          image.removeEventListener('error', done);
+        };
+        const done = () => {
+          detach();
           resolve();
         };
-        step();
+        image.addEventListener('load', done);
+        image.addEventListener('error', done);
+        listeners.push(detach);
       });
     }
 
@@ -1741,7 +1755,6 @@
 
   function runRedditEnhance(settings) {
     const url = window.location.href;
-    if (!url.startsWith('https://www.reddit.com') && !url.startsWith('https://sh.reddit.com')) return;
     if (!isSiteEnabled(settings.redditEmbeddedEnhance)) return;
 
     showWorksOnNotification('redditNotificationDismissed', 'content_worksOn_reddit');
@@ -1865,7 +1878,6 @@
   }
 
   function runInstagramEnhance(settings) {
-    if (!window.location.href.startsWith('https://www.instagram.com/')) return;
     if (!isSiteEnabled(settings.instagramEmbeddedEnhance)) return;
 
     showWorksOnNotification('instagramNotificationDismissed', 'content_worksOn_instagram');
@@ -1873,21 +1885,19 @@
     enhanceInstagramProfilePicture();
 
     const primary = queryAll('img[alt][crossorigin][srcset]:not(.eiv-full-size-loaded)');
-    const thumbnails = queryAll('a img[alt][crossorigin][srcset]:not(.eiv-thumbnail)');
+    const thumbnails = new Set(queryAll('a img[alt][crossorigin][srcset]:not(.eiv-thumbnail)'));
     for (const node of primary) node.classList.add('eiv-full-size-loaded');
     for (const node of thumbnails) node.classList.add('eiv-thumbnail');
 
-    const targets = primary.filter((node) => !thumbnails.includes(node));
-    for (const source of targets) {
+    for (const source of primary) {
+      if (thumbnails.has(source)) continue;
       const clone = source.cloneNode(false);
       clone.srcset = '';
       source.replaceWith(clone);
     }
 
-    for (const node of queryAll('img[alt][crossorigin]:not(.eiv-right-click-unblocked)')) {
-      node.classList.add('eiv-right-click-unblocked');
-    }
     for (const node of queryAll('img[alt][crossorigin]')) {
+      node.classList.add('eiv-right-click-unblocked');
       const parent = node.parentElement;
       const sibling = parent && parent.nextElementSibling;
       if (sibling && sibling.hasChildNodes()) sibling.remove();
@@ -1903,7 +1913,6 @@
   }
 
   function runPinterestEnhance(settings) {
-    if (!window.location.href.startsWith('https://www.pinterest.com/')) return;
     if (!isSiteEnabled(settings.pinterestEmbeddedEnhance)) return;
 
     showWorksOnNotification('pinterestNotificationDismissed', 'content_worksOn_pinterest');
@@ -1949,7 +1958,6 @@
   /* ================================================================ */
 
   function runFandomEnhance(settings) {
-    if (!/^https:\/\/.+.fandom\.com\//.test(window.location.href)) return;
     if (!isSiteEnabled(settings.fandomEmbeddedEnhance)) return;
 
     showWorksOnNotification('fandomNotificationDismissed', 'content_worksOn_fandom');
@@ -1977,7 +1985,6 @@
   /* ================================================================ */
 
   function runPixivEnhance(settings) {
-    if (!window.location.href.startsWith('https://www.pixiv.net/')) return;
     if (!isSiteEnabled(settings.pixivEmbeddedEnhance)) return;
 
     showWorksOnNotification('pixivNotificationDismissed', 'content_worksOn_pixiv');
@@ -2006,17 +2013,14 @@
   /* ================================================================ */
 
   function runXEnhance(settings) {
-    if (!window.location.href.startsWith('https://x.com/')) return;
     if (!isSiteEnabled(settings.xEmbeddedEnhance)) return;
 
     showWorksOnNotification('xNotificationDismissed', 'content_worksOn_x');
     injectStyleSheet('src/content/run-embedded-enhance-x.css');
 
     const primary = queryAll("div[aria-label='Image'] img[alt='Image'][draggable='true']:not(.eiv-original-image)");
-    const linked = queryAll("a div[aria-label='Image'] img[alt='Image'][draggable='true']");
-
     for (const source of primary) {
-      if (linked.includes(source)) continue;
+      if (source.matches("a div[aria-label='Image'] img")) continue;
       source.classList.add(ORIGINAL_IMAGE_CLASS);
 
       let full = source.src;
@@ -2073,7 +2077,6 @@
   /* ================================================================ */
 
   function runBilibiliEnhance(settings) {
-    if (!window.location.href.startsWith('https://www.bilibili.com/')) return;
     if (!isSiteEnabled(settings.bilibiliEmbeddedEnhance)) return;
 
     showWorksOnNotification('bilibiliNotificationDismissed', 'content_worksOn_bilibili');
@@ -2093,37 +2096,64 @@
   /* Boot                                                             */
   /* ================================================================ */
 
-  let embeddedTimer = null;
-  let turboTimer = null;
+  const EMBEDDED_SITES = [
+    {
+      match: (url) => IMAGE_HOSTING_ROWS.some((row) => row.match(url)) || NSFW_IMAGE_SITES.some((site) => site.match(url)),
+      run: runImageHostingEnhance,
+    },
+    {
+      match: (url) => url.startsWith('https://www.reddit.com') || url.startsWith('https://sh.reddit.com'),
+      run: runRedditEnhance,
+    },
+    { match: (url) => url.startsWith('https://www.instagram.com/'), run: runInstagramEnhance },
+    { match: (url) => url.startsWith('https://www.pinterest.com/'), run: runPinterestEnhance },
+    { match: (url) => /^https:\/\/.+.fandom\.com\//.test(url), run: runFandomEnhance },
+    { match: (url) => url.startsWith('https://www.pixiv.net/'), run: runPixivEnhance },
+    { match: (url) => url.startsWith('https://x.com/'), run: runXEnhance },
+    { match: (url) => url.startsWith('https://www.bilibili.com/'), run: runBilibiliEnhance },
+  ];
 
+  let embeddedTimer = null;
+  let turboFrame = 0;
+
+  // Re-evaluated on every SPA navigation (historyStateUpdated); unsupported pages get no timers at all.
   function startEmbeddedPolling(settings, turbo) {
+    if (embeddedTimer) clearInterval(embeddedTimer);
+    if (turboFrame) cancelAnimationFrame(turboFrame);
+    embeddedTimer = null;
+    turboFrame = 0;
+
+    const url = window.location.href;
+    const sites = EMBEDDED_SITES.filter((site) => site.match(url));
+    if (!sites.length) return;
+
     const run = () => {
-      if (embeddedPollingPaused) return;
+      if (embeddedPollingPaused || document.hidden) return;
       try {
         destroyDetachedViewers();
-        runImageHostingEnhance(settings);
-        runRedditEnhance(settings);
-        runInstagramEnhance(settings);
-        runPinterestEnhance(settings);
-        runFandomEnhance(settings);
-        runPixivEnhance(settings);
-        runXEnhance(settings);
-        runBilibiliEnhance(settings);
+        for (const site of sites) site.run(settings);
       } catch (error) {
         console.error('Uncaught error in content script', error && error.message ? error.message : error);
       }
     };
     run();
-    if (embeddedTimer) clearInterval(embeddedTimer);
-    embeddedTimer = setInterval(run, turbo ? 0 : EMBEDDED_POLL_INTERVAL);
-    if (turbo) {
-      if (turboTimer) clearTimeout(turboTimer);
-      turboTimer = setTimeout(() => {
-        turboTimer = null;
-        if (embeddedTimer) clearInterval(embeddedTimer);
-        embeddedTimer = setInterval(run, EMBEDDED_POLL_INTERVAL);
-      }, TURBO_TIMEOUT_MS);
+
+    if (!turbo) {
+      embeddedTimer = setInterval(run, EMBEDDED_POLL_INTERVAL);
+      return;
     }
+    // Once per frame right after an SPA navigation, then back to the normal interval.
+    const turboStart = performance.now();
+    const turboStep = (timestamp) => {
+      run();
+      if (timestamp - turboStart < TURBO_TIMEOUT_MS) {
+        turboFrame = requestAnimationFrame(turboStep);
+        return;
+      }
+      turboFrame = 0;
+      embeddedTimer = setInterval(run, EMBEDDED_POLL_INTERVAL);
+    };
+    turboFrame = requestAnimationFrame(turboStep);
   }
 
   async function boot() {

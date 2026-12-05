@@ -327,6 +327,14 @@ chrome.webNavigation.onBeforeNavigate.addListener((details) => {
   if (bilibiliStatic && bilibiliStatic.length === 2) {
     updateTabUrl(details.tabId, bilibiliStatic[1], 'Error redirecting Bilibili image url to its full-sized url');
   }
+}, {
+  // Without a filter every navigation in every tab wakes the service worker.
+  url: [
+    { hostEquals: 'photos.fife.usercontent.google.com' },
+    { hostEquals: 'lh3.googleusercontent.com' },
+    { hostSuffix: '.hdslb.com' },
+    { hostEquals: 'pic.bstarstatic.com' },
+  ],
 });
 
 /* ------------------------------------------------------------------ */
@@ -354,7 +362,7 @@ chrome.webNavigation.onCommitted.addListener((details) => {
   if (url.startsWith('data:image')) {
     openViewerForBlobOrDataUrl(details.tabId, url);
   }
-});
+}, { url: [{ schemes: ['blob', 'data'] }] });
 
 /* ------------------------------------------------------------------ */
 /* SPA history state changes                                           */
