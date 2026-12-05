@@ -117,9 +117,12 @@
     '        align-items: center;\n        justify-content: center;\n        position: fixed;\n' +
     '        top: 20px;\n        right: 20px;\n        cursor: pointer;\n    ';
 
-  const VIEWER_IMAGE_STYLE = 'display: block; margin: 0; max-width: unset; position: absolute;';
-  const EMBEDDED_IMAGE_STYLE = 'margin: 0; max-width: unset; position: absolute;';
-  const EMBEDDED_IMAGE_STYLE_MAX = 'margin: 0; max-width: unset; max-height: unset; position: absolute;';
+  // transition: none overrides site CSS that would animate every transform write during panning.
+  const VIEWER_IMAGE_STYLE =
+    'display: block; margin: 0; max-width: unset; position: absolute; transition: none !important;';
+  const EMBEDDED_IMAGE_STYLE = 'margin: 0; max-width: unset; position: absolute; transition: none !important;';
+  const EMBEDDED_IMAGE_STYLE_MAX =
+    'margin: 0; max-width: unset; max-height: unset; position: absolute; transition: none !important;';
 
   const EMBEDDED_BOX_100VW =
     'width: 100vw; height: 100vh; position: absolute; color-scheme: light dark; ' +
@@ -137,6 +140,9 @@
 
   const i18n = (key, substitutions) => chrome.i18n.getMessage(key, substitutions);
   const isSiteEnabled = (value) => value === 'enabled';
+
+  // Set by a viewer while its image is moving, so the embedded DOM polling doesn't steal frames.
+  let embeddedPollingPaused = false;
 
   /* ================================================================ */
   /* Storage                                                          */
@@ -498,7 +504,7 @@
       panning: {
         distanceMoved: 0,
         dragged: false,
-        mousePointBeforeDrag: { x: 0, y: 0 },
+        lastMousePoint: { x: 0, y: 0 },
         dragNotificationShown: false,
       },
       middleButtonPanning: {
@@ -519,6 +525,8 @@
     let destroyed = false;
     let animationFrame = 0;
     let middleFrame = 0;
+    let panFrame = 0;
+    let panDelta = { x: 0, y: 0 };
     let resizeTimer = 0;
     let savedCssText = '';
 
@@ -850,9 +858,31 @@
 
     /* ---------------- pointer ---------------- */
 
-    function imagePointBeforeDrag(event) {
-      const rect = imageRect();
-      return { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    // Only while moving: a permanent layer is not re-rasterized after zooming and would look blurry.
+    function setMoving(moving) {
+      image.style.willChange = moving ? 'transform' : '';
+      embeddedPollingPaused = moving;
+    }
+
+    // mousemove can fire many times per frame on high-polling-rate mice; apply the summed delta once per frame.
+    function flushPan() {
+      if (panFrame) cancelAnimationFrame(panFrame);
+      panFrame = 0;
+      if (destroyed || (!panDelta.x && !panDelta.y)) return;
+      const transform = parseTransform(image);
+      setTransformImmediate({
+        ...transform,
+        translateX: transform.translateX - panDelta.x,
+        translateY: transform.translateY - panDelta.y,
+      });
+      panDelta = { x: 0, y: 0 };
+      if (options.keepInsideViewport) clampToViewport();
+      state.adjustAfterResize = false;
+    }
+
+    function endPan() {
+      flushPan();
+      if (!state.middleButtonPanning.active) setMoving(false);
     }
 
     function handleMouseDown(event) {
@@ -862,7 +892,7 @@
         state.panning = {
           ...state.panning,
           distanceMoved: 0,
-          mousePointBeforeDrag: imagePointBeforeDrag(event),
+          lastMousePoint: { x: event.clientX, y: event.clientY },
         };
         return;
       }
@@ -877,11 +907,13 @@
           mouseMovePoint: { x: event.clientX, y: event.clientY },
         };
         container.style.cursor = active ? 'all-scroll' : '';
+        setMoving(active);
         return;
       }
 
       state.middleButtonPanning = { ...state.middleButtonPanning, active: false };
       container.style.cursor = '';
+      setMoving(false);
     }
 
     function runMiddleButtonPanning(timestamp) {
@@ -922,19 +954,13 @@
         if (state.panning.distanceMoved >= PAN_START_EVENTS) {
           event.preventDefault();
           event.stopPropagation();
+          if (!state.panning.dragged) setMoving(true);
           state.panning = { ...state.panning, dragged: true };
-          const point = imagePointBeforeDrag(event);
-          const dx = state.panning.mousePointBeforeDrag.x - point.x;
-          const dy = state.panning.mousePointBeforeDrag.y - point.y;
-          state.panning.mousePointBeforeDrag = point;
-          const transform = parseTransform(image);
-          setTransformImmediate({
-            ...transform,
-            translateX: transform.translateX - dx,
-            translateY: transform.translateY - dy,
-          });
-          if (options.keepInsideViewport) clampToViewport();
-          state.adjustAfterResize = false;
+          const last = state.panning.lastMousePoint;
+          panDelta.x += last.x - event.clientX;
+          panDelta.y += last.y - event.clientY;
+          state.panning.lastMousePoint = { x: event.clientX, y: event.clientY };
+          if (!panFrame) panFrame = requestAnimationFrame(flushPan);
         }
       }
 
@@ -953,12 +979,15 @@
       if (event.button === 0 && !event.altKey) {
         event.preventDefault();
         event.stopPropagation();
-        if (state.panning.dragged) state.panning = { ...state.panning, dragged: false };
-        else toggleZoom(event);
+        if (state.panning.dragged) {
+          endPan();
+          state.panning = { ...state.panning, dragged: false };
+        } else toggleZoom(event);
       }
     }
 
     function resetDragged() {
+      if (state.panning.dragged) endPan();
       state.panning = { ...state.panning, dragged: false };
     }
 
@@ -1180,17 +1209,18 @@
 
     function observeImageMutations() {
       const observer = new MutationObserver((records) => {
+        // One cssText read per batch, not per record.
+        let styleChanged = false;
         for (const record of records) {
           const name = record.attributeName;
-          if (name === 'style') {
-            const cssText = image.style.cssText;
-            if (cssText.includes('position: absolute')) savedCssText = cssText;
-            else if (savedCssText) image.style.cssText = savedCssText;
-          } else if (name === 'width') {
-            image.removeAttribute('width');
-          } else if (name === 'height') {
-            image.removeAttribute('height');
-          }
+          if (name === 'style') styleChanged = true;
+          else if (name === 'width') image.removeAttribute('width');
+          else if (name === 'height') image.removeAttribute('height');
+        }
+        if (styleChanged) {
+          const cssText = image.style.cssText;
+          if (cssText.includes('position: absolute')) savedCssText = cssText;
+          else if (savedCssText) image.style.cssText = savedCssText;
         }
       });
       observer.observe(image, { attributeOldValue: false, attributeFilter: ['style', 'width', 'height'] });
@@ -1255,6 +1285,8 @@
         listeners.length = 0;
         if (animationFrame) cancelAnimationFrame(animationFrame);
         if (middleFrame) cancelAnimationFrame(middleFrame);
+        if (panFrame) cancelAnimationFrame(panFrame);
+        embeddedPollingPaused = false;
         if (resizeTimer) clearTimeout(resizeTimer);
       },
       applyConfiguredBackground,
@@ -1365,7 +1397,8 @@
     }
 
     document.body.style.cssText += 'margin: 0; background: transparent';
-    image.style.cssText += 'margin: 0; background: transparent; position: absolute; display: block;';
+    image.style.cssText +=
+      'margin: 0; background: transparent; position: absolute; display: block; transition: none !important;';
     image.removeAttribute('width');
     image.removeAttribute('height');
 
@@ -2010,9 +2043,11 @@
 
     showWorksOnNotification('fandomNotificationDismissed', 'content_worksOn_fandom');
 
-    const hrefs = queryAll('.see-full-size-link').map((link) => link.href);
-    for (const image of queryAll('.WikiaLightbox > .media > img:not(.eiv-original-image)')) {
-      for (const href of hrefs) {
+    // Only the first link can take effect: replaceWith detaches the image, so later replacements were no-ops.
+    const link = queryOne('.see-full-size-link');
+    const href = link && link.href;
+    if (href) {
+      for (const image of queryAll('.WikiaLightbox > .media > img:not(.eiv-original-image)')) {
         image.classList.add(ORIGINAL_IMAGE_CLASS);
         const replacement = createElement('img', { style: EMBEDDED_IMAGE_STYLE_MAX });
         replacement.src = href;
@@ -2152,6 +2187,7 @@
 
   function startEmbeddedPolling(settings, turbo) {
     const run = () => {
+      if (embeddedPollingPaused) return;
       try {
         destroyDetachedViewers();
         runImageHostingEnhance(settings);
