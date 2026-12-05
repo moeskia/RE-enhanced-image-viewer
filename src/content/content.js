@@ -56,8 +56,8 @@
                 }
                 </style>`;
 
-  const CHECKERED_BACKGROUND =
-    'repeating-conic-gradient(#808080 0 25%, #fff 0 50%) 50% / 20px 20px';
+  const CHECKERED_IMAGE = 'repeating-conic-gradient(#808080 0 25%, #fff 0 50%)';
+  const CHECKER_SIZE = 20;
 
   const OVERLAY_BACKGROUND = 'rgb(0 0 0 / 85%)';
 
@@ -510,8 +510,18 @@
 
     /* ---------------- rendering / animation ---------------- */
 
+    let checkered = false;
+
     function paint(transform) {
       applyTransform(image, transform);
+      if (checkered) updateCheckerSize(transform);
+    }
+
+    // The checkerboard sits on the image itself, so the transform scales it; undo that to keep squares constant on screen.
+    function updateCheckerSize(transform) {
+      const width = CHECKER_SIZE / (Math.abs(transform.scaleX) || 1);
+      const height = CHECKER_SIZE / (Math.abs(transform.scaleY) || 1);
+      image.style.backgroundSize = width + 'px ' + height + 'px';
     }
 
     function interpolate(from, to, progress) {
@@ -697,20 +707,21 @@
       removeClass(container, BLURRED_CLASS);
     }
 
+    // Limited to the image area; the container keeps its own background.
+    function setCheckered(on) {
+      checkered = on;
+      image.style.backgroundImage = on ? CHECKERED_IMAGE : '';
+      image.style.backgroundSize = '';
+      // Before initialize() writes the first transform, paint() will size it instead.
+      if (on && image.style.transform) updateCheckerSize(parseTransform(image));
+    }
+
     function toggleCheckeredBackground() {
-      const background = container.style.background;
-      const isOverlay = container.className.indexOf(OVERLAY_CLASS) !== -1;
-      if (background.startsWith('repeating-conic-gradient')) {
-        container.style.background = isOverlay ? OVERLAY_BACKGROUND : '';
-        if (!isOverlay) applyConfiguredBackground();
-        return;
-      }
-      showCheckeredBackground();
+      setCheckered(!checkered);
     }
 
     function showCheckeredBackground() {
-      removeClass(container, BLURRED_CLASS);
-      container.style.background = CHECKERED_BACKGROUND;
+      setCheckered(true);
     }
 
     /* ---------------- actions ---------------- */
