@@ -192,14 +192,24 @@ function openImageInCurrentTab(tabId, srcUrl) {
   });
 }
 
-function viewImageInCurrentTab(tabId, srcUrl) {
+function viewImageInCurrentTab(tabId, srcUrl, retried) {
   chrome.tabs.sendMessage(tabId, { viewImageInCurrentTab: { src: srcUrl } }, () => {
-    if (chrome.runtime.lastError) {
-      console.error(
-        'Error sending viewImageInCurrentTab message to content script',
-        chrome.runtime.lastError.message
-      );
+    if (!chrome.runtime.lastError) return;
+    const text = chrome.runtime.lastError.message || '';
+
+    // Tabs opened before the extension was installed/reloaded have no content script.
+    if (!retried && text.includes('Receiving end does not exist')) {
+      injectContentScript(tabId).then(() => viewImageInCurrentTab(tabId, srcUrl, true));
+      return;
     }
+
+    // Unscriptable page: fall back to opening the image itself.
+    if (text.includes('Receiving end does not exist')) {
+      openImageInCurrentTab(tabId, srcUrl);
+      return;
+    }
+
+    console.error('Error sending viewImageInCurrentTab message to content script', text);
   });
 }
 
@@ -413,7 +423,7 @@ function injectContentScript(tabId) {
         if (chrome.runtime.lastError) {
           const text = chrome.runtime.lastError.message || '';
           if (!UNSCRIPTABLE_ERRORS.some((known) => text.includes(known))) {
-            console.error('Error injecting content script after failed historyStateUpdated | Tab url: ' + text);
+            console.error('Error injecting content script | Tab id: ' + tabId, text);
           }
         }
         resolve();
