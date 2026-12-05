@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Semua tindakan manipulasi gambar sekarang lebih halus, termasuk zoom, scroll, dan rotasi."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "Gambar sekarang dapat dipindahkan dengan bebas di layar dan tidak lagi dipaksa berada di tengah/pojok kiri atas."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Versi ini membawa perubahan besar pada cara kerja Enhanced Image Viewer. Jika Anda melihat sesuatu tidak berfungsi dengan benar, mohon beri tahu saya!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Diperbaiki perlakuan dokumen HTML dengan URL yang diakhiri .svg sebagai gambar SVG."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Menambahkan prompt opsional untuk memberikan ulasan atau berbagi masukan setelah menggunakan ekstensi untuk beberapa waktu."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Memperbaiki pintasan keyboard saat Caps Lock aktif atau Shift ditekan."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Memperbaiki dukungan untuk situs hosting gambar dengan domain yang berubah."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Memperbaiki penggeseran gambar setelah menekan tombol tengah mouse."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Menambahkan opsi untuk menutup overlay gambar saat mengklik latar belakang."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Mengaktifkan tampilan banner pengguna dan subreddit Reddit."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Dukungan khusus untuk beberapa situs baru telah ditambahkan:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "Gambar galeri memiliki kontrol yang ditingkatkan sama seperti gambar tunggal."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "Situs selalu memuat gambar di galeri dalam ukuran penuh."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "Menu klik kanan kini berfungsi dengan benar pada gambar, sehingga bisa dibuka di tab baru atau dilihat di tab saat ini."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "Situs selalu memuat foto profil dalam ukuran penuh."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "Mengklik gambar akan membuka versi ukuran penuh di overlay ekstensi, bukan overlay situs."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Gambar galeri memiliki kontrol yang ditingkatkan sama seperti gambar tunggal."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "Situs selalu memuat gambar di galeri dalam ukuran penuh."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Postingan dengan gambar otomatis dibuka dalam tampilan galeri."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Dukungan khusus untuk Bilibili telah ditambahkan. Gambar dibuka dalam ukuran penuh dan galeri memiliki kontrol yang ditingkatkan."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Gambar di Instagram kini dimuat dalam ukuran penuh."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Memperbaiki pemuatan gambar di Instagram."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Memperbaiki pemuatan gambar di Instagram pada halaman tambahan."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Gambar Pinterest, foto profil, dan banner profil sekarang dimuat dalam ukuran penuh."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Memperbaiki pembukaan gambar profil dan banner di X."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X tidak lagi secara otomatis membuka gambar postingan dalam overlay."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Perbaikan navigasi galeri Reddit dengan tombol panah."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "Tampilan sekarang dapat dipindahkan menggunakan tombol panah. Tombol dapat diubah di pengaturan."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "Animasi aksi yang halus sekarang dapat dimatikan di pengaturan."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Memperbaiki masalah ketika gambar SVG terkadang tampil dengan ukuran yang salah."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Menambahkan opsi untuk menggunakan gambar buram sebagai latar belakang."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "Kursor sekarang berubah saat menggeser dengan tombol tengah mouse."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "Di X, mengklik latar belakang sekarang menutup overlay gambar."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Memperbaiki pemuatan foto profil dalam ukuran penuh di Instagram."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Memperbaiki pemuatan gambar dalam ukuran penuh di Reddit."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Penggunaan Shift + D untuk mengunduh gambar di Google Photos telah diperbaiki."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "Arah scroll untuk zoom, rotasi dan scroll vertikal/horizontal sekarang dapat dibalik."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "Ditambahkan opsi penempatan gambar tambahan."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "Notifikasi sekarang ditampilkan ketika ekstensi diperbarui. Ini dapat dimatikan."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Menambahkan opsi untuk menjaga gambar tetap terpasang dan di dalam jendela peramban."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "Gambar sekarang dapat diperbesar dengan menekan tombol + dan -. Menahan Shift sambil menekan tombol ini memutar gambar. Tahan Ctrl dan Shift untuk rotasi yang lebih halus."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Ditambahkan kontrol untuk menampilkan latar belakang kotak-kotak."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Menekan tombol Alt tidak lagi membuat tab kehilangan fokus."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Perbaikan perilaku gambar saat diklik."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Dukungan untuk situs galeri gambar tambahan."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Tampilkan notifikasi pembaruan hanya di halaman yang ditingkatkan dan hanya saat pembaruan."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Diperbaiki penyalinan teks setelah menutup overlay gambar."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Gambar di Reddit sekarang selalu dimuat dalam ukuran penuh."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Diaktifkan navigasi tombol panah di galeri Reddit."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Diaktifkan peningkatan gambar SVG."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Diperbaiki tampilan gambar di tab saat ini yang tidak berfungsi dalam kasus tertentu."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Diaktifkan pemetaan ulang tombol untuk menutup overlay gambar."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Punya ide untuk pembaruan berikutnya?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Beri tahu saya!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Tampilkan notifikasi saat ekstensi diperbarui"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Versi $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Halaman Chrome Web Store"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Mengalami masalah di situs web tertentu? Punya saran fitur atau umpan balik umum? Silakan beri tahu kami! Anda dapat menghubungi melalui:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Formulir umpan balik"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Tahan Alt saat menyeret gambar keluar dari jendela untuk perilaku browser default."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Jangan tampilkan lagi"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Tutup"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Berikan masukan 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Saya membaca setiap masukan secara pribadi. Beri tahu saya bagaimana saya dapat membuat Enhanced Image Viewer bekerja lebih baik untuk Anda."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Ada yang perlu diperbaiki? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Terima kasih telah menggunakan Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Sepertinya Enhanced Image Viewer telah menjadi bagian dari rutinitas browsing Anda, dan saya ingin mendengar pendapat Anda."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Berikan ulasan ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "Ulasan singkat membantu pengguna lain menemukan ekstensi ini dan memotivasi saya untuk terus meningkatkannya."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Suka? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer telah diperbarui ke versi $VERSION$.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Lihat yang baru"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer juga meningkatkan $SITE$!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "gambar Bilibili"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "gambar Danbooru"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Ini dapat dinonaktifkan di pengaturan ekstensi."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "gambar Fandom"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "gambar Fapello"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "gambar Gelbooru"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "gambar ImageFap"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "situs hosting gambar"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "gambar Instagram"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Buka pengaturan"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "gambar Pinterest"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "gambar Pixiv"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "gambar Reddit"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "gambar Rule34"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "gambar Rule34Hentai"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "gambar X"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Buka gambar di tab saat ini"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Lihat gambar di tab saat ini"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Pengalaman melihat gambar Chrome yang lebih baik"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Catatan perubahan"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Kontak"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Pengaturan"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Semua kontrol:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + Seret tombol mouse kiri - perilaku Chrome default"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + Roda mouse - putar gambar"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - tutup overlay gambar"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + Roda mouse - zoom gambar"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + Roda mouse - gulir vertikal"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - balik gambar secara horizontal"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - balik gambar secara vertikal"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Klik tombol mouse kiri - sesuaikan gambar dengan jendela atau ke ukuran sebenarnya"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Seret tombol mouse kiri - geser gambar"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Roda mouse - gulir vertikal"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Roda mouse - zoom gambar"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - pindahkan tampilan ke bawah / pindahkan gambar ke atas"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - pindahkan tampilan ke kiri / pindahkan gambar ke kanan"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - pindahkan tampilan ke kanan / pindahkan gambar ke kiri"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - pindahkan tampilan ke atas / pindahkan gambar ke bawah"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - pixelate gambar"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - putar gambar 90 derajat searah jarum jam"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - putar gambar 90 derajat berlawanan arah jarum jam"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + Roda mouse - gulir horizontal"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - tampilkan latar belakang kotak-kotak"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Kontrol:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Chrome default"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Ditingkatkan"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Kontrol Chrome default:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + roda mouse untuk zoom"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Roda mouse untuk gulir vertikal"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Kontrol yang ditingkatkan:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + roda mouse untuk gulir vertikal"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Roda mouse untuk zoom"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Kontrol"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Balik arah scroll saat scroll horizontal"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Balik arah scroll saat rotasi"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Balik arah scroll saat scroll vertikal"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Balik arah scroll saat zoom"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Warna latar belakang"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Warna latar belakang untuk gambar SVG"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Mode latar belakang:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Gambar buram"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Warna solid"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Tutup overlay gambar saat mengklik latar belakang"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Aktifkan animasi aksi yang halus"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Tingkatkan gambar di:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Situs hosting gambar"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "Tampilkan NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Preferensi"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Posisi gambar:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "Bawah tengah"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "Bawah kiri"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "Bawah kanan"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Tengah"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "Tengah kiri"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "Tengah kanan"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "Atas tengah"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "Atas kiri"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "Atas kanan"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Jaga gambar tetap terpasang dan di dalam jendela peramban"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "Tampilkan item menu konteks \"Buka gambar di tab saat ini\""
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Zoom awal:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Ukuran sebenarnya"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Penuhi jendela"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Penuhi jendela jika lebih besar"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "Tampilkan item menu konteks \"Lihat gambar di tab saat ini\""
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "Anda dapat menyesuaikan kontrol yang baru saja Anda pelajari di halaman pengaturan."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Ini mengakhiri tutorial Enhanced Image Viewer. Anda dapat menutup tab ini setelah selesai."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer menggantikan penampil gambar bawaan. Tutorial singkat ini akan memandu Anda menggunakan ekstensi ini."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Berikutnya"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "Saat diperbesar, tahan tombol mouse kiri dan gerakkan mouse untuk menggeser gambar."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Sebelumnya"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Klik gambar untuk mereset tingkat zoom. Reset zoom berganti antara memenuhi jendela dan ukuran sebenarnya gambar."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Tahan tombol Alt dan gulir roda mouse untuk memutar gambar."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "Saat diperbesar, tahan tombol Shift dan gulir roda mouse untuk menggulir gambar secara horizontal."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "Saat diperbesar, tahan tombol Ctrl dan gulir roda mouse untuk menggulir gambar secara vertikal."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Buka pengaturan"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Terima kasih telah menginstal Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Gulir roda mouse untuk memperbesar dan memperkecil gambar. Gambar diperbesar ke arah kursor."
+   }
+}

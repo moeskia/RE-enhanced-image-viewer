@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "확대/축소, 스크롤, 회전을 포함한 모든 이미지 조작 동작이 이제 부드러워졌습니다."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "이미지를 화면에서 자유롭게 이동할 수 있으며, 더 이상 중앙/왼쪽 상단 모서리에 강제로 위치하지 않습니다."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "이 버전은 Enhanced Image Viewer의 작동 방식을 대폭 개선했습니다. 제대로 작동하지 않는 것이 있다면 알려주세요!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": ".svg로 끝나는 URL을 가진 HTML 문서를 SVG 이미지로 처리하는 문제를 수정했습니다."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "확장 프로그램을 일정 기간 사용한 후 리뷰를 남기거나 피드백을 공유하도록 하는 선택적 프롬프트가 추가되었습니다."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Caps Lock이 켜져 있거나 Shift가 눌린 경우 키보드 단축키가 수정되었습니다."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "도메인이 변경되는 이미지 호스팅 사이트 지원이 수정되었습니다."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "마우스 가운데 버튼을 누른 후 이미지 패닝이 수정되었습니다."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "배경을 클릭할 때 이미지 오버레이를 닫는 옵션이 추가되었습니다."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Reddit 사용자 및 서브레딧 배너 보기가 활성화되었습니다."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "여러 새 사이트에 대한 특별 지원이 추가되었습니다:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "갤러리 이미지도 단일 이미지처럼 향상된 컨트롤을 제공합니다."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "사이트가 갤러리의 이미지를 항상 원본 크기로 불러옵니다."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "이미지에서 마우스 오른쪽 버튼 메뉴가 제대로 동작하여 새 탭에서 열거나 현재 탭에서 볼 수 있습니다."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "사이트가 항상 프로필 사진의 원본 크기를 불러옵니다."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "이미지를 클릭하면 사이트 오버레이가 아니라 확장 프로그램 오버레이에서 원본 크기로 열립니다."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "갤러리 이미지도 단일 이미지처럼 향상된 컨트롤을 제공합니다."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "사이트가 갤러리의 이미지를 항상 원본 크기로 불러옵니다."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "이미지가 있는 게시물은 자동으로 갤러리 보기에서 열립니다."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Bilibili에 대한 특별 지원이 추가되었습니다. 이미지가 전체 크기로 열리고 갤러리에 향상된 컨트롤이 제공됩니다."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Instagram의 이미지가 이제 전체 크기로 로드됩니다."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Instagram에서 이미지 로드 문제를 수정했습니다."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Instagram 추가 페이지에서 이미지 로드 문제를 수정했습니다."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Pinterest 이미지, 프로필 사진 및 프로필 배너가 이제 전체 크기로 로드됩니다."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "X에서 프로필 및 배너 이미지 열기가 수정되었습니다."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X에서 더 이상 게시물 이미지를 자동으로 오버레이로 열지 않습니다."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "화살표 키를 사용한 Reddit 갤러리 탐색이 수정되었습니다."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "이제 화살표 키를 사용하여 뷰를 이동할 수 있습니다. 키는 설정에서 변경할 수 있습니다."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "부드러운 액션 애니메이션을 이제 설정에서 끌 수 있습니다."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "SVG 이미지가 가끔 잘못된 크기로 표시되던 문제를 수정했습니다."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "배경으로 흐린 이미지를 사용하는 옵션을 추가했습니다."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "가운데 마우스 버튼으로 패닝할 때 커서가 변경됩니다."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "X에서 배경을 클릭하면 이제 이미지 오버레이가 닫힙니다."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Instagram에서 프로필 사진의 원본 크기 로드 문제를 수정했습니다."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Reddit에서 이미지의 원본 크기 로드 문제를 수정했습니다."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Google Photos에서 Shift + D를 사용해 이미지를 다운로드하는 문제가 수정되었습니다."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "확대/축소, 회전 및 세로/가로 스크롤 시 스크롤 방향을 이제 반전할 수 있습니다."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "추가 이미지 배치 옵션이 추가되었습니다."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "확장 프로그램이 업데이트될 때 알림이 표시됩니다. 이는 끌 수 있습니다."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "이미지를 배치하고 브라우저 창 내에 유지하는 옵션을 추가했습니다."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "이제 + 및 - 키를 눌러 이미지를 확대할 수 있습니다. 이 키를 누르는 동안 Shift를 누르면 이미지가 회전합니다. 더 세밀한 회전을 위해 Ctrl과 Shift를 누르세요."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "체크무늬 배경을 표시하는 컨트롤이 추가되었습니다."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Alt 키를 눌러도 탭이 포커스를 잃지 않습니다."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "클릭 시 이미지 동작 개선."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "추가 이미지 갤러리 사이트 지원."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "향상된 페이지에서만 그리고 업데이트 시에만 업데이트 알림을 표시합니다."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "이미지 오버레이를 닫은 후 텍스트 복사 문제를 수정했습니다."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Reddit의 이미지가 이제 항상 전체 크기로 로드됩니다."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Reddit 갤러리에서 화살표 키 탐색을 활성화했습니다."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "SVG 이미지 향상을 활성화했습니다."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "특정 경우에 현재 탭에서 이미지 보기가 작동하지 않는 문제를 수정했습니다."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "이미지 오버레이를 닫는 키 재매핑을 활성화했습니다."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "다음 업데이트에 대한 아이디어가 있으신가요?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "알려주세요!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "확장 프로그램 업데이트 시 알림 표시"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "버전 $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Chrome 웹 스토어 페이지"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "특정 웹사이트에서 문제가 발생하나요? 기능 제안이나 일반적인 피드백이 있으신가요? 알려주세요! 다음을 통해 연락하실 수 있습니다:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "피드백 양식"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "이미지를 창 밖으로 드래그할 때 Alt 키를 누르고 있으면 기본 브라우저 동작이 유지됩니다."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "다시 표시 안 함"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "닫기"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "피드백 보내줘 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "모든 피드백을 개인적으로 읽고 있습니다. Enhanced Image Viewer를 더 잘 작동하게 할 수 있는 방법을 알려주세요."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 개선의 여지가 있나요? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Enhanced Image Viewer를 사용해 주셔서 감사합니다! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Enhanced Image Viewer가 귀하의 브라우징 루틴의 일부가 된 것 같습니다. 의견을 듣고 싶습니다."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "리뷰 남겨줘 ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "빠른 리뷰는 다른 사용자가 확장 프로그램을 발견하는 데 도움이 되며 계속 개선할 수 있는 동기를 부여합니다."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ 마음에 드시나요? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer가 버전 $VERSION$으로 업데이트되었습니다.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "새로운 기능 보기"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer는 $SITE$도 개선합니다!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "Bilibili 이미지"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "Danbooru 이미지"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "확장 프로그램 설정에서 비활성화할 수 있습니다."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "Fandom 이미지"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "Fapello 이미지"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "Gelbooru 이미지"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "ImageFap 이미지"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "이미지 호스팅 사이트"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "Instagram 이미지"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "설정 열기"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "Pinterest 이미지"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "Pixiv 이미지"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "Reddit 이미지"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "Rule34 이미지"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "Rule34Hentai 이미지"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "X 이미지"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "현재 탭에서 이미지 열기"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "현재 탭에서 이미지 보기"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Chrome에서 더 나은 이미지 보기 경험"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "변경 내역"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "연락처"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "설정"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "모든 컨트롤:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + 왼쪽 마우스 버튼 드래그 - Chrome 기본 동작"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + 마우스휠 - 이미지 회전"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - 이미지 오버레이 닫기"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + 마우스휠 - 이미지 확대/축소"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + 마우스휠 - 세로 스크롤"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - 이미지 가로 뒤집기"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - 이미지 세로 뒤집기"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "왼쪽 마우스 버튼 클릭 - 이미지를 창에 맞추거나 실제 크기로 전환"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "왼쪽 마우스 버튼 드래그 - 이미지 이동"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "마우스휠 - 세로 스크롤"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "마우스휠 - 이미지 확대/축소"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - 뷰를 아래로 이동 / 이미지를 위로 이동"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - 뷰를 왼쪽으로 이동 / 이미지를 오른쪽으로 이동"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - 뷰를 오른쪽으로 이동 / 이미지를 왼쪽으로 이동"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - 뷰를 위로 이동 / 이미지를 아래로 이동"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - 이미지 픽셀화"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - 이미지를 시계 방향으로 90도 회전"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - 이미지를 반시계 방향으로 90도 회전"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + 마우스휠 - 가로 스크롤"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - 체크무늬 배경 표시"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "컨트롤:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Chrome 기본값"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "향상됨"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Chrome 기본 컨트롤:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + 마우스휠로 확대/축소"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "마우스휠로 세로 스크롤"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "향상된 컨트롤:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + 마우스휠로 세로 스크롤"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "마우스휠로 확대/축소"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "컨트롤"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "가로 스크롤 시 스크롤 방향 반전"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "회전 시 스크롤 방향 반전"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "세로 스크롤 시 스크롤 방향 반전"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "확대/축소 시 스크롤 방향 반전"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "배경색"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "SVG 이미지의 배경색"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "배경 모드:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "흐림 이미지"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "단색"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "배경 클릭 시 이미지 오버레이 닫기"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "부드러운 액션 애니메이션 활성화"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "이미지 개선 사이트:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "이미지 호스팅 사이트"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "NSFW 표시"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "환경설정"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "이미지 위치:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "하단 중앙"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "하단 왼쪽"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "하단 오른쪽"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "가운데"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "중앙 왼쪽"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "중앙 오른쪽"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "상단 중앙"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "상단 왼쪽"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "상단 오른쪽"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "이미지를 배치하고 브라우저 창 내에 유지"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "\"현재 탭에서 이미지 열기\" 컨텍스트 메뉴 항목 표시"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "시작 확대/축소:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "실제 크기"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "창에 맞춤"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "크면 창에 맞춤"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "\"현재 탭에서 이미지 보기\" 컨텍스트 메뉴 항목 표시"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "방금 배운 컨트롤은 설정 페이지에서 사용자 지정할 수 있습니다."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Enhanced Image Viewer 튜토리얼이 끝났습니다. 완료되면 이 탭을 닫으셔도 됩니다."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer는 내장 이미지 뷰어를 대체합니다. 이 간단한 튜토리얼이 확장 프로그램 사용법을 안내해 드립니다."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "다음"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "확대된 상태에서 왼쪽 마우스 버튼을 누른 채 마우스를 움직여 이미지를 이동합니다."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "이전"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "이미지를 클릭하여 확대/축소 수준을 재설정합니다. 재설정은 창 채우기와 실제 크기 사이를 전환합니다."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Alt 키를 누른 채 마우스휠을 스크롤하여 이미지를 회전합니다."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "확대된 상태에서 Shift 키를 누른 채 마우스휠을 스크롤하여 이미지를 가로로 스크롤합니다."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "확대된 상태에서 Ctrl 키를 누른 채 마우스휠을 스크롤하여 이미지를 세로로 스크롤합니다."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "설정으로 이동"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Enhanced Image Viewer를 설치해 주셔서 감사합니다!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "마우스휠을 스크롤하여 이미지를 확대하거나 축소합니다. 이미지는 커서 방향으로 확대됩니다."
+   }
+}

@@ -1,0 +1,31 @@
+.WikiaLightbox > .media > img {
+  display: none;
+}
+
+#LightboxModal {
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+}
+
+.WikiaLightbox > .media {
+  max-height: unset !important;
+}
+
+.LightboxHeader {
+  opacity: 0 !important;
+  transition: 0.1s linear !important;
+}
+.LightboxHeader:hover {
+  opacity: unset !important;
+}
+
+.LightboxCarousel {
+  opacity: 0 !important;
+  transition: 0.1s linear !important;
+}
+.LightboxCarousel:hover {
+  opacity: unset !important;
+}
+
+/*# sourceMappingURL=run-embedded-enhance-fandom.css.map */

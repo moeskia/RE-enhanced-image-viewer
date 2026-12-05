@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Alla bildmanipuleringsåtgärder är nu mjuka, inklusive zoom, scroll och rotation."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "Bilder kan nu flyttas fritt på skärmen och är inte längre tvingade till mitten/övre vänstra hörnet."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Denna version innebär en stor förändring av hur Enhanced Image Viewer fungerar. Om du märker att något inte fungerar korrekt, meddela mig!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Fixat behandling av HTML-dokument med URL:er som slutar på .svg som SVG-bilder."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Lade till en valfri uppmaning att lämna en recension eller dela feedback efter att ha använt tillägget ett tag."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Fixade tangentbordsgenvägar när Caps Lock är på eller Shift är nedtryckt."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Fixat stöd för bildhostingsajter med föränderliga domäner."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Åtgärdat bildpannorering efter att ha tryckt på mittenmusknappen."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Lagt till alternativ för att stänga bildöverlagring vid klick på bakgrunden."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Aktiverade visning av Reddit-användar- och subreddit-banners."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Särskilt stöd har lagts till för flera nya webbplatser:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "Galleri-bilder har förbättrade kontroller precis som fristående bilder."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "Webbplatsen laddar alltid bilder i gallerier i full storlek."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "Högerklicksmenyn fungerar nu korrekt på bilder och låter dig öppna dem i en ny flik eller visa dem i den aktuella."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "Webbplatsen laddar alltid profilbilder i full storlek."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "När du klickar på en bild öppnas versionen i full storlek i tilläggets overlay i stället för webbplatsens."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Galleri-bilder har förbättrade kontroller precis som fristående bilder."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "Webbplatsen laddar alltid bilder i gallerier i full storlek."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Inlägg med bilder öppnas automatiskt i gallerivyn."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Särskilt stöd har lagts till för Bilibili. Bilder öppnas i full storlek och gallerier har förbättrade kontroller."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Bilder på Instagram laddas nu i full storlek."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Åtgärdat laddning av bilder på Instagram."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Åtgärdat laddning av bilder på Instagram på ytterligare sidor."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Pinterest-bilder, profilbilder och profilbanners laddas nu i full storlek."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Fixat öppning av profil- och bannerbilder på X."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X öppnar inte längre inläggsbilder automatiskt i ett överlägg."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Rättad Reddit-gallerinavigering med piltangenterna."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "Vy kan nu flyttas med piltangenterna. Tangenterna kan ändras i inställningarna."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "Mjuka åtgärdsanimationer kan nu stängas av i inställningarna."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Åtgärdade ett problem där SVG-bilder ibland visades i fel storlek."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Lade till ett alternativ för att använda en suddig bild som bakgrund."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "Markören ändras nu när du panorerar med mittersta musknappen."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "På X stänger ett klick på bakgrunden nu bildöverlägget."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Åtgärdat laddning av profilbilder i full storlek på Instagram."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Åtgärdat laddning av bilder i full storlek på Reddit."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Användning av Shift + D för att ladda ner bilder på Google Photos har åtgärdats."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "Rullriktning för zoom, rotation och vertikal/horisontell rullning kan nu inverteras."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "Ytterligare alternativ för bildplacering har lagts till."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "En avisering visas nu när tillägget uppdateras. Detta kan stängas av."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Lagt till alternativ för att hålla bilden positionerad och inuti webbläsarfönstret."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "Bilder kan nu zoomas genom att trycka på + och - tangenterna. Att hålla Shift medan du trycker på dessa tangenter roterar bilden. Håll Ctrl och Shift för finare rotation."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Lagt till kontroll för att visa en rutad bakgrund."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Att trycka på Alt-tangenten gör inte längre att fliken förlorar fokus."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Förbättringar av bildbeteende vid klick."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Stöd för ytterligare bildgalleri-sidor."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Visa uppdateringsmeddelande endast på förbättrade sidor och endast vid uppdatering."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Fixat kopiering av text efter stängning av bildöverlägg."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Bilder på Reddit laddas nu alltid i full storlek."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Aktiverad piltangentnavigering i Reddit-gallerier."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Aktiverad förbättring av SVG-bilder."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Fixat visning av bild i nuvarande flik som inte fungerade i vissa fall."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Aktiverat ommappning av tangenten för att stänga bildöverlägget."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Har du en idé för nästa uppdatering?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Låt mig veta!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Visa meddelande när tillägget uppdateras"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Version $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Chrome Web Store-sidan"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Upplever du problem på en specifik webbplats? Har du förslag på funktioner eller allmän feedback? Låt oss veta! Du kan kontakta oss via:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Feedbackformulär"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Håll ned Alt när du drar bilden utanför fönstret för standardwebbläsarbeteende."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Visa inte igen"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Stäng"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Ge feedback 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Jag läser varje feedback personligen. Låt mig veta hur jag kan göra Enhanced Image Viewer bättre för dig."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Utrymme för förbättring? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Tack för att du använder Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Det verkar som att Enhanced Image Viewer har blivit en del av din surfrutin, och jag skulle gärna vilja höra vad du tycker."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Lämna en recension ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "En snabb recension hjälper andra användare att upptäcka tillägget och motiverar mig att fortsätta förbättra det."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Älskar du det? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer har uppdaterats till version $VERSION$.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Se vad som är nytt"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer förbättrar även $SITE$!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "Bilibili-bilder"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "Danbooru-bilder"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Detta kan inaktiveras i tilläggsinställningarna."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "Fandom-bilder"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "Fapello-bilder"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "Gelbooru-bilder"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "ImageFap-bilder"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "bildvärdtjänster"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "Instagram-bilder"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Öppna inställningar"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "Pinterest-bilder"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "Pixiv-bilder"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "Reddit-bilder"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "Rule34-bilder"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "Rule34Hentai-bilder"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "X-bilder"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Öppna bild i aktuell flik"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Visa bild i aktuell flik"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Bättre bildvisningsupplevelse i Chrome"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Ändringslogg"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Kontakt"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Inställningar"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Alla kontroller:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + vänsterklick och dra - standard Chrome-beteende"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + mushjul - rotera bild"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - stäng bildöverlägg"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + mushjul - zooma bild"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + mushjul - rulla vertikalt"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - vänd bild horisontellt"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - vänd bild vertikalt"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Vänsterklick - skala bild för att passa fönstret eller till verklig storlek"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Vänsterklick och dra - panorera bild"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Mushjul - rulla vertikalt"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Mushjul - zooma bild"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - flytta vy nedåt / flytta bild uppåt"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - flytta vy åt vänster / flytta bild åt höger"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - flytta vy åt höger / flytta bild åt vänster"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - flytta vy uppåt / flytta bild nedåt"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - pixelera bild"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - rotera bild 90 grader medurs"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - rotera bild 90 grader moturs"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + mushjul - rulla horisontellt"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - visa rutig bakgrund"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Kontroller:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Chrome-standard"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Förbättrade"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Chrome-standardkontroller:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + mushjul för zoomning"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Mushjul för vertikal rullning"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Förbättrade kontroller:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + mushjul för vertikal rullning"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Mushjul för zoomning"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Kontroller"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Invertera rullriktning vid horisontell rullning"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Invertera rullriktning vid rotering"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Invertera rullriktning vid vertikal rullning"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Invertera rullriktning vid zoom"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Bakgrundsfärg"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Bakgrundsfärg för SVG-bilder"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Bakgrundsläge:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Suddig bild"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Enfärgad"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Stäng bildöverlagring vid klick på bakgrunden"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Aktivera mjuka åtgärdsanimationer"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Förbättra bilder på:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Bildvärdtjänster"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "Visa NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Inställningar"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Bildposition:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Option to set the image position to the bottom center",
+      "message": "Nedre mitten"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Option to set the image position to the bottom left",
+      "message": "Nedre vänster"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Option to set the image position to the bottom right",
+      "message": "Nedre höger"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Centrerad"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Option to set the image position to the center left",
+      "message": "Mitten vänster"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Option to set the image position to the center right",
+      "message": "Mitten höger"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Option to set the image position to the top center",
+      "message": "Övre mitten"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Option to set the image position to the top left",
+      "message": "Övre vänster"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Option to set the image position to the top right",
+      "message": "Övre höger"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Håll bilden positionerad och inuti webbläsarfönstret"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "Visa \"Öppna bild i aktuell flik\" i högerklicksmenyn"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Startzoom:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Verklig storlek"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Fyll fönster"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Fyll fönster om större"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "Visa \"Visa bild i aktuell flik\" i högerklicksmenyn"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "Du kan anpassa kontrollerna du just lärt dig på inställningssidan."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Detta avslutar Enhanced Image Viewer-handledningen. Du kan stänga denna flik när du är klar."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer ersätter den inbyggda bildvisaren. Denna korta handledning guidar dig genom hur du använder tillägget."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Nästa"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "När du är inzoomad, håll ned vänster musknapp och flytta musen för att panorera bilden."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Föregående"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Klicka på bilden för att återställa zoomnivån. Zoomåterställning växlar mellan att fylla fönstret och bildens verkliga storlek."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Håll ned Alt-knappen och scrolla med mushjulet för att rotera bilden."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "När du är inzoomad, håll ned Shift-knappen och scrolla med mushjulet för att rulla bilden horisontellt."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "När du är inzoomad, håll ned Ctrl-knappen och scrolla med mushjulet för att rulla bilden vertikalt."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Gå till inställningar"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Tack för att du installerade Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Scrolla med mushjulet för att zooma in och ut bilden. Bilden zoomas mot markören."
+   }
+}

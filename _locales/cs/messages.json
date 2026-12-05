@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Všechny akce manipulace s obrázky jsou nyní plynulé, včetně zoomování, posouvání a otáčení."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "Obrázky lze nyní volně přesouvat po obrazovce a již nejsou nuceně umístěny ve středu/levém horním rohu."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Tato verze přináší zásadní změny ve fungování Enhanced Image Viewer. Pokud si všimnete, že něco nefunguje správně, dejte mi vědět!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Opraveno zacházení s HTML dokumenty s URL adresami končícími na .svg jako s obrázky SVG."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Přidána volitelná výzva k zanechání recenze nebo sdílení zpětné vazby po nějaké době používání rozšíření."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Opraveny klávesové zkratky, když je zapnutý Caps Lock nebo stisknutý Shift."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Opravena podpora pro stránky hostující obrázky s měnícími se doménami."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Opraveno posouvání obrázku po stisknutí prostředního tlačítka myši."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Přidána možnost zavřít překrytí obrázku při kliknutí na pozadí."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Povoleno zobrazení bannerů uživatelů a subredditů Reddit."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Přidána speciální podpora pro několik nových webů:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "Obrázky v galeriích mají vylepšené ovládání stejně jako samostatné obrázky."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "Web vždy načítá obrázky v galeriích v plném rozlišení."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "Kontextová nabídka po kliknutí pravým tlačítkem na obrázcích funguje správně a umožňuje je otevřít v nové kartě nebo zobrazit v aktuální."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "Web vždy načítá profilové fotky v plné velikosti."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "Kliknutí na obrázek jej otevře v plné velikosti v překryvu rozšíření místo v překryvu webu."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Obrázky v galeriích mají vylepšené ovládání stejně jako samostatné obrázky."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "Web vždy načítá obrázky v galeriích v plném rozlišení."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Příspěvky s obrázky se automaticky otevírají v zobrazení galerie."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Přidána speciální podpora pro Bilibili. Obrázky se otevírají v plné velikosti a galerie mají vylepšené ovládání."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Obrázky na Instagramu se nyní načítají v plné velikosti."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Opraveno načítání obrázků na Instagramu."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Opraveno načítání obrázků na Instagramu na dalších stránkách."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Obrázky na Pinterestu, profilové fotky a bannery profilů se nyní načítají v plné velikosti."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Opraveno otevírání profilových a bannerových obrázků na X."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X již automaticky neotevírá obrázky příspěvků v překryvném okně."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Opravena navigace v galerii Redditu pomocí šipek."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "Zobrazení lze nyní pohybovat pomocí šipek. Klávesy lze změnit v nastavení."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "Plynulé animace akcí lze nyní vypnout v nastavení."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Opravili jsme problém, kdy se obrázky SVG někdy zobrazovaly ve špatné velikosti."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Přidána možnost použít rozmazaný obrázek jako pozadí."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "Kurzor se nyní mění při posouvání prostředním tlačítkem myši."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "Na X nyní kliknutí na pozadí zavře překryv obrázku."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Opraveno načítání profilových fotek v plné velikosti na Instagramu."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Opraveno načítání obrázků v plné velikosti na Redditu."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Použití Shift + D pro stahování obrázků na Google Photos bylo opraveno."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "Směr rolování pro přibližování, otáčení a svislé/vodorovné posouvání lze nyní obrátit."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "Přidány další možnosti umístění obrázku."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "Nyní se zobrazuje oznámení při aktualizaci rozšíření. Toto lze vypnout."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Přidána možnost udržet obrázek umístěný a uvnitř okna prohlížeče."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "Obrázky lze nyní přibližovat stisknutím kláves + a -. Držení Shift při stisknutí těchto kláves otáčí obrázek. Držte Ctrl a Shift pro jemnější otáčení."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Přidáno ovládání pro zobrazení šachovnicového pozadí."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Stisknutí klávesy Alt již nezpůsobuje ztrátu zaměření karty."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Vylepšení chování obrázku při kliknutí."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Podpora pro další stránky s galeriemi obrázků."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Zobrazit oznámení o aktualizaci pouze na vylepšených stránkách a pouze při aktualizaci."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Opraveno kopírování textu po zavření překrytí obrázku."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Obrázky na Redditu se nyní vždy načítají v plné velikosti."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Povolena navigace pomocí šipek v galeriích Reddit."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Povoleno vylepšování obrázků SVG."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Opraveno zobrazení obrázku v aktuální kartě, které nefungovalo v určitých případech."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Povoleno přemapování klávesy pro zavření překrytí obrázku."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Máte nápad na další aktualizaci?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Dejte mi vědět!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Zobrazit oznámení při aktualizaci rozšíření"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Verze $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Stránka Chrome Web Store"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Máte problémy na konkrétní webové stránce? Máte návrh na funkci nebo obecnou zpětnou vazbu? Dejte nám prosím vědět! Můžete nás kontaktovat prostřednictvím:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Formulář zpětné vazby"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Při tažení obrázku mimo okno podržte Alt pro zachování výchozího chování prohlížeče."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Příště nezobrazovat"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Zavřít"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Pošli zpětnou vazbu 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Každou zpětnou vazbu čtu osobně. Dejte mi vědět, jak mohu udělat Enhanced Image Viewer pro vás lepším."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Prostor pro zlepšení? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Děkujeme, že používáte Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Vypadá to, že se Enhanced Image Viewer stal součástí vašeho prohlížení, a rád bych slyšel, co si myslíte."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Zanechat recenzi ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "Rychlá recenze pomáhá ostatním uživatelům rozšíření objevit a motivuje mě ho dále vylepšovat."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Líbí se vám? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer byl aktualizován na verzi $VERSION$.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Podívejte se, co je nového"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer také vylepšuje $SITE$!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "obrázky Bilibili"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "obrázky na Danbooru"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Toto lze vypnout v nastavení rozšíření."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "obrázky na Fandomu"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "obrázky na Fapello"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "obrázky na Gelbooru"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "obrázky na ImageFap"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "stránky pro hostování obrázků"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "obrázky na Instagramu"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Otevřít nastavení"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "obrázky na Pinterestu"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "obrázky na Pixivu"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "obrázky na Redditu"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "obrázky na Rule34"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "obrázky na Rule34Hentai"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "obrázky na X"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Otevřít obrázek v aktuální kartě"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Zobrazit obrázek v aktuální kartě"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Lepší zážitek z prohlížení obrázků v Chrome"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Historie aktualizací"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Kontakt"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Nastavení"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Všechna ovládání:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + tažení levým tlačítkem myši - výchozí chování Chrome"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + kolečko myši - otočit obrázek"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - zavřít překrytí obrázku"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + kolečko myši - přiblížit obrázek"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + kolečko myši - posouvat svisle"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - překlopit obrázek vodorovně"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - překlopit obrázek svisle"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Kliknutí levým tlačítkem myši - přizpůsobit obrázek oknu nebo na skutečnou velikost"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Tažení levým tlačítkem myši - posunout obrázek"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Kolečko myši - posouvat svisle"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Kolečko myši - přiblížit obrázek"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - posunout zobrazení dolů / posunout obrázek nahoru"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - posunout zobrazení doleva / posunout obrázek doprava"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - posunout zobrazení doprava / posunout obrázek doleva"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - posunout zobrazení nahoru / posunout obrázek dolů"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - pixelovat obrázek"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - otočit obrázek o 90 stupňů po směru hodinových ručiček"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - otočit obrázek o 90 stupňů proti směru hodinových ručiček"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + kolečko myši - posouvat vodorovně"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - zobrazit šachovnicové pozadí"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Ovládání:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Výchozí Chrome"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Vylepšené"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Výchozí ovládání Chrome:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + kolečko myši pro přibližování"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Kolečko myši pro svislé posouvání"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Vylepšené ovládání:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + kolečko myši pro svislé posouvání"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Kolečko myši pro přibližování"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Ovládání"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Obrátit směr rolování při vodorovném posouvání"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Obrátit směr rolování při otáčení"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Obrátit směr rolování při svislém posouvání"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Obrátit směr rolování při přibližování"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Barva pozadí"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Barva pozadí pro obrázky SVG"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Režim pozadí:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Rozmazaný obrázek"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Jednolitá barva"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Zavřít překrytí obrázku při kliknutí na pozadí"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Povolit plynulé animace akcí"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Vylepšit obrázky na:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Stránky pro hostování obrázků"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "Zobrazit NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Předvolby"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Pozice obrázku:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "Uprostřed dole"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "Vlevo dole"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "Vpravo dole"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Na střed"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "Vlevo uprostřed"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "Vpravo uprostřed"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "Uprostřed nahoře"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "Vlevo nahoře"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "Vpravo nahoře"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Udržet obrázek umístěný a uvnitř okna prohlížeče"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "Zobrazit položku kontextové nabídky \"Otevřít obrázek v aktuální kartě\""
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Počáteční přiblížení:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Skutečná velikost"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Vyplnit okno"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Vyplnit okno, pokud je větší"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "Zobrazit položku kontextové nabídky \"Zobrazit obrázek v aktuální kartě\""
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "Ovládání, které jste se právě naučili, můžete přizpůsobit na stránce nastavení."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Tím končí tutoriál Enhanced Image Viewer. Až budete hotovi, můžete tuto kartu zavřít."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer nahrazuje vestavěný prohlížeč obrázků. Tento krátký tutoriál vás provede používáním rozšíření."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Další"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "Při přiblížení podržte levé tlačítko myši a pohybujte myší pro posun obrázku."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Předchozí"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Kliknutím na obrázek resetujete úroveň přiblížení. Resetování přiblížení přepíná mezi vyplněním okna a skutečnou velikostí obrázku."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Podržte tlačítko Alt a otáčejte kolečkem myši pro otočení obrázku."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "Při přiblížení podržte tlačítko Shift a otáčejte kolečkem myši pro vodorovné posouvání obrázku."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "Při přiblížení podržte tlačítko Ctrl a otáčejte kolečkem myši pro svislé posouvání obrázku."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Přejít do nastavení"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Děkujeme za instalaci Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Otáčením kolečka myši můžete obrázek přiblížit nebo oddálit. Obrázek se přibližuje směrem ke kurzoru."
+   }
+}

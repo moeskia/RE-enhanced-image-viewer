@@ -1,0 +1,92 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Enhanced Image Viewer"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "enabled": true,
+        "id": "ruleset_1",
+        "path": "rules.json"
+      }
+    ]
+  },
+  "default_locale": "en",
+  "description": "__MSG_manifest_description__",
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "24": "icons/icon24.png",
+    "32": "icons/icon32.png",
+    "64": "icons/icon64.png",
+    "96": "icons/icon96.png"
+  },
+  "manifest_version": 3,
+  "name": "__MSG_manifest_name__",
+  "options_ui": {
+    "open_in_tab": true,
+    "page": "options.html"
+  },
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "webNavigation",
+    "scripting",
+    "declarativeNetRequest"
+  ],
+  "version": "6.21",
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "show-review-modal.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://*.reddit.com/*"
+      ],
+      "resources": [
+        "run-embedded-enhance-reddit.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://*.fandom.com/*"
+      ],
+      "resources": [
+        "run-embedded-enhance-fandom.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "resources": [
+        "run-embedded-enhance-x.css"
+      ]
+    }
+  ]
+}

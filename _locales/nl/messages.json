@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Alle afbeeldingsbewerkingen zijn nu vloeiend, inclusief zoomen, scrollen en roteren."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "Afbeeldingen kunnen nu vrij over het scherm worden verplaatst en worden niet langer geforceerd in het midden/bovenhoek geplaatst."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Deze versie brengt een grote vernieuwing in de werking van Enhanced Image Viewer. Als je merkt dat iets niet goed werkt, laat het me weten!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Het behandelen van HTML-documenten met URL's die eindigen op .svg als SVG-afbeeldingen is opgelost."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Optionele prompt toegevoegd om een beoordeling achter te laten of feedback te delen na het gebruik van de extensie voor een tijd."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Sneltoetsen hersteld wanneer Caps Lock is ingeschakeld of Shift is ingedrukt."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Ondersteuning voor afbeeldingshostingsites met wisselende domeinen hersteld."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Beeldverschuiving na het indrukken van de middelste muisknop hersteld."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Optie toegevoegd om de afbeeldingsoverlay te sluiten bij klikken op de achtergrond."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Weergave van Reddit-gebruikers- en subredditbanners ingeschakeld."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Speciale ondersteuning toegevoegd voor meerdere nieuwe sites:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "Galerijafbeeldingen hebben verbeterde bedieningselementen net als losse afbeeldingen."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "De site laadt afbeeldingen in galerijen altijd in volledige grootte."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "Het contextmenu bij rechtsklikken werkt nu correct op afbeeldingen, zodat je ze in een nieuw tabblad kunt openen of in het huidige kunt bekijken."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "De site laadt profielfoto's nu altijd op volledige grootte."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "Door op een afbeelding te klikken wordt de versie op volledige grootte geopend in de overlay van de extensie in plaats van die van de site."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Galerijafbeeldingen hebben verbeterde bedieningselementen net als losse afbeeldingen."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "De site laadt afbeeldingen in galerijen altijd in volledige grootte."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Berichten met afbeeldingen worden automatisch in de galerieweergave geopend."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Speciale ondersteuning toegevoegd voor Bilibili. Afbeeldingen worden op volledige grootte geopend en galerijen hebben verbeterde bediening."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Afbeeldingen op Instagram worden nu in volledige grootte geladen."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Het laden van afbeeldingen op Instagram is opgelost."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Het laden van afbeeldingen op Instagram op extra pagina's is opgelost."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Pinterest-afbeeldingen, profielfoto's en profielbanners worden nu in volledige grootte geladen."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Het openen van profiel- en bannerafbeeldingen op X is hersteld."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X opent berichtafbeeldingen niet meer automatisch in een overlay."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Reddit-galerijnavigatie met pijltoetsen hersteld."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "Weergave kan nu worden verplaatst met de pijltjestoetsen. De toetsen kunnen worden gewijzigd in de instellingen."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "Vloeiende actie-animaties kunnen nu worden uitgeschakeld in de instellingen."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Een probleem opgelost waarbij SVG-afbeeldingen soms in de verkeerde grootte werden weergegeven."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Optie toegevoegd om een wazige afbeelding als achtergrond te gebruiken."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "De cursor verandert nu tijdens pannen met de middelste muisknop."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "Op X sluit een klik op de achtergrond nu de afbeeldingsoverlay."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Het laden van profielfoto's op volledige grootte op Instagram is opgelost."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Het laden van afbeeldingen op volledige grootte op Reddit is opgelost."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Het gebruik van Shift + D om afbeeldingen te downloaden op Google Photos is opgelost."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "Scrollrichting voor zoomen, roteren en verticaal/horizontaal scrollen kan nu worden omgekeerd."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "Aanvullende opties voor afbeeldingpositionering toegevoegd."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "Er wordt nu een melding getoond wanneer de extensie wordt bijgewerkt. Dit kan worden uitgeschakeld."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Optie toegevoegd om afbeelding gepositioneerd en binnen browservenster te houden."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "Afbeeldingen kunnen nu worden ingezoomd door op de + en - toetsen te drukken. Shift ingedrukt houden terwijl je deze toetsen indrukt roteert de afbeelding. Houd Ctrl en Shift ingedrukt voor fijnere rotatie."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Besturing toegevoegd voor het tonen van een geblokte achtergrond."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Het indrukken van de Alt-toets zorgt er niet meer voor dat het tabblad de focus verliest."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Verbeteringen aan afbeeldingsgedrag bij klikken."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Ondersteuning voor aanvullende afbeeldingsgalerij-sites."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Toon update-melding alleen op verbeterde pagina's en alleen bij updates."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Het kopiëren van tekst na het sluiten van de afbeeldingsoverlay is gerepareerd."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Afbeeldingen op Reddit worden nu altijd in volledige grootte geladen."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Pijltjestoetsnavigatie in Reddit-galerijen ingeschakeld."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Verbetering van SVG-afbeeldingen ingeschakeld."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Afbeelding weergeven in huidige tabblad werkte niet in bepaalde gevallen, dit is opgelost."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Het opnieuw toewijzen van de toets voor het sluiten van de afbeeldingsoverlay is ingeschakeld."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Heb je een idee voor de volgende update?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Laat het me weten!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Toon melding wanneer de extensie wordt bijgewerkt"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Versie $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Chrome Web Store-pagina"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Ondervindt u problemen op een specifieke website? Heeft u een suggestie voor een functie of algemene feedback? Laat het ons weten! U kunt contact opnemen via:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Feedbackformulier"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Houd Alt ingedrukt bij het slepen van de afbeelding uit het venster voor standaard browsergedrag."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Niet meer tonen"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Sluiten"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Geef feedback 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Ik lees elke feedback persoonlijk. Laat me weten hoe ik Enhanced Image Viewer beter voor u kan maken."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Ruimte voor verbetering? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Bedankt voor het gebruik van Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Het lijkt erop dat Enhanced Image Viewer deel is geworden van uw browsroutine, en ik zou graag horen wat u ervan vindt."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Laat een beoordeling achter ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "Een snelle review helpt andere gebruikers de extensie te ontdekken en motiveert me om het te blijven verbeteren."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Bevalt het? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer is bijgewerkt naar versie $VERSION$.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Bekijk wat er nieuw is"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer verbetert ook $SITE$!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "Bilibili-afbeeldingen"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "Danbooru-afbeeldingen"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Dit kan worden uitgeschakeld in de extensie-instellingen."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "Fandom-afbeeldingen"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "Fapello-afbeeldingen"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "Gelbooru-afbeeldingen"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "ImageFap-afbeeldingen"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "afbeeldingshostingsites"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "Instagram-afbeeldingen"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Instellingen openen"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "Pinterest-afbeeldingen"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "Pixiv-afbeeldingen"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "Reddit-afbeeldingen"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "Rule34-afbeeldingen"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "Rule34Hentai-afbeeldingen"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "X-afbeeldingen"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Afbeelding openen in huidig tabblad"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Afbeelding bekijken in huidig tabblad"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Betere Chrome afbeeldingsweergave-ervaring"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Wijzigingslogboek"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Contact"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Instellingen"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Alle besturing:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + linkermuisknop slepen - standaard Chrome-gedrag"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + muiswiel - afbeelding draaien"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - afbeeldingsoverlay sluiten"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + muiswiel - afbeelding zoomen"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + muiswiel - verticaal scrollen"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - afbeelding horizontaal spiegelen"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - afbeelding verticaal spiegelen"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Linkermuisknop klik - afbeelding schalen naar vensterpassing of werkelijke grootte"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Linkermuisknop slepen - afbeelding pannen"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Muiswiel - verticaal scrollen"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Muiswiel - afbeelding zoomen"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - weergave omlaag bewegen / afbeelding omhoog bewegen"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - weergave naar links bewegen / afbeelding naar rechts bewegen"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - weergave naar rechts bewegen / afbeelding naar links bewegen"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - weergave omhoog bewegen / afbeelding omlaag bewegen"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - pixeleren afbeelding"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - afbeelding 90 graden rechtsom draaien"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - afbeelding 90 graden linksom draaien"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + muiswiel - horizontaal scrollen"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - schaakbord achtergrond tonen"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Besturing:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Chrome standaard"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Verbeterd"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Chrome standaardbesturing:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + muiswiel voor zoomen"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Muiswiel voor verticaal scrollen"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Verbeterde besturing:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + muiswiel voor verticaal scrollen"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Muiswiel voor zoomen"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Besturing"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Scrollrichting omkeren bij horizontaal scrollen"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Scrollrichting omkeren bij roteren"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Scrollrichting omkeren bij verticaal scrollen"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Scrollrichting omkeren bij zoomen"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Achtergrondkleur"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Achtergrondkleur voor SVG-afbeeldingen"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Achtergrondmodus:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Vervaagde afbeelding"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Effen kleur"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Sluit afbeeldingsoverlay bij klikken op achtergrond"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Vloeiende actie-animaties inschakelen"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Afbeeldingen verbeteren op:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Afbeeldingshostingsites"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "NSFW tonen"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Voorkeuren"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Afbeeldingspositie:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "Midden onder"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "Linksonder"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "Rechtsonder"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Centreren"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "Midden links"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "Midden rechts"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "Midden boven"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "Linksboven"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "Rechtsboven"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Afbeelding gepositioneerd en binnen browservenster houden"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "\"Afbeelding openen in huidig tabblad\" contextmenu-item tonen"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Startzoom:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Werkelijke grootte"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Venster vullen"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Venster vullen indien groter"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "\"Afbeelding bekijken in huidig tabblad\" contextmenu-item tonen"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "U kunt de besturing die u zojuist heeft geleerd aanpassen op de instellingenpagina."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Dit is het einde van de Enhanced Image Viewer tutorial. U kunt dit tabblad sluiten wanneer u klaar bent."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer vervangt de ingebouwde afbeeldingsviewer. Deze korte tutorial begeleidt u bij het gebruik van de extensie."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Volgende"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "Houd tijdens het inzoomen de linkermuisknop ingedrukt en beweeg de muis om de afbeelding te pannen."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Vorige"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Klik op de afbeelding om het zoomniveau te resetten. Zoom reset wisselt tussen het vullen van het venster en de werkelijke grootte van de afbeelding."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Houd de Alt-toets ingedrukt en scroll met het muiswiel om de afbeelding te draaien."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "Houd tijdens het inzoomen de Shift-toets ingedrukt en scroll met het muiswiel om de afbeelding horizontaal te scrollen."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "Houd tijdens het inzoomen de Ctrl-toets ingedrukt en scroll met het muiswiel om de afbeelding verticaal te scrollen."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Ga naar instellingen"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Bedankt voor het installeren van Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Scroll met het muiswiel om de afbeelding in en uit te zoomen. De afbeelding wordt ingezoomd richting de cursor."
+   }
+}

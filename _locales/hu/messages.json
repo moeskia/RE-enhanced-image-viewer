@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Minden képmódosítási művelet mostantól sima, beleértve a nagyítást, görgetést és forgatást."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "A képek mostantól szabadon mozgathatók a képernyőn, és nem kényszerülnek a középre/bal felső sarokba."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Ez a verzió jelentős átalakítást hoz az Enhanced Image Viewer működésében. Ha valami nem működik megfelelően, kérlek jelezd!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Javítva a .svg végződésű URL-ekkel rendelkező HTML dokumentumok SVG képként való kezelése."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Opcionális felszólítás hozzáadva értékelés írására vagy visszajelzés megosztására a bővítmény egy ideig tartó használata után."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Javítva lettek a billentyűparancsok, amikor a Caps Lock be van kapcsolva vagy a Shift le van nyomva."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Javítva lett a képtárhely oldalak támogatása változó domain-ekkel."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Javítva a képeltolás a középső egérgomb megnyomása után."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Hozzáadva lehetőség a képátfedés bezárására háttérre kattintáskor."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Engedélyezve a Reddit felhasználói és subreddit banner megjelenítése."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Különleges támogatás került több új webhelyhez:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "A galériaképek ugyanazokat a továbbfejlesztett vezérlőket kapják, mint az önálló képek."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "Az oldal mindig teljes méretben tölti be a galériák képeit."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "A jobb gombos helyi menü megfelelően működik a képeken, így megnyithatók új lapon vagy megtekinthetők az aktuálisban."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "Az oldal mindig teljes méretben tölti be a profilképeket."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "A képre kattintva a teljes méret nyílik meg a bővítmény fedvényében, nem pedig az oldaléban."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "A galériaképek ugyanazokat a továbbfejlesztett vezérlőket kapják, mint az önálló képek."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "Az oldal mindig teljes méretben tölti be a galériák képeit."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "A képeket tartalmazó bejegyzések automatikusan megnyílnak galérianézetben."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Különleges támogatás került a Bilibili-hoz. A képek teljes méretben nyílnak meg, a galériák pedig továbbfejlesztett vezérlőkkel rendelkeznek."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Az Instagramon lévő képek mostantól teljes méretben töltődnek be."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Javítva a képek betöltése az Instagramon."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Javítva a képek betöltése az Instagramon további oldalakon."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "A Pinterest képek, profilképek és profilbannerek mostantól teljes méretben töltődnek be."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Javítva a profil- és bannerképek megnyitása az X-en."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "Az X többé nem nyitja meg automatikusan a bejegyzések képeit egy átfedésben."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Javítva a Reddit galéria navigációja a nyílbillentyűkkel."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "A nézet most már mozgatható a nyílbillentyűkkel. A billentyűk megváltoztathatók a beállításokban."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "A sima művelet animációk most már kikapcsolhatók a beállításokban."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Javítottunk egy hibát, amely miatt az SVG-képek néha rossz méretben jelentek meg."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Új lehetőség: elmosott kép használata háttérként."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "A kurzor most megváltozik a középső egérgombos mozgatás közben."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "Az X-en a háttérre kattintva most bezárható a képréteg."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Javítva a profilképek teljes méretű betöltése az Instagramon."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Javítva a képek teljes méretű betöltése a Redditen."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "A Shift + D használata képek letöltéséhez a Google Photos-ban javítva lett."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "A görgetési irány nagyításnál, forgatásnál és függőleges/vízszintes görgetésnél most már megfordítható."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "További képelhelyezési lehetőségek hozzáadva."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "Értesítés jelenik meg, amikor a kiterjesztés frissül. Ez kikapcsolható."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Hozzáadott lehetőség a kép pozicionálására és böngésző ablakon belül tartására."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "A képek most már nagyíthatók a + és - billentyűk megnyomásával. A Shift lenyomva tartása ezen billentyűk megnyomása közben elforgatja a képet. Tartsa lenyomva a Ctrl és Shift billentyűket finomabb forgatáshoz."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Hozzáadva a sakktábla háttér megjelenítésének vezérlése."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Az Alt billentyű megnyomása már nem okozza a lap fókuszának elvesztését."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Javítások a kép viselkedésében kattintáskor."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Támogatás további képgaléria oldalakhoz."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Frissítési értesítés megjelenítése csak a továbbfejlesztett oldalakon és csak frissítéskor."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Javítva a szöveg másolása a kép átfedés bezárása után."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "A Reddit képei mostantól mindig teljes méretben töltődnek be."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Engedélyezve a nyílbillentyűs navigáció a Reddit galériákban."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Engedélyezve az SVG képek javítása."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Javítva a kép megtekintése az aktuális lapon, amely bizonyos esetekben nem működött."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Engedélyezve a kép átfedés bezárásához használt billentyű újramegfeleltetése."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Van ötlete a következő frissítéshez?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Tudassa velem!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Értesítés megjelenítése a kiterjesztés frissítésekor"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Verzió $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Chrome Webáruház oldal"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Problémát tapasztal egy adott weboldalon? Van funkció javaslata vagy általános visszajelzése? Kérjük, tudassa velünk! Az alábbi módokon érhet el minket:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Visszajelzési űrlap"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Tartsa lenyomva az Alt gombot, amikor a képet az ablakból kihúzza az alapértelmezett böngésző viselkedéshez."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Ne jelenjen meg újra"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Bezárás"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Küldj visszajelzést 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Minden visszajelzést személyesen elolvasok. Mondja el, hogyan tehetnénk jobbá az Enhanced Image Viewert az Ön számára."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Van hova fejlődni? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Köszönjük, hogy használja az Enhanced Image Viewert! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Úgy tűnik, az Enhanced Image Viewer a böngészési rutinjának részévé vált, és szeretném hallani, mit gondol róla."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Írj értékelést ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "Egy gyors értékelés segít más felhasználóknak felfedezni a bővítményt, és motivál, hogy tovább fejlesszem."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Tetszik? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Az Enhanced Image Viewer frissítve lett a(z) $VERSION$ verzióra.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Újdonságok megtekintése"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Az Enhanced Image Viewer javítja a(z) $SITE$ működését is!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "Bilibili képek"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "Danbooru képek"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Ez kikapcsolható a bővítmény beállításaiban."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "Fandom képek"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "Fapello képek"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "Gelbooru képek"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "ImageFap képek"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "képmegosztó oldalak"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "Instagram képek"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Beállítások megnyitása"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "Pinterest képek"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "Pixiv képek"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "Reddit képek"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "Rule34 képek"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "Rule34Hentai képek"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "X képek"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Kép megnyitása az aktuális lapon"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Kép megtekintése az aktuális lapon"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Jobb Chrome képnézegető élmény"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Változásnapló"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Kapcsolat"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Beállítások"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Összes vezérlő:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + Bal egérgomb húzása - alapértelmezett Chrome viselkedés"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + Egérgörgő - kép forgatása"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - kép átfedés bezárása"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + Egérgörgő - kép nagyítása"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + Egérgörgő - függőleges görgetés"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - kép vízszintes tükrözése"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - kép függőleges tükrözése"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Bal egérgomb kattintás - kép méretezése az ablakhoz vagy tényleges méretre"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Bal egérgomb húzása - kép mozgatása"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Egérgörgő - függőleges görgetés"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Egérgörgő - kép nagyítása"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - nézet mozgatása lefelé / kép mozgatása felfelé"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - nézet mozgatása balra / kép mozgatása jobbra"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - nézet mozgatása jobbra / kép mozgatása balra"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - nézet mozgatása felfelé / kép mozgatása lefelé"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - kép pixelesítése"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - kép forgatása 90 fokkal az óramutató járásával megegyezően"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - kép forgatása 90 fokkal az óramutató járásával ellentétesen"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + Egérgörgő - vízszintes görgetés"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - sakktábla háttér megjelenítése"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Vezérlők:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Chrome alapértelmezett"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Továbbfejlesztett"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Chrome alapértelmezett vezérlők:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + egérgörgő a nagyításhoz"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Egérgörgő a függőleges görgetéshez"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Továbbfejlesztett vezérlők:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + egérgörgő a függőleges görgetéshez"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Egérgörgő a nagyításhoz"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Vezérlők"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Görgetési irány megfordítása vízszintes görgetéskor"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Görgetési irány megfordítása forgatáskor"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Görgetési irány megfordítása függőleges görgetéskor"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Görgetési irány megfordítása nagyításkor"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Háttérszín"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Háttérszín SVG képekhez"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Háttér mód:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Elmosódott kép"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Egyszínű"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Képátfedés bezárása háttérre kattintáskor"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Sima művelet animációk engedélyezése"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Képek javítása itt:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Képmegosztó oldalak"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "NSFW megjelenítése"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Beállítások"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Kép pozíciója:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "Alsó közép"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "Bal alsó"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "Jobb alsó"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Középre"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "Bal közép"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "Jobb közép"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "Felső közép"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "Bal felső"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "Jobb felső"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Kép pozicionálása és böngésző ablakon belül tartása"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "\"Kép megnyitása az aktuális lapon\" helyi menüelem megjelenítése"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Kezdő nagyítás:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Tényleges méret"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Ablak kitöltése"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Ablak kitöltése, ha nagyobb"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "\"Kép megtekintése az aktuális lapon\" helyi menüelem megjelenítése"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "Az imént megtanult vezérlőket a beállítások oldalon testreszabhatja."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Ezzel véget ért az Enhanced Image Viewer útmutató. Ha végzett, bezárhatja ezt a lapot."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Az Enhanced Image Viewer lecseréli a beépített képnézegetőt. Ez a rövid útmutató végigvezeti a bővítmény használatán."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Következő"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "Nagyítás közben tartsa lenyomva a bal egérgombot és mozgassa az egeret a kép mozgatásához."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Előző"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Kattintson a képre a nagyítási szint visszaállításához. A nagyítás visszaállítása váltakozik az ablak kitöltése és a kép tényleges mérete között."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Tartsa lenyomva az Alt gombot és görgesse az egérgörgőt a kép forgatásához."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "Nagyítás közben tartsa lenyomva a Shift gombot és görgesse az egérgörgőt a kép vízszintes görgetéséhez."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "Nagyítás közben tartsa lenyomva a Ctrl gombot és görgesse az egérgörgőt a kép függőleges görgetéséhez."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Ugrás a beállításokhoz"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Köszönjük, hogy telepítette az Enhanced Image Viewer bővítményt!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Görgesse az egérgörgőt a kép nagyításához vagy kicsinyítéséhez. A kép a kurzor felé nagyítódik."
+   }
+}

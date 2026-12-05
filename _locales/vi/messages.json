@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Tất cả các thao tác với hình ảnh giờ đây mượt mà hơn, bao gồm phóng to/thu nhỏ, cuộn và xoay."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "Hình ảnh giờ đây có thể được di chuyển tự do trên màn hình và không còn bị ép vào giữa/góc trên bên trái nữa."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Phiên bản này mang đến một sự cải tiến lớn về cách Enhanced Image Viewer hoạt động. Nếu bạn nhận thấy điều gì đó không hoạt động đúng, hãy cho tôi biết!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Đã sửa lỗi xử lý tài liệu HTML có URL kết thúc bằng .svg như hình ảnh SVG."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Đã thêm một lời nhắc tùy chọn để để lại đánh giá hoặc chia sẻ phản hồi sau khi sử dụng tiện ích mở rộng một thời gian."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Đã sửa lỗi phím tắt khi Caps Lock đang bật hoặc Shift đang được nhấn."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Đã sửa hỗ trợ cho các trang lưu trữ hình ảnh với tên miền thay đổi."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Đã sửa lỗi di chuyển hình ảnh sau khi nhấn nút giữa chuột."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Đã thêm tùy chọn đóng lớp phủ hình ảnh khi nhấp vào nền."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Đã bật xem banner của người dùng và subreddit Reddit."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Đã bổ sung hỗ trợ đặc biệt cho một số trang web mới:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "Hình ảnh trong thư viện có các điều khiển nâng cao giống như ảnh đơn lẻ."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "Trang web luôn tải hình ảnh trong thư viện ở kích thước tối đa."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "Trình đơn chuột phải hoạt động chính xác trên hình ảnh, cho phép mở trong thẻ mới hoặc xem ngay trong thẻ hiện tại."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "Trang web luôn tải ảnh hồ sơ ở kích thước đầy đủ."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "Nhấp vào hình ảnh sẽ mở phiên bản kích thước đầy đủ trong lớp phủ của tiện ích mở rộng thay vì của trang web."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Hình ảnh trong thư viện có các điều khiển nâng cao giống như ảnh đơn lẻ."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "Trang web luôn tải hình ảnh trong thư viện ở kích thước tối đa."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Bài đăng có hình ảnh tự động mở ở chế độ xem thư viện."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Đã bổ sung hỗ trợ đặc biệt cho Bilibili. Hình ảnh được mở ở kích thước đầy đủ và thư viện có các điều khiển nâng cao."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Hình ảnh trên Instagram giờ được tải ở kích thước đầy đủ."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Đã khắc phục việc tải hình ảnh trên Instagram."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Đã khắc phục việc tải hình ảnh trên Instagram ở các trang bổ sung."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Hình ảnh Pinterest, ảnh hồ sơ và banner hồ sơ hiện được tải ở kích thước đầy đủ."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Đã sửa lỗi mở ảnh hồ sơ và ảnh bìa trên X."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X không còn tự động mở hình ảnh bài đăng trong lớp phủ nữa."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Sửa lỗi điều hướng thư viện Reddit bằng phím mũi tên."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "Chế độ xem hiện có thể được di chuyển bằng các phím mũi tên. Các phím có thể được thay đổi trong cài đặt."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "Hoạt ảnh hành động mượt mà giờ đây có thể được tắt trong cài đặt."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Đã sửa lỗi khiến ảnh SVG đôi khi hiển thị sai kích thước."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Đã thêm tùy chọn dùng ảnh làm mờ làm nền."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "Con trỏ giờ sẽ thay đổi khi kéo bằng nút chuột giữa."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "Trên X, nhấp vào nền giờ sẽ đóng lớp phủ hình ảnh."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Đã khắc phục việc tải ảnh hồ sơ ở kích thước đầy đủ trên Instagram."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Đã khắc phục việc tải hình ảnh ở kích thước đầy đủ trên Reddit."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Sử dụng Shift + D để tải xuống hình ảnh trên Google Photos đã được sửa."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "Hướng cuộn cho zoom, xoay và cuộn dọc/ngang giờ đây có thể được đảo ngược."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "Đã thêm các tùy chọn vị trí hình ảnh bổ sung."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "Thông báo hiện được hiển thị khi tiện ích được cập nhật. Điều này có thể tắt."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Đã thêm tùy chọn giữ hình ảnh được định vị và trong cửa sổ trình duyệt."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "Hình ảnh giờ đây có thể được phóng to bằng cách nhấn các phím + và -. Giữ Shift khi nhấn các phím này sẽ xoay hình ảnh. Giữ Ctrl và Shift để xoay tinh tế hơn."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Đã thêm điều khiển để hiển thị nền ô vuông."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Nhấn phím Alt không còn làm tab mất tiêu điểm."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Cải thiện hành vi hình ảnh khi nhấp chuột."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Hỗ trợ các trang thư viện hình ảnh bổ sung."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Hiển thị thông báo cập nhật chỉ trên các trang được cải tiến và chỉ khi cập nhật."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Đã sửa lỗi sao chép văn bản sau khi đóng lớp phủ hình ảnh."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Hình ảnh trên Reddit giờ đây luôn được tải ở kích thước đầy đủ."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Đã bật điều hướng bằng phím mũi tên trong thư viện Reddit."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Đã bật cải thiện hình ảnh SVG."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Đã sửa lỗi xem hình ảnh trong tab hiện tại không hoạt động trong một số trường hợp."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Đã bật ánh xạ lại phím để đóng lớp phủ hình ảnh."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Bạn có ý tưởng cho bản cập nhật tiếp theo không?"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Hãy cho tôi biết!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Hiển thị thông báo khi tiện ích được cập nhật"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Phiên bản $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Trang Chrome Web Store"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Gặp vấn đề trên một trang web cụ thể? Có đề xuất tính năng hoặc phản hồi chung? Vui lòng cho chúng tôi biết! Bạn có thể liên hệ qua:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Biểu mẫu phản hồi"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Giữ Alt khi kéo ảnh ra khỏi cửa sổ để giữ hành vi mặc định của trình duyệt."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Không hiển thị lại"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Đóng"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Hãy gửi phản hồi 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Tôi đọc từng phản hồi một cách cá nhân. Hãy cho tôi biết làm thế nào để Enhanced Image Viewer hoạt động tốt hơn cho bạn."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Cần cải thiện? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Cảm ơn bạn đã sử dụng Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Có vẻ như Enhanced Image Viewer đã trở thành một phần trong thói quen duyệt web của bạn, và tôi rất muốn nghe ý kiến của bạn."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Hãy để lại đánh giá ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "Một đánh giá nhanh giúp người dùng khác khám phá tiện ích mở rộng và thúc đẩy tôi tiếp tục cải thiện nó."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Thích nó? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer đã được cập nhật lên phiên bản $VERSION$.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Xem có gì mới"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer cũng cải thiện $SITE$!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "ảnh Bilibili"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "ảnh Danbooru"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Có thể tắt tính năng này trong cài đặt tiện ích mở rộng."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "ảnh Fandom"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "ảnh Fapello"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "ảnh Gelbooru"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "ảnh ImageFap"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "các trang lưu trữ ảnh"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "ảnh Instagram"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Mở cài đặt"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "ảnh Pinterest"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "ảnh Pixiv"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "ảnh Reddit"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "ảnh Rule34"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "ảnh Rule34Hentai"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "ảnh X"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Mở ảnh trong tab hiện tại"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Xem ảnh trong tab hiện tại"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Trải nghiệm xem ảnh tốt hơn trên Chrome"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Nhật ký thay đổi"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Liên hệ"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Cài đặt"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Tất cả điều khiển:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + Kéo chuột trái - hành vi mặc định của Chrome"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + Con lăn chuột - xoay ảnh"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - đóng lớp phủ hình ảnh"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + Con lăn chuột - zoom ảnh"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + Con lăn chuột - cuộn dọc"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - lật ảnh theo chiều ngang"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - lật ảnh theo chiều dọc"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Click chuột trái - thu phóng ảnh vừa cửa sổ hoặc về kích thước thực"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Kéo chuột trái - di chuyển ảnh"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Con lăn chuột - cuộn dọc"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Con lăn chuột - zoom ảnh"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - di chuyển chế độ xem xuống dưới / di chuyển hình ảnh lên trên"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - di chuyển chế độ xem sang trái / di chuyển hình ảnh sang phải"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - di chuyển chế độ xem sang phải / di chuyển hình ảnh sang trái"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - di chuyển chế độ xem lên trên / di chuyển hình ảnh xuống dưới"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - làm mờ ảnh"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - xoay ảnh 90 độ theo chiều kim đồng hồ"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - xoay ảnh 90 độ ngược chiều kim đồng hồ"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + Con lăn chuột - cuộn ngang"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - hiển thị nền ô cờ"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Điều khiển:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Mặc định của Chrome"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Nâng cao"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Điều khiển mặc định của Chrome:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + con lăn chuột để zoom"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Con lăn chuột để cuộn dọc"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Điều khiển nâng cao:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + con lăn chuột để cuộn dọc"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Con lăn chuột để zoom"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Điều khiển"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Đảo ngược hướng cuộn khi cuộn ngang"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Đảo ngược hướng cuộn khi xoay"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Đảo ngược hướng cuộn khi cuộn dọc"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Đảo ngược hướng cuộn khi phóng to"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Màu nền"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Màu nền cho hình ảnh SVG"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Chế độ nền:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Ảnh mờ"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Màu đơn"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Đóng lớp phủ hình ảnh khi nhấp vào nền"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Bật hoạt ảnh hành động mượt mà"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Cải thiện ảnh trên:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Các trang lưu trữ ảnh"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "Hiển thị NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Tùy chọn"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Vị trí ảnh:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Option to set the image position to the bottom center",
+      "message": "Dưới giữa"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Option to set the image position to the bottom left",
+      "message": "Dưới trái"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Option to set the image position to the bottom right",
+      "message": "Dưới phải"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Giữa"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Option to set the image position to the center left",
+      "message": "Giữa trái"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Option to set the image position to the center right",
+      "message": "Giữa phải"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Option to set the image position to the top center",
+      "message": "Trên giữa"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Option to set the image position to the top left",
+      "message": "Trên trái"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Option to set the image position to the top right",
+      "message": "Trên phải"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Giữ hình ảnh được định vị và trong cửa sổ trình duyệt"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "Hiển thị mục \"Mở ảnh trong tab hiện tại\" trong menu chuột phải"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Mức zoom ban đầu:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Kích thước thực"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Lấp đầy cửa sổ"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Lấp đầy cửa sổ nếu ảnh lớn hơn"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "Hiển thị mục \"Xem ảnh trong tab hiện tại\" trong menu chuột phải"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "Bạn có thể tùy chỉnh các điều khiển vừa học trong trang cài đặt."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Hướng dẫn Enhanced Image Viewer đã kết thúc. Bạn có thể đóng tab này khi đã xong."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer thay thế trình xem ảnh tích hợp sẵn. Hướng dẫn ngắn này sẽ giúp bạn sử dụng tiện ích mở rộng."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Tiếp"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "Khi đã zoom, giữ chuột trái và di chuyển chuột để di chuyển ảnh."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Trước"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Click vào ảnh để đặt lại mức zoom. Đặt lại zoom sẽ chuyển đổi giữa lấp đầy cửa sổ và kích thước thực của ảnh."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Giữ phím Alt và cuộn con lăn chuột để xoay ảnh."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "Khi đã zoom, giữ phím Shift và cuộn con lăn chuột để cuộn ảnh theo chiều ngang."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "Khi đã zoom, giữ phím Ctrl và cuộn con lăn chuột để cuộn ảnh theo chiều dọc."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Đi đến cài đặt"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Cảm ơn bạn đã cài đặt Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Cuộn con lăn chuột để phóng to và thu nhỏ ảnh. Ảnh được zoom về phía con trỏ."
+   }
+}

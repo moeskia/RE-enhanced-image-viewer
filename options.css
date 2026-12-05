@@ -1,0 +1,594 @@
+:root {
+  --alwan-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 20 20'><path fill='%23D0D0D0' d='M0 0h10v10H0Z'/><path fill='%23fff' d='M0 10h10v10H0Z'/><path fill='%23D0D0D0' d='M10 10h10v10H10Z'/><path fill='%23fff' d='M10 0h10v10H10Z'/></svg>");
+}
+
+.alwan {
+  --bg: #fff;
+  --fg: #333;
+  --outer-bc: #ccc;
+  --bc: #ccc;
+  --btn-bg-hover: #f0f0f0;
+  --thumb-bg: #fff;
+  --thumb-bg-hover: #f0f0f0;
+  --label-color: #555;
+  --input-bg: #fafafa;
+  --input-bg-hover: #f0f0f0;
+  --input-bc-hover: #a8a8a8;
+  --swatches-bg: #f5f5f5;
+  width: 260px;
+  max-width: 260px;
+  background: var(--bg);
+  border: 1px solid var(--outer-bc);
+  overflow: hidden;
+}
+
+.alwan * {
+  box-sizing: border-box;
+}
+
+.alwan > div {
+  width: 260px;
+}
+
+.alwan__popover-container {
+  transform: translate(0);
+  width: 0;
+  height: 0;
+}
+
+.alwan__popover-container > .alwan {
+  position: fixed;
+  height: auto;
+  top: 0;
+  left: 0;
+  z-index: 999999;
+  border: 0;
+  overflow: auto;
+  box-shadow: 0px 5px 5px -3px rgba(0, 0, 0, 0.2), 0px 8px 10px 1px rgba(0, 0, 0, 0.14), 0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+}
+
+.alwan:not(.alwan--open) {
+  visibility: hidden;
+  overflow: hidden;
+  height: 0;
+}
+
+.alwan.alwan--dark {
+  --bg: #111;
+  --fg: #ccc;
+  --outer-bc: #aaa;
+  --bc: #34373a;
+  --btn-bg-hover: #444;
+  --thumb-bg: #151515;
+  --thumb-bg-hover: #242424;
+  --label-color: #d8d8d8;
+  --input-bg: #181818;
+  --input-bg-hover: #272727;
+  --input-bc-hover: #484b4d;
+  --swatches-bg: #151515;
+}
+
+.alwan__container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-top: 1px solid var(--bc);
+}
+
+.alwan__container > * {
+  width: 100%;
+}
+
+.alwan__selector {
+  overflow: hidden;
+  height: 136px;
+  outline: 0;
+  touch-action: none;
+  user-select: none;
+  background: linear-gradient(to bottom, transparent, #000), linear-gradient(to right, #fff, hsl(var(--h, 0), 100%, 50%));
+}
+
+.alwan__selector:focus .alwan__cursor {
+  box-shadow: 0 0 1px 2px #117ce0;
+}
+
+.alwan__selector[tabindex] {
+  cursor: crosshair;
+}
+
+.alwan__selector[tabindex]:active, .alwan__selector[tabindex]:active > .alwan__cursor {
+  cursor: grabbing;
+}
+
+.alwan__selector[tabindex] .alwan__cursor {
+  cursor: grab;
+  cursor: -webkit-grab;
+}
+
+.alwan__cursor {
+  position: relative;
+  top: -8px;
+  left: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 100%;
+  background: rgba(0, 0, 0, 0);
+  border: 2px solid #fff;
+  box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.3);
+}
+
+.alwan__preview {
+  --color: rgb(var(--rgb), var(--a));
+  width: 42px;
+  height: 42px;
+  margin-right: 15px;
+  border: 1px solid var(--bc);
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.alwan__preview .alwan__cp {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  opacity: 0;
+  border-radius: 0;
+  margin: 0;
+}
+
+.alwan__preview .alwan__cp:focus, .alwan__preview .alwan__cp:hover:not(:disabled) {
+  opacity: 1;
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.alwan__preview .alwan__cp:focus-visible {
+  border: 0;
+}
+
+.alwan__slider {
+  --hue-track: linear-gradient( 90deg, #ff0000, #ff00ff, #0000ff, #00ffff, #00ff00, #ffff00, #ff0000 );
+  --alpha-track: linear-gradient(90deg, transparent, rgb(var(--rgb))), var(--alwan-pattern);
+  display: block;
+  width: 100%;
+  height: 15px;
+  background-color: rgba(0, 0, 0, 0);
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  outline: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  touch-action: none;
+  user-select: none;
+}
+
+.alwan__slider:active {
+  cursor: grabbing;
+  cursor: -webkit-grabbing;
+}
+
+.alwan__slider::-webkit-slider-runnable-track {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 15px;
+  border: 0;
+  border-radius: 8px;
+}
+
+.alwan__slider::-moz-range-track {
+  width: 100%;
+  height: 15px;
+  border: 0;
+  border-radius: 8px;
+}
+
+.alwan__slider:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px solid rgba(17, 124, 224, 0.5);
+  outline-offset: 2px;
+}
+
+.alwan__slider:focus-visible::-moz-range-track {
+  outline: 2px solid rgba(17, 124, 224, 0.5);
+  outline-offset: 2px;
+}
+
+.alwan__slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -2.5px;
+  height: 20px;
+  width: 20px;
+  border: 1px solid #999;
+  border-radius: 100%;
+  background-color: var(--thumb-bg);
+  box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.3);
+}
+
+.alwan__slider::-moz-range-thumb {
+  box-sizing: border-box;
+  padding: 0;
+  height: 20px;
+  width: 20px;
+  border: 1px solid #999;
+  border-radius: 100%;
+  background-color: var(--thumb-bg);
+  box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.3);
+}
+
+.alwan__slider:not(:disabled)::-webkit-slider-thumb:hover {
+  cursor: grab;
+  cursor: -webkit-grab;
+  border-color: #555;
+  background: var(--thumb-bg-hover);
+}
+
+.alwan__slider:not(:disabled)::-moz-range-thumb:hover {
+  cursor: grab;
+  cursor: -webkit-grab;
+  border-color: #555;
+  background: var(--thumb-bg-hover);
+}
+
+.alwan__slider:active:not(:disabled)::-webkit-slider-thumb {
+  cursor: grabbing;
+  cursor: -webkit-grabbing;
+  outline: 5px solid rgba(17, 124, 224, 0.3);
+}
+
+.alwan__slider:active:not(:disabled)::-moz-range-thumb {
+  cursor: grabbing;
+  cursor: -webkit-grabbing;
+  outline: 5px solid rgba(17, 124, 224, 0.3);
+}
+
+.alwan__slider:focus::-webkit-slider-thumb {
+  border-color: #117ce0;
+}
+
+.alwan__slider:focus::-moz-range-thumb {
+  border-color: #117ce0;
+}
+
+.alwan__slider:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.alwan__hue {
+  direction: rtl;
+}
+
+.alwan__hue::-webkit-slider-runnable-track {
+  background: var(--hue-track);
+}
+
+.alwan__hue::-moz-range-track {
+  background: var(--hue-track);
+}
+
+.alwan__alpha {
+  margin-top: 14px;
+}
+
+.alwan__alpha::-webkit-slider-runnable-track {
+  background: var(--alpha-track);
+}
+
+.alwan__alpha::-moz-range-track {
+  background: var(--alpha-track);
+}
+
+.alwan__inputs {
+  display: flex;
+}
+
+.alwan__inputs > label {
+  width: 100%;
+  text-align: center;
+  margin-right: 4px;
+  text-transform: uppercase;
+  color: var(--label-color);
+  cursor: pointer;
+  line-height: 1;
+  font-family: system-ui;
+  font-size: 13px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.alwan__input {
+  display: block;
+  width: 100%;
+  padding: 8px 0;
+  text-align: center;
+  color: var(--fg);
+  font-size: 14px;
+  font-family: monospace;
+  border: 1px solid var(--bc);
+  margin-bottom: 3px;
+  background-color: var(--input-bg);
+  line-height: 1;
+  border-radius: 2px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.alwan__input::selection {
+  color: #fff;
+  background-color: #117ce0;
+}
+
+.alwan__input:focus {
+  outline: 0;
+  border-color: #117ce0;
+  background-color: var(--bg);
+}
+
+.alwan__input:focus + span {
+  color: #117ce0;
+}
+
+.alwan__input:hover:not(:focus, :disabled) {
+  background-color: var(--input-bg-hover);
+  border-color: var(--input-bc-hover);
+}
+
+.alwan__input:disabled, .alwan__input:disabled + span {
+  opacity: 0.5;
+}
+
+.alwan__swatches {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: var(--swatches-bg);
+  padding: 10px 15px 0 15px;
+  max-height: 100px;
+  overflow-y: auto;
+  border-top: 1px solid var(--bc);
+}
+
+.alwan__button {
+  display: inline-block;
+  width: auto;
+  background: rgba(0, 0, 0, 0);
+  color: var(--fg);
+  border: 1px solid rgba(0, 0, 0, 0);
+  cursor: pointer;
+  padding: 8px 4px;
+  transition: background-color 0.2s ease-in-out;
+  outline: 0;
+}
+
+.alwan__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.alwan__button:hover:not(:disabled) {
+  background-color: var(--btn-bg-hover);
+}
+
+.alwan__button:focus-visible:not(.alwan__ref) {
+  border-color: #117ce0;
+}
+
+.alwan__button svg {
+  fill: currentColor;
+  pointer-events: none;
+  vertical-align: middle;
+}
+
+.alwan__swatch {
+  width: 22px;
+  height: 22px;
+  margin: 0 5px 10px 5px;
+  border-radius: 3px;
+}
+
+.alwan__swatch:hover:not(:disabled) {
+  transform: scale(1.1);
+}
+
+.alwan__swatch:focus {
+  outline: 1px solid var(--color);
+  outline-offset: 1px;
+}
+
+.alwan__ref {
+  width: 26px;
+  height: 26px;
+  border-radius: 3px;
+  border: 3px solid #f5f5f5;
+  outline: 1px solid #333;
+  flex-shrink: 0;
+}
+
+.alwan__ref:focus, .alwan__ref:focus-visible {
+  outline-color: #117ce0;
+  box-shadow: 0 0 2px 2px #117ce0;
+}
+
+.alwan__cp {
+  margin-right: 15px;
+}
+
+.alwan__swatch, .alwan__preview, .alwan__ref {
+  position: relative;
+  background: var(--alwan-pattern);
+  background-clip: padding-box;
+  overflow: hidden;
+  padding: 0;
+}
+
+.alwan__swatch::before, .alwan__preview::before, .alwan__ref::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--color);
+}
+
+.alwan__toggle-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0;
+  height: 10px;
+  border-top: 1px solid var(--bc);
+  overflow: hidden;
+}
+
+.alwan--collapse.alwan__swatches {
+  display: none;
+}
+
+.alwan--collapse + .alwan__toggle-button svg {
+  transform: rotate(180deg);
+}
+
+
+body {
+  direction: __MSG_@@bidi_dir__;
+  width: 600px;
+  font-size: 16px;
+  margin: 50px auto;
+  background: #510925;
+  color: white;
+  font-family: "DM Sans";
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #FFE6A5;
+}
+.title > img {
+  height: 42px;
+  border: 2px solid white;
+  border-radius: 10px;
+}
+
+.tabs {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.tab {
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 5px;
+}
+
+.tab.active {
+  color: #510925;
+  background: #FFE6A5;
+}
+
+.heading {
+  font-weight: 500;
+  color: #FFE6A5;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+input[type=radio],
+input[type=checkbox] {
+  margin: 0;
+  accent-color: rgb(241, 193, 66);
+  width: 15px;
+  height: 15px;
+}
+
+ul {
+  margin: 5px 0 10px;
+}
+
+li {
+  line-height: 1.5;
+}
+
+.key-input {
+  width: 70px;
+}
+
+a {
+  color: #FFE6A5;
+}
+
+p {
+  line-height: 1.5;
+}
+
+#options-spa {
+  width: fit-content;
+  margin: auto;
+}
+
+.alwan__reference {
+  width: 50px;
+  height: 20px;
+}
+
+.alwan {
+  overflow: hidden;
+}
+.alwan > * {
+  overflow: hidden;
+}
+
+.option:has(.position-grid) {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.position-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+  max-width: 400px;
+}
+
+.position-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+.position-cell input[type=radio] {
+  margin-bottom: 4px;
+}
+
+/*# sourceMappingURL=options.css.map */

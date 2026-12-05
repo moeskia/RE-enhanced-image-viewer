@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "การปรับแต่งภาพทั้งหมดขณะนี้ลื่นไหล รวมถึงการซูม เลื่อน และหมุนภาพ"
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "ขณะนี้สามารถย้ายภาพได้อย่างอิสระบนหน้าจอ และไม่ถูกบังคับให้อยู่ตรงกลาง/มุมซ้ายบนอีกต่อไป"
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "เวอร์ชันนี้มีการปรับปรุงครั้งใหญ่เกี่ยวกับการทำงานของ Enhanced Image Viewer หากพบปัญหาใด ๆ กรุณาแจ้งให้ทราบ!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "แก้ไขแล้วการปฏิบัติต่อเอกสาร HTML ที่มี URL ลงท้ายด้วย .svg เป็นภาพ SVG"
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "เพิ่มการแจ้งเตือนเพิ่มเติมให้เขียนรีวิวหรือแชร์ความคิดเห็นหลังจากใช้ส่วนขยายไปแล้วสักระยะหนึ่ง"
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "แก้ไขทางลัดแป้นพิมพ์เมื่อเปิด Caps Lock หรือกด Shift ค้างไว้"
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "แก้ไขการสนับสนุนไซต์โฮสต์รูปภาพที่มีโดเมนเปลี่ยนแปลง"
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "แก้ไขการเลื่อนภาพหลังจากกดปุ่มกลางของเมาส์"
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "เพิ่มตัวเลือกในการปิดการซ้อนทับภาพเมื่อคลิกที่พื้นหลัง"
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "เปิดใช้งานการดูแบนเนอร์ของผู้ใช้และซับเรดดิต Reddit"
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "เพิ่มการรองรับพิเศษสำหรับหลายเว็บไซต์ใหม่:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "รูปภาพในแกลเลอรีมีตัวควบคุมที่ได้รับการปรับปรุงเช่นเดียวกับรูปภาพเดี่ยว."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "เว็บไซต์โหลดรูปภาพในแกลเลอรีเป็นขนาดเต็มอยู่เสมอ."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "เมนูคลิกขวาทำงานอย่างถูกต้องบนรูปภาพ ทำให้เปิดได้ในแท็บใหม่หรือดูในแท็บปัจจุบัน."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "เว็บไซต์โหลดรูปโปรไฟล์เวอร์ชันขนาดเต็มอยู่เสมอ."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "การคลิกรูปภาพจะเปิดเวอร์ชันขนาดเต็มในโอเวอร์เลย์ของส่วนขยายแทนโอเวอร์เลย์ของเว็บไซต์."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "รูปภาพในแกลเลอรีมีตัวควบคุมที่ได้รับการปรับปรุงเช่นเดียวกับรูปภาพเดี่ยว."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "เว็บไซต์โหลดรูปภาพในแกลเลอรีเป็นขนาดเต็มอยู่เสมอ."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "โพสต์ที่มีรูปภาพจะเปิดในมุมมองแกลเลอรีโดยอัตโนมัติ."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "เพิ่มการรองรับพิเศษสำหรับ Bilibili รูปภาพจะเปิดในขนาดเต็มและแกลเลอรีมีการควบคุมที่ปรับปรุงแล้ว"
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "รูปภาพบน Instagram ตอนนี้โหลดในขนาดเต็มแล้ว"
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "แก้ไขการโหลดรูปภาพบน Instagram"
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "แก้ไขการโหลดรูปภาพบน Instagram ในหน้าเพิ่มเติม"
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "รูปภาพ Pinterest รูปโปรไฟล์ และแบนเนอร์โปรไฟล์ตอนนี้โหลดในขนาดเต็มแล้ว"
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "แก้ไขการเปิดรูปโปรไฟล์และแบนเนอร์บน X แล้ว"
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X ไม่เปิดรูปภาพโพสต์ในโอเวอร์เลย์โดยอัตโนมัติอีกต่อไป"
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "แก้ไขการนำทางแกลเลอรี Reddit ด้วยปุ่มลูกศร"
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "ตอนนี้สามารถเลื่อนมุมมองโดยใช้ปุ่มลูกศรได้แล้ว คีย์สามารถเปลี่ยนได้ในการตั้งค่า"
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "แอนิเมชันการกระทำที่นุ่มนวลสามารถปิดได้ในการตั้งค่าแล้ว"
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "แก้ไขปัญหาที่ภาพ SVG บางครั้งแสดงขนาดไม่ถูกต้อง"
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "เพิ่มตัวเลือกให้ใช้ภาพเบลอเป็นพื้นหลัง"
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "เคอร์เซอร์จะเปลี่ยนขณะเลื่อนภาพด้วยปุ่มเมาส์กลาง"
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "บน X การคลิกพื้นหลังจะปิดโอเวอร์เลย์รูปภาพแล้ว"
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "แก้ไขการโหลดรูปโปรไฟล์ขนาดเต็มบน Instagram"
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "แก้ไขการโหลดรูปภาพขนาดเต็มบน Reddit"
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "การใช้ Shift + D เพื่อดาวน์โหลดรูปภาพบน Google Photos ได้รับการแก้ไขแล้ว"
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "ขณะนี้สามารถกลับทิศทางการเลื่อนสำหรับการซูม การหมุน และการเลื่อนแนวตั้ง/แนวนอนได้แล้ว"
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "เพิ่มตัวเลือกการจัดวางรูปภาพเพิ่มเติม"
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "การแสดงการแจ้งเตือนเมื่อส่วนขยายได้รับการอัปเดตสามารถปิดได้แล้ว"
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "เพิ่มตัวเลือกเพื่อรักษาตำแหน่งภาพและอยู่ในหน้าต่างเบราว์เซอร์"
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "ตอนนี้สามารถซูมภาพได้โดยกดปุ่ม + และ - การกด Shift ขณะกดปุ่มเหล่านี้จะหมุนภาพ กด Ctrl และ Shift เพื่อหมุนแบบละเอียดขึ้น"
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "เพิ่มการควบคุมสำหรับแสดงพื้นหลังลายตาราง"
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "การกดปุ่ม Alt จะไม่ทำให้แท็บสูญเสียโฟกัสอีกต่อไป"
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "ปรับปรุงพฤติกรรมของภาพเมื่อคลิก"
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "รองรับเว็บไซต์แกลเลอรีภาพเพิ่มเติม"
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "แสดงการแจ้งเตือนการอัปเดตเฉพาะในหน้าที่ปรับปรุงแล้วและเฉพาะเมื่อมีการอัปเดตเท่านั้น"
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "แก้ไขแล้วการคัดลอกข้อความหลังจากปิดการซ้อนทับภาพ"
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "ภาพบน Reddit จะถูกโหลดในขนาดเต็มเสมอแล้ว"
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "เปิดใช้งานการนำทางด้วยปุ่มลูกศรในแกลเลอรี Reddit"
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "เปิดใช้งานการปรับปรุงภาพ SVG"
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "แก้ไขการดูภาพในแท็บปัจจุบันที่ไม่ทำงานในบางกรณี"
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "เปิดใช้งานแล้วการกำหนดปุ่มใหม่สำหรับปิดการซ้อนทับภาพ"
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "มีไอเดียสำหรับการอัปเดตครั้งถัดไปหรือไม่"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "แจ้งให้ฉันทราบ!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "แสดงการแจ้งเตือนเมื่อส่วนขยายได้รับการอัปเดต"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "เวอร์ชัน $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "หน้า Chrome Web Store"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "พบปัญหาบนเว็บไซต์ใดเว็บไซต์หนึ่ง? มีข้อเสนอแนะเกี่ยวกับฟีเจอร์หรือความคิดเห็นทั่วไป? โปรดแจ้งให้เราทราบ! คุณสามารถติดต่อผ่าน:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "แบบฟอร์มความคิดเห็น"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "กด Alt ค้างไว้เมื่อลากภาพออกจากหน้าต่างเพื่อใช้พฤติกรรมเริ่มต้นของเบราว์เซอร์"
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "ไม่ต้องแสดงอีก"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "ปิด"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "ส่งความคิดเห็น 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "ผมอ่านความคิดเห็นทุกคนเองทั้งหมด บอกผมว่าจะทำอย่างไรให้ Enhanced Image Viewer ทำงานได้ดีขึ้นสำหรับคุณ"
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 มีที่ต้องปรับปรุง? "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "ขอบคุณที่ใช้ Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "ดูเหมือนว่า Enhanced Image Viewer ได้กลายเป็นส่วนหนึ่งของกิจวัตรการท่องเว็บของคุณ และผมอยากรู้ว่าคุณคิดอย่างไร"
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "เขียนรีวิว ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "การรีวิวสั้นๆ ช่วยให้ผู้ใช้คนอื่นค้นพบส่วนขยายนี้ และเป็นแรงบันดาลใจให้ผมพัฒนาต่อไป"
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ ชอบไหม? "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer ได้รับการอัปเดตเป็นเวอร์ชัน $VERSION$ แล้ว",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "ดูสิ่งใหม่"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer ยังปรับปรุง$SITE$ด้วย!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "รูปภาพ Bilibili"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "รูปภาพ Danbooru"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "สามารถปิดการใช้งานได้ในการตั้งค่าส่วนขยาย"
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "รูปภาพ Fandom"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "รูปภาพ Fapello"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "รูปภาพ Gelbooru"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "รูปภาพ ImageFap"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "เว็บไซต์โฮสต์รูปภาพ"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "รูปภาพ Instagram"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "เปิดการตั้งค่า"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "รูปภาพ Pinterest"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "รูปภาพ Pixiv"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "รูปภาพ Reddit"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "รูปภาพ Rule34"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "รูปภาพ Rule34Hentai"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "รูปภาพ X"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "เปิดภาพในแท็บปัจจุบัน"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "ดูภาพในแท็บปัจจุบัน"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "ประสบการณ์การดูภาพที่ดีขึ้นใน Chrome"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "บันทึกการเปลี่ยนแปลง"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "ติดต่อ"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "การตั้งค่า"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "การควบคุมทั้งหมด:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + ลากเมาส์ซ้าย - พฤติกรรมเริ่มต้นของ Chrome"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + ล้อเมาส์ - หมุนภาพ"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - ปดการซอนทบภาพ"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + ล้อเมาส์ - ซูมภาพ"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + ล้อเมาส์ - เลื่อนแนวตั้ง"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - พลิกภาพแนวนอน"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - พลิกภาพแนวตั้ง"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "คลิกเมาส์ซ้าย - ปรับขนาดภาพให้พอดีกับหน้าต่างหรือเป็นขนาดจริง"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "ลากเมาส์ซ้าย - เลื่อนภาพ"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "ล้อเมาส์ - เลื่อนแนวตั้ง"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "ล้อเมาส์ - ซูมภาพ"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - เลอนมมมองลง / เลอนภาพขน"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - เลอนมมมองไปทางซาย / เลอนภาพไปทางขวา"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - เลอนมมมองไปทางขวา / เลอนภาพไปทางซาย"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - เลอนมมมองขน / เลอนภาพลง"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - ทำให้ภาพเป็นพิกเซล"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - หมุนภาพ 90 องศาตามเข็มนาฬิกา"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - หมุนภาพ 90 องศาทวนเข็มนาฬิกา"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + ล้อเมาส์ - เลื่อนแนวนอน"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - แสดงพื้นหลังลายตาหมากรุก"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "การควบคุม:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "ค่าเริ่มต้นของ Chrome"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "ปรับปรุงแล้ว"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "การควบคุมเริ่มต้นของ Chrome:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + ล้อเมาส์สำหรับซูม"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "ล้อเมาส์สำหรับเลื่อนแนวตั้ง"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "การควบคุมที่ปรับปรุงแล้ว:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + ล้อเมาส์สำหรับเลื่อนแนวตั้ง"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "ล้อเมาส์สำหรับซูม"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "การควบคุม"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "กลับทิศทางการเลื่อนเมื่อเลื่อนแนวนอน"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "กลับทิศทางการเลื่อนเมื่อหมุน"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "กลับทิศทางการเลื่อนเมื่อเลื่อนแนวตั้ง"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "กลับทิศทางการเลื่อนเมื่อซูม"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "สีพื้นหลัง"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "สีพื้นหลังสำหรับภาพ SVG"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "โหมดพื้นหลัง:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "ภาพเบลอ"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "สีพื้น"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "ปิดการซ้อนทับภาพเมื่อคลิกที่พื้นหลัง"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "เปิดใช้งานแอนิเมชันการกระทำที่นุ่มนวล"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "ปรับปรุงภาพบน:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "เว็บไซต์โฮสต์ภาพ"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "แสดง NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "การกำหนดค่า"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "ตำแหน่งภาพ:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Option to set the image position to the bottom center",
+      "message": "ล่างกลาง"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Option to set the image position to the bottom left",
+      "message": "ล่างซ้าย"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Option to set the image position to the bottom right",
+      "message": "ล่างขวา"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "ตรงกลาง"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Option to set the image position to the center left",
+      "message": "กลางซ้าย"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Option to set the image position to the center right",
+      "message": "กลางขวา"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Option to set the image position to the top center",
+      "message": "บนกลาง"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Option to set the image position to the top left",
+      "message": "บนซ้าย"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Option to set the image position to the top right",
+      "message": "บนขวา"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "รักษาตำแหน่งภาพและอยู่ในหน้าต่างเบราว์เซอร์"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "แสดงรายการเมนู \"เปิดภาพในแท็บปัจจุบัน\""
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "การซูมเริ่มต้น:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "ขนาดจริง"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "เต็มหน้าต่าง"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "เต็มหน้าต่างถ้าภาพใหญ่กว่า"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "แสดงรายการเมนู \"ดูภาพในแท็บปัจจุบัน\""
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "คุณสามารถปรับแต่งการควบคุมที่เพิ่งเรียนรู้ได้ในหน้าการตั้งค่า"
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "จบบทแนะนำ Enhanced Image Viewer แล้ว คุณสามารถปิดแท็บนี้ได้เมื่อเสร็จสิ้น"
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer จะแทนที่ตัวดูภาพในตัว บทแนะนำสั้นๆ นี้จะแนะนำวิธีใช้ส่วนขยาย"
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "ถัดไป"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "ขณะซูมเข้า ให้กดปุ่มเมาส์ซ้ายค้างไว้และเลื่อนเมาส์เพื่อเลื่อนภาพ"
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "ก่อนหน้า"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "คลิกที่ภาพเพื่อรีเซ็ตระดับการซูม การรีเซ็ตซูมจะสลับระหว่างการเต็มหน้าต่างและขนาดจริงของภาพ"
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "กดปุ่ม Alt ค้างไว้และเลื่อนล้อเมาส์เพื่อหมุนภาพ"
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "ขณะซูมเข้า ให้กดปุ่ม Shift ค้างไว้และเลื่อนล้อเมาส์เพื่อเลื่อนภาพแนวนอน"
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "ขณะซูมเข้า ให้กดปุ่ม Ctrl ค้างไว้และเลื่อนล้อเมาส์เพื่อเลื่อนภาพแนวตั้ง"
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "ไปที่การตั้งค่า"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "ขอบคุณที่ติดตั้ง Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "เลื่อนล้อเมาส์เพื่อซูมภาพเข้าและออก ภาพจะซูมไปยังตำแหน่งเคอร์เซอร์"
+   }
+}

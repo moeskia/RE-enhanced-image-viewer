@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "اکنون همه اقدامات ویرایش تصویر، از جمله بزرگنمایی، پیمایش و چرخش، روان هستند."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "اکنون تصاویر را می‌توان آزادانه در صفحه جابجا کرد و دیگر به اجبار در مرکز/گوشه بالا سمت چپ قرار نمی‌گیرند."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "این نسخه تغییرات عمده‌ای در نحوه عملکرد Enhanced Image Viewer ایجاد کرده است. اگر متوجه شدید چیزی درست کار نمی‌کند، لطفاً اطلاع دهید!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "رفع شد: برخورد با اسناد HTML با آدرس‌های اینترنتی که به .svg ختم می‌شوند به عنوان تصاویر SVG."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "یک درخواست اختیاری برای گذاشتن بررسی یا اشتراک‌گذاری بازخورد پس از استفاده از افزونه برای مدتی اضافه شد."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "میانبرهای صفحه‌کلید زمانی که Caps Lock روشن است یا Shift فشرده شده است درست شد."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "پشتیبانی سایت‌های میزبانی تصاویر با دامنه‌های متغیر درست شد."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "جابه‌جایی تصویر پس از فشردن دکمه وسط ماوس برطرف شد."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "گزینه‌ای برای بستن لایه تصویر با کلیک روی پس‌زمینه اضافه شد."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "مشاهده بنرهای کاربران و ساب‌ردیت‌های Reddit فعال شد."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "پشتیبانی ویژه برای چند سایت جدید اضافه شد:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "تصاویر گالری درست مانند تصاویر تکی کنترل‌های بهبودیافته دارند."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "سایت همیشه تصاویر موجود در گالری‌ها را با اندازه کامل بارگذاری می‌کند."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "منوی کلیک راست روی تصاویر به‌درستی کار می‌کند و اجازه می‌دهد آن‌ها را در زبانه‌ای جدید باز کنید یا در زبانه فعلی ببینید."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "سایت همیشه نسخه با اندازه کامل عکس‌های پروفایل را بارگذاری می‌کند."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "با کلیک روی تصویر، نسخه با اندازه کامل در لایه افزونه و نه لایه سایت باز می‌شود."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "تصاویر گالری درست مانند تصاویر تکی کنترل‌های بهبودیافته دارند."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "سایت همیشه تصاویر موجود در گالری‌ها را با اندازه کامل بارگذاری می‌کند."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "پست‌های دارای تصویر به‌صورت خودکار در نمای گالری باز می‌شوند."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "پشتیبانی ویژه برای Bilibili اضافه شد. تصاویر در اندازه کامل باز می‌شوند و گالری‌ها دارای کنترل‌های بهبودیافته هستند."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "تصاویر در Instagram اکنون در اندازه کامل بارگیری می‌شوند."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "بارگیری تصاویر در Instagram برطرف شد."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "بارگیری تصاویر در Instagram در صفحات اضافی برطرف شد."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "تصاویر Pinterest، تصاویر نمایه و بنرهای نمایه اکنون در اندازه کامل بارگیری می‌شوند."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "باز کردن تصاویر پروفایل و بنر در X اصلاح شد."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "X دیگر تصاویر پست‌ها را به صورت خودکار در یک پوشش باز نمی‌کند."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "رفع مشکل پیمایش گالری Reddit با کلیدهای جهت‌نما."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "اکنون می‌توان نما را با استفاده از کلیدهای جهت‌نما حرکت داد. کلیدها را می‌توان در تنظیمات تغییر داد."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "انیمیشن‌های نرم اقدامات اکنون می‌توانند در تنظیمات خاموش شوند."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "مشکلی برطرف شد که باعث می‌شد تصاویر SVG گاهی با اندازه نادرست نمایش داده شوند."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "گزینه‌ای برای استفاده از تصویر محو به‌عنوان پس‌زمینه اضافه شد."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "اکنون هنگام جابه‌جایی با دکمه وسط ماوس، نشانگر تغییر می‌کند."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "در X، کلیک روی پس‌زمینه اکنون پوشش تصویر را می‌بندد."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "بارگیری نسخه با اندازه کامل عکس‌های پروفایل در Instagram برطرف شد."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "بارگیری نسخه با اندازه کامل تصاویر در Reddit برطرف شد."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "استفاده از Shift + D برای دانلود تصاویر در Google Photos اصلاح شد."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "جهت پیمایش برای بزرگنمایی، چرخش و پیمایش عمودی/افقی اکنون می‌تواند معکوس شود."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "گزینه‌های اضافی موقعیت‌یابی تصویر اضافه شد."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "هنگام به‌روزرسانی افزونه اکنون اعلانی نمایش داده می‌شود. این قابل خاموش کردن است."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "گزینه‌ای برای حفظ موقعیت تصویر و داخل پنجره مرورگر اضافه شد."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "اکنون می‌توان تصاویر را با فشردن کلیدهای + و - بزرگ‌نمایی کرد. نگه داشتن Shift هنگام فشردن این کلیدها تصویر را می‌چرخاند. Ctrl و Shift را برای چرخش دقیق‌تر نگه دارید."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "کنترل نمایش پس‌زمینه شطرنجی اضافه شد."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "فشردن کلید Alt دیگر باعث از دست دادن فوکوس تب نمی‌شود."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "بهبودهایی در رفتار تصویر هنگام کلیک."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "پشتیبانی از سایت‌های گالری تصویر اضافی."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "نمایش اعلان به‌روزرسانی فقط در صفحات بهبود یافته و فقط هنگام به‌روزرسانی."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "مشکل کپی متن پس از بستن پوشش تصویر برطرف شد."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "تصاویر در Reddit اکنون همیشه با اندازه کامل بارگذاری می‌شوند."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "ناوبری با کلیدهای جهت‌دار در گالری‌های Reddit فعال شد."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "بهبود تصاویر SVG فعال شد."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "مشاهده تصویر در تب فعلی که در موارد خاصی کار نمی‌کرد برطرف شد."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "تغییر تخصیص کلید برای بستن پوشش تصویر فعال شد."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "ایده‌ای برای به‌روزرسانی بعدی دارید؟"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "به من اطلاع دهید!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "نمایش اعلان هنگام به‌روزرسانی افزونه"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "نسخه $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "صفحه Chrome Web Store"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "در وب‌سایت خاصی مشکل دارید؟ پیشنهادی برای ویژگی جدید یا بازخورد کلی دارید؟ لطفاً به ما اطلاع دهید! می‌توانید از طریق موارد زیر با ما تماس بگیرید:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "فرم بازخورد"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "هنگام کشیدن تصویر به خارج از پنجره، Alt را نگه دارید تا رفتار پیش‌فرض مرورگر حفظ شود."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "دیگر نشان نده"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "بستن"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "بازخورد ارسال کن 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "من شخصاً هر بازخوردی را می‌خوانم. به من بگویید چگونه می‌توانم Enhanced Image Viewer را برای شما بهتر کنم."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 جای بهبود دارد؟ "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "از استفاده شما از Enhanced Image Viewer متشکریم! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "به نظر می‌رسد Enhanced Image Viewer بخشی از روال مرور شما شده است و دوست دارم بدانم چه فکری می‌کنید."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "بررسی بگذار ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "یک بررسی سریع به کاربران دیگر کمک می‌کند افزونه را کشف کنند و من را برای بهبود آن انگیزه می‌بخشد."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ دوستش دارید؟ "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Enhanced Image Viewer به نسخه $VERSION$ به‌روزرسانی شد.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "مشاهده تغییرات جدید"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Enhanced Image Viewer همچنین $SITE$ را بهبود می‌بخشد!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "تصاویر Bilibili"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "تصاویر Danbooru"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "این قابلیت را می‌توان در تنظیمات افزونه غیرفعال کرد."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "تصاویر Fandom"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "تصاویر Fapello"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "تصاویر Gelbooru"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "تصاویر ImageFap"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "سایت‌های میزبانی تصویر"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "تصاویر Instagram"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "باز کردن تنظیمات"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "تصاویر Pinterest"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "تصاویر Pixiv"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "تصاویر Reddit"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "تصاویر Rule34"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "تصاویر Rule34Hentai"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "تصاویر X"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "باز کردن تصویر در برگه فعلی"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "مشاهده تصویر در برگه فعلی"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "تجربه بهتر مشاهده تصاویر در Chrome"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "گزارش تغییرات"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "تماس"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "تنظیمات"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "همه کنترل‌ها:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + کشیدن با کلیک چپ ماوس - رفتار پیش‌فرض Chrome"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + چرخ ماوس - چرخش تصویر"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - بستن پوشش تصویر"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + چرخ ماوس - بزرگنمایی تصویر"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + چرخ ماوس - پیمایش عمودی"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - برگرداندن افقی تصویر"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - برگرداندن عمودی تصویر"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "کلیک چپ ماوس - تنظیم اندازه تصویر برای پر کردن پنجره یا اندازه واقعی"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "کشیدن با کلیک چپ ماوس - جابجایی تصویر"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "چرخ ماوس - پیمایش عمودی"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "چرخ ماوس - بزرگنمایی تصویر"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - حرکت نما به پایین / حرکت تصویر به بالا"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - حرکت نما به چپ / حرکت تصویر به راست"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - حرکت نما به راست / حرکت تصویر به چپ"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - حرکت نما به بالا / حرکت تصویر به پایین"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - پیکسلی کردن تصویر"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - چرخش ۹۰ درجه در جهت عقربه‌های ساعت"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - چرخش ۹۰ درجه خلاف جهت عقربه‌های ساعت"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + چرخ ماوس - پیمایش افقی"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - نمایش زمینه شطرنجی"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "کنترل‌ها:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "پیش‌فرض Chrome"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "بهبودیافته"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "کنترل‌های پیش‌فرض Chrome:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + چرخ ماوس برای بزرگنمایی"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "چرخ ماوس برای پیمایش عمودی"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "کنترل‌های بهبودیافته:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + چرخ ماوس برای پیمایش عمودی"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "چرخ ماوس برای بزرگنمایی"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "کنترل‌ها"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "معکوس کردن جهت پیمایش هنگام پیمایش افقی"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "معکوس کردن جهت پیمایش هنگام چرخش"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "معکوس کردن جهت پیمایش هنگام پیمایش عمودی"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "معکوس کردن جهت پیمایش هنگام بزرگنمایی"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "رنگ پس‌زمینه"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "رنگ پس‌زمینه برای تصاویر SVG"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "حالت پس‌زمینه:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "تصویر مات"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "رنگ یکدست"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "بستن لایه تصویر با کلیک روی پس‌زمینه"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "فعال‌سازی انیمیشن‌های نرم اقدامات"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "بهبود تصاویر در:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "سایت‌های میزبانی تصویر"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "نمایش NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "ترجیحات"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "موقعیت تصویر:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "پایین وسط"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "پایین چپ"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "پایین راست"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "مرکز"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "وسط چپ"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "وسط راست"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "بالا وسط"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "بالا چپ"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "بالا راست"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "حفظ موقعیت تصویر و داخل پنجره مرورگر"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "نمایش گزینه \"باز کردن تصویر در برگه فعلی\" در منوی راست‌کلیک"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "بزرگنمایی اولیه:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "اندازه واقعی"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "پر کردن پنجره"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "پر کردن پنجره اگر بزرگتر باشد"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "نمایش گزینه \"مشاهده تصویر در برگه فعلی\" در منوی راست‌کلیک"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "می‌توانید کنترل‌هایی که آموختید را در صفحه تنظیمات سفارشی کنید."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "آموزش Enhanced Image Viewer به پایان رسید. می‌توانید این برگه را ببندید."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Enhanced Image Viewer جایگزین نمایشگر تصویر داخلی می‌شود. این آموزش کوتاه شما را در استفاده از افزونه راهنمایی می‌کند."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "بعدی"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "در حالت بزرگنمایی، کلیک چپ ماوس را نگه دارید و ماوس را حرکت دهید تا تصویر را جابجا کنید."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "قبلی"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "روی تصویر کلیک کنید تا سطح بزرگنمایی بازنشانی شود. بازنشانی بزرگنمایی بین پر کردن پنجره و اندازه واقعی تصویر تغییر می‌کند."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "دکمه Alt را نگه دارید و چرخ ماوس را بچرخانید تا تصویر را بچرخانید."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "در حالت بزرگنمایی، دکمه Shift را نگه دارید و چرخ ماوس را بچرخانید تا تصویر را به صورت افقی پیمایش کنید."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "در حالت بزرگنمایی، دکمه Ctrl را نگه دارید و چرخ ماوس را بچرخانید تا تصویر را به صورت عمودی پیمایش کنید."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "رفتن به تنظیمات"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "از نصب Enhanced Image Viewer متشکریم!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "چرخ ماوس را بچرخانید تا تصویر را بزرگ یا کوچک کنید. تصویر به سمت مکان‌نما بزرگنمایی می‌شود."
+   }
+}

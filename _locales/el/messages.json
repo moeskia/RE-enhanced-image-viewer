@@ -1,0 +1,716 @@
+{
+   "changelog_60_1": {
+      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
+      "message": "Όλες οι ενέργειες επεξεργασίας εικόνας είναι πλέον ομαλές, συμπεριλαμβανομένου του ζουμ, της κύλισης και της περιστροφής."
+   },
+   "changelog_60_2": {
+      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
+      "message": "Οι εικόνες μπορούν πλέον να μετακινούνται ελεύθερα στην οθόνη και δεν τοποθετούνται πλέον υποχρεωτικά στο κέντρο/πάνω αριστερή γωνία."
+   },
+   "changelog_60_3": {
+      "description": "Changelog entry for version 6.0, inviting users to report issues",
+      "message": "Αυτή η έκδοση φέρνει μια σημαντική αναβάθμιση στον τρόπο λειτουργίας του Enhanced Image Viewer. Αν παρατηρήσετε ότι κάτι δεν λειτουργεί σωστά, ενημερώστε με!"
+   },
+   "changelog_610_1": {
+      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
+      "message": "Διορθώθηκε η αντιμετώπιση εγγράφων HTML με URL που τελειώνουν σε .svg ως εικόνες SVG."
+   },
+   "changelog_611_1": {
+      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
+      "message": "Προστέθηκε μια προαιρετική προτροπή για να αφήσετε μια κριτική ή να μοιραστείτε σχόλια μετά από χρήση της επέκτασης για κάποιο διάστημα."
+   },
+   "changelog_612_1": {
+      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
+      "message": "Διορθώθηκαν οι συντομεύσεις πληκτρολογίου όταν το Caps Lock είναι ενεργό ή το Shift είναι πατημένο."
+   },
+   "changelog_612_2": {
+      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
+      "message": "Διορθώθηκε η υποστήριξη για τους ιστότοπους φιλοξενίας εικόνων με μεταβαλλόμενα domains."
+   },
+   "changelog_613_1": {
+      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
+      "message": "Διορθώθηκε η μετακίνηση της εικόνας μετά το πάτημα του μεσαίου κουμπιού του ποντικιού."
+   },
+   "changelog_613_2": {
+      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
+      "message": "Προστέθηκε επιλογή για κλείσιμο της επικάλυψης εικόνας με κλικ στο φόντο."
+   },
+   "changelog_613_3": {
+      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
+      "message": "Ενεργοποιήθηκε η προβολή banner χρηστών και subreddit του Reddit."
+   },
+   "changelog_614_1": {
+      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
+      "message": "Προστέθηκε ειδική υποστήριξη για αρκετούς νέους ιστότοπους:"
+   },
+   "changelog_614_fandom_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
+      "message": "Οι εικόνες στις γκαλερί έχουν βελτιωμένα χειριστήρια όπως και οι μεμονωμένες εικόνες."
+   },
+   "changelog_614_fandom_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
+      "message": "Ο ιστότοπος φορτώνει πάντα τις εικόνες στις γκαλερί σε πλήρες μέγεθος."
+   },
+   "changelog_614_instagram_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
+      "message": "Το μενού δεξιού κλικ λειτουργεί σωστά στις εικόνες, επιτρέποντας το άνοιγμά τους σε νέα καρτέλα ή την προβολή στην τρέχουσα."
+   },
+   "changelog_614_instagram_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
+      "message": "Ο ιστότοπος φορτώνει πάντα τις φωτογραφίες προφίλ σε πλήρες μέγεθος."
+   },
+   "changelog_614_pixiv_1": {
+      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
+      "message": "Κάνοντας κλικ σε μια εικόνα ανοίγει η πλήρης ανάλυση στο overlay της επέκτασης αντί για εκείνο του ιστότοπου."
+   },
+   "changelog_614_x_1": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Οι εικόνες στις γκαλερί έχουν βελτιωμένα χειριστήρια όπως και οι μεμονωμένες εικόνες."
+   },
+   "changelog_614_x_2": {
+      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
+      "message": "Ο ιστότοπος φορτώνει πάντα τις εικόνες στις γκαλερί σε πλήρες μέγεθος."
+   },
+   "changelog_614_x_3": {
+      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
+      "message": "Οι αναρτήσεις με εικόνες ανοίγουν αυτόματα σε προβολή γκαλερί."
+   },
+   "changelog_615_1": {
+      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
+      "message": "Προστέθηκε ειδική υποστήριξη για το Bilibili. Οι εικόνες ανοίγουν σε πλήρες μέγεθος και οι γκαλερί διαθέτουν βελτιωμένα χειριστήρια."
+   },
+   "changelog_615_2": {
+      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
+      "message": "Οι εικόνες στο Instagram τώρα φορτώνονται σε πλήρες μέγεθος."
+   },
+   "changelog_616_1": {
+      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
+      "message": "Διορθώθηκε η φόρτωση εικόνων στο Instagram."
+   },
+   "changelog_617_1": {
+      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
+      "message": "Διορθώθηκε η φόρτωση εικόνων στο Instagram σε επιπλέον σελίδες."
+   },
+   "changelog_618_1": {
+      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
+      "message": "Οι εικόνες του Pinterest, οι φωτογραφίες προφίλ και τα banner προφίλ φορτώνονται τώρα σε πλήρες μέγεθος."
+   },
+   "changelog_619_1": {
+      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
+      "message": "Διορθώθηκε το άνοιγμα εικόνων προφίλ και banner στο X."
+   },
+   "changelog_619_2": {
+      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
+      "message": "Το X δεν ανοίγει πλέον αυτόματα τις εικόνες δημοσιεύσεων σε επικάλυψη."
+   },
+   "changelog_619_3": {
+      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
+      "message": "Διορθώθηκε η πλοήγηση στη συλλογή του Reddit με τα πλήκτρα βέλους."
+   },
+   "changelog_61_1": {
+      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
+      "message": "Η προβολή μπορεί τώρα να μετακινηθεί χρησιμοποιώντας τα βελάκια. Τα πλήκτρα μπορούν να αλλάξουν στις ρυθμίσεις."
+   },
+   "changelog_61_2": {
+      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
+      "message": "Οι ομαλές κινήσεις ενεργειών μπορούν τώρα να απενεργοποιηθούν στις ρυθμίσεις."
+   },
+   "changelog_620_1": {
+      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
+      "message": "Διορθώθηκε πρόβλημα όπου οι εικόνες SVG εμφανίζονταν μερικές φορές σε λάθος μέγεθος."
+   },
+   "changelog_620_2": {
+      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
+      "message": "Προστέθηκε επιλογή χρήσης θολωμένης εικόνας ως φόντου."
+   },
+   "changelog_620_3": {
+      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
+      "message": "Ο δρομέας αλλάζει πλέον κατά τη μετακίνηση με το μεσαίο κουμπί του ποντικιού."
+   },
+   "changelog_620_4": {
+      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
+      "message": "Στο X, το κλικ στο φόντο κλείνει πλέον την επικάλυψη εικόνας."
+   },
+   "changelog_621_1": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
+      "message": "Διορθώθηκε η φόρτωση φωτογραφιών προφίλ σε πλήρες μέγεθος στο Instagram."
+   },
+   "changelog_621_2": {
+      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
+      "message": "Διορθώθηκε η φόρτωση εικόνων σε πλήρες μέγεθος στο Reddit."
+   },
+   "changelog_62_1": {
+      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
+      "message": "Η χρήση του Shift + D για λήψη εικόνων στο Google Photos έχει διορθωθεί."
+   },
+   "changelog_62_2": {
+      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
+      "message": "Η κατεύθυνση κύλισης για ζουμ, περιστροφή και κάθετη/οριζόντια κύλιση μπορεί τώρα να αντιστραφεί."
+   },
+   "changelog_62_3": {
+      "description": "Changelog entry for version 6.2, describing the new image placement options",
+      "message": "Προστέθηκαν επιπλέον επιλογές τοποθέτησης εικόνας."
+   },
+   "changelog_62_4": {
+      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
+      "message": "Τώρα εμφανίζεται ειδοποίηση όταν ενημερώνεται η επέκταση. Αυτό μπορεί να απενεργοποιηθεί."
+   },
+   "changelog_63_1": {
+      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
+      "message": "Προστέθηκε επιλογή για διατήρηση εικόνας τοποθετημένης και εντός του παραθύρου του περιηγητή."
+   },
+   "changelog_64_1": {
+      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
+      "message": "Οι εικόνες μπορούν τώρα να μεγεθυνθούν πατώντας τα πλήκτρα + και -. Κρατώντας Shift ενώ πατάτε αυτά τα πλήκτρα περιστρέφει την εικόνα. Κρατήστε Ctrl και Shift για λεπτότερη περιστροφή."
+   },
+   "changelog_64_2": {
+      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
+      "message": "Προστέθηκε έλεγχος για εμφάνιση καρό φόντου."
+   },
+   "changelog_64_3": {
+      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
+      "message": "Το πάτημα του πλήκτρου Alt δεν κάνει πια την καρτέλα να χάσει την εστίαση."
+   },
+   "changelog_64_4": {
+      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
+      "message": "Βελτιώσεις στη συμπεριφορά της εικόνας κατά το κλικ."
+   },
+   "changelog_64_5": {
+      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
+      "message": "Υποστήριξη για επιπλέον ιστοσελίδες γκαλερί εικόνων."
+   },
+   "changelog_65_1": {
+      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
+      "message": "Εμφάνιση ειδοποίησης ενημέρωσης μόνο σε βελτιωμένες σελίδες και μόνο κατά την ενημέρωση."
+   },
+   "changelog_66_1": {
+      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
+      "message": "Διορθώθηκε η αντιγραφή κειμένου μετά το κλείσιμο της επικάλυψης εικόνας."
+   },
+   "changelog_67_1": {
+      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
+      "message": "Οι εικόνες στο Reddit τώρα φορτώνονται πάντα σε πλήρες μέγεθος."
+   },
+   "changelog_68_1": {
+      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
+      "message": "Ενεργοποιήθηκε η πλοήγηση με πλήκτρα βέλους στις γκαλερί του Reddit."
+   },
+   "changelog_68_2": {
+      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
+      "message": "Ενεργοποιήθηκε η βελτίωση εικόνων SVG."
+   },
+   "changelog_68_3": {
+      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
+      "message": "Διορθώθηκε η προβολή εικόνας στην τρέχουσα καρτέλα που δεν λειτουργούσε σε ορισμένες περιπτώσεις."
+   },
+   "changelog_69_1": {
+      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
+      "message": "Ενεργοποιήθηκε η αναδιάταξη του πλήκτρου για κλείσιμο της επικάλυψης εικόνας."
+   },
+   "changelog_haveAnIdea": {
+      "description": "Asking users if they have an idea for the next update",
+      "message": "Έχετε μια ιδέα για την επόμενη ενημέρωση;"
+   },
+   "changelog_letMeKnow": {
+      "description": "Link to let the user provide feedback or suggestions",
+      "message": "Ενημερώστε με!"
+   },
+   "changelog_showNotificationOnUpdate": {
+      "description": "Option to show a notification when the extension is updated",
+      "message": "Εμφάνιση ειδοποίησης όταν ενημερώνεται η επέκταση"
+   },
+   "changelog_version": {
+      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
+      "message": "Έκδοση $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "1.0.0"
+         }
+      }
+   },
+   "contact_chromeWebStore": {
+      "description": "Link to the Chrome Web Store support page",
+      "message": "Σελίδα Chrome Web Store"
+   },
+   "contact_feedback": {
+      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
+      "message": "Αντιμετωπίζετε προβλήματα σε κάποιον ιστότοπο; Έχετε πρόταση για νέα λειτουργία ή γενικά σχόλια; Παρακαλούμε ενημερώστε μας! Μπορείτε να επικοινωνήσετε μέσω:"
+   },
+   "contact_feedbackForm": {
+      "description": "Link to the feedback form",
+      "message": "Φόρμα σχολίων"
+   },
+   "content_altDrag": {
+      "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
+      "message": "Κρατήστε πατημένο το Alt όταν σύρετε την εικόνα έξω από το παράθυρο για την προεπιλεγμένη συμπεριφορά του προγράμματος περιήγησης."
+   },
+   "content_altDrag_dontShowAgain": {
+      "description": "Button to not show the alt drag popup message again",
+      "message": "Να μην εμφανιστεί ξανά"
+   },
+   "content_close": {
+      "description": "Button to close the popup message",
+      "message": "Κλείσιμο"
+   },
+   "content_reviewModal_feedbackButton": {
+      "description": "Button to send feedback about the extension",
+      "message": "Στείλε σχόλια 📝"
+   },
+   "content_reviewModal_feedbackPost": {
+      "description": "Post-text for the feedback section in the review modal",
+      "message": "Διαβάζω κάθε σχόλιο προσωπικά. Πείτε μου πώς μπορώ να κάνω το Enhanced Image Viewer να λειτουργεί καλύτερα για εσάς."
+   },
+   "content_reviewModal_feedbackPre": {
+      "description": "Pre-text for the feedback section in the review modal",
+      "message": "🔨 Χώρος για βελτίωση; "
+   },
+   "content_reviewModal_heading": {
+      "description": "Heading for the review modal",
+      "message": "Σας ευχαριστούμε που χρησιμοποιείτε το Enhanced Image Viewer! 🎉"
+   },
+   "content_reviewModal_intro": {
+      "description": "Introductory text for the review modal",
+      "message": "Φαίνεται ότι το Enhanced Image Viewer έχει γίνει μέρος της ρουτίνας περιήγησής σας και θα ήθελα να ακούσω τη γνώμη σας."
+   },
+   "content_reviewModal_reviewButton": {
+      "description": "Button to leave a review for the extension",
+      "message": "Άφησε μια κριτική ⭐"
+   },
+   "content_reviewModal_reviewPost": {
+      "description": "Post-text for the review section in the review modal",
+      "message": "Μια γρήγορη κριτική βοηθά άλλους χρήστες να ανακαλύψουν την επέκταση και με παρακινεί να συνεχίσω να τη βελτιώνω."
+   },
+   "content_reviewModal_reviewPre": {
+      "description": "Pre-text for the review section in the review modal",
+      "message": "❤️ Σας αρέσει; "
+   },
+   "content_updated_message": {
+      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
+      "message": "Το Enhanced Image Viewer ενημερώθηκε στην έκδοση $VERSION$.",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1",
+            "example": "6.2"
+         }
+      }
+   },
+   "content_updated_seeWhatsNew": {
+      "description": "Button to open the changelog page",
+      "message": "Δείτε τι νέο υπάρχει"
+   },
+   "content_worksOn": {
+      "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
+      "message": "Το Enhanced Image Viewer βελτιώνει επίσης $SITE$!",
+      "placeholders": {
+         "SITE": {
+            "content": "$1",
+            "example": "Reddit images"
+         }
+      }
+   },
+   "content_worksOn_bilibili": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Bilibili images!'",
+      "message": "εικόνες Bilibili"
+   },
+   "content_worksOn_danbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
+      "message": "εικόνες Danbooru"
+   },
+   "content_worksOn_disable": {
+      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
+      "message": "Αυτό μπορεί να απενεργοποιηθεί στις ρυθμίσεις της επέκτασης."
+   },
+   "content_worksOn_fandom": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
+      "message": "εικόνες Fandom"
+   },
+   "content_worksOn_fapello": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fapello images!'",
+      "message": "εικόνες Fapello"
+   },
+   "content_worksOn_gelbooru": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Gelbooru images!'",
+      "message": "εικόνες Gelbooru"
+   },
+   "content_worksOn_imageFap": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves ImageFap images!'",
+      "message": "εικόνες ImageFap"
+   },
+   "content_worksOn_imageHostingSites": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves image hosting sites!'",
+      "message": "ιστότοπους φιλοξενίας εικόνων"
+   },
+   "content_worksOn_instagram": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Instagram images!'",
+      "message": "εικόνες Instagram"
+   },
+   "content_worksOn_openSettings": {
+      "description": "Button to open the extension settings",
+      "message": "Άνοιγμα ρυθμίσεων"
+   },
+   "content_worksOn_pinterest": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pinterest images!'",
+      "message": "εικόνες Pinterest"
+   },
+   "content_worksOn_pixiv": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Pixiv images!'",
+      "message": "εικόνες Pixiv"
+   },
+   "content_worksOn_reddit": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Reddit images!'",
+      "message": "εικόνες Reddit"
+   },
+   "content_worksOn_rule34": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34 images!'",
+      "message": "εικόνες Rule34"
+   },
+   "content_worksOn_rule34Hentai": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Rule34Hentai images!'",
+      "message": "εικόνες Rule34Hentai"
+   },
+   "content_worksOn_x": {
+      "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves X images!'",
+      "message": "εικόνες X"
+   },
+   "contextMenu_openInCurrentTab": {
+      "description": "Context menu item to open the image in the current tab",
+      "message": "Άνοιγμα εικόνας στην τρέχουσα καρτέλα"
+   },
+   "contextMenu_viewInCurrentTab": {
+      "description": "Context menu item to view the image in the current tab",
+      "message": "Προβολή εικόνας στην τρέχουσα καρτέλα"
+   },
+   "manifest_description": {
+      "description": "Extension description to be shown on the Chrome Web Store",
+      "message": "Καλύτερη εμπειρία προβολής εικόνων στο Chrome"
+   },
+   "manifest_name": {
+      "description": "Extension name to be shown on the Chrome Web Store",
+      "message": "Enhanced Image Viewer"
+   },
+   "menu_changelog": {
+      "description": "Menu item to open the extension changelog",
+      "message": "Ιστορικό αλλαγών"
+   },
+   "menu_contact": {
+      "description": "Menu item to open the contact information",
+      "message": "Επικοινωνία"
+   },
+   "menu_settings": {
+      "description": "Menu item to open the extension settings",
+      "message": "Ρυθμίσεις"
+   },
+   "menu_title": {
+      "description": "Title for the extension menu",
+      "message": "Enhanced Image Viewer"
+   },
+   "settings_controls_all": {
+      "description": "Label for the description of all controls",
+      "message": "Όλα τα χειριστήρια:"
+   },
+   "settings_controls_all_altLeftDrag": {
+      "description": "Description for the Alt + left mouse button drag control in all controls",
+      "message": "Alt + Σύρσιμο με αριστερό κουμπί ποντικιού - προεπιλεγμένη συμπεριφορά Chrome"
+   },
+   "settings_controls_all_altMousewheel": {
+      "description": "Description for the Alt + mousewheel control in all controls",
+      "message": "Alt + Ροδέλα ποντικιού - περιστροφή εικόνας"
+   },
+   "settings_controls_all_closeImageOverlay": {
+      "description": "Description for the close image overlay control in all controls, preceded by a key input element",
+      "message": " - κλείσιμο επικάλυψης εικόνας"
+   },
+   "settings_controls_all_ctrlMousewheelDefault": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if default controls are selected",
+      "message": "Ctrl + Ροδέλα ποντικιού - ζουμ εικόνας"
+   },
+   "settings_controls_all_ctrlMousewheelEnhanced": {
+      "description": "Description for the Ctrl + mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ctrl + Ροδέλα ποντικιού - κάθετη κύλιση"
+   },
+   "settings_controls_all_flipHorizontally": {
+      "description": "Description for the flip image horizontally control in all controls, preceded by a key input element",
+      "message": " - αναστροφή εικόνας οριζόντια"
+   },
+   "settings_controls_all_flipVertically": {
+      "description": "Description for the flip image vertically control in all controls, preceded by a key input element",
+      "message": " - αναστροφή εικόνας κάθετα"
+   },
+   "settings_controls_all_leftClick": {
+      "description": "Description for the left mouse button click control in all controls",
+      "message": "Αριστερό κλικ ποντικιού - προσαρμογή εικόνας στο παράθυρο ή στο πραγματικό μέγεθος"
+   },
+   "settings_controls_all_leftDrag": {
+      "description": "Description for the left mouse button drag control in all controls",
+      "message": "Σύρσιμο με αριστερό κουμπί ποντικιού - μετακίνηση εικόνας"
+   },
+   "settings_controls_all_mousewheelDefault": {
+      "description": "Description for the mousewheel control in all controls if default controls are selected",
+      "message": "Ροδέλα ποντικιού - κάθετη κύλιση"
+   },
+   "settings_controls_all_mousewheelEnhanced": {
+      "description": "Description for the mousewheel control in all controls if enhanced controls are selected",
+      "message": "Ροδέλα ποντικιού - ζουμ εικόνας"
+   },
+   "settings_controls_all_moveViewDown": {
+      "description": "Description for the move image view down control in all controls, preceded by a key input element",
+      "message": " - μετακίνηση προβολής προς τα κάτω / μετακίνηση εικόνας προς τα πάνω"
+   },
+   "settings_controls_all_moveViewLeft": {
+      "description": "Description for the move image view left control in all controls, preceded by a key input element",
+      "message": " - μετακίνηση προβολής προς τα αριστερά / μετακίνηση εικόνας προς τα δεξιά"
+   },
+   "settings_controls_all_moveViewRight": {
+      "description": "Description for the move image view right control in all controls, preceded by a key input element",
+      "message": " - μετακίνηση προβολής προς τα δεξιά / μετακίνηση εικόνας προς τα αριστερά"
+   },
+   "settings_controls_all_moveViewUp": {
+      "description": "Description for the move image view up control in all controls, preceded by a key input element",
+      "message": " - μετακίνηση προβολής προς τα πάνω / μετακίνηση εικόνας προς τα κάτω"
+   },
+   "settings_controls_all_pixelate": {
+      "description": "Description for the pixelate image control in all controls, preceded by a key input element",
+      "message": " - εικονοστοιχείωση εικόνας"
+   },
+   "settings_controls_all_rotateClockwise": {
+      "description": "Description for the rotate image 90 degrees clockwise control in all controls, preceded by a key input element",
+      "message": " - περιστροφή εικόνας 90 μοίρες δεξιόστροφα"
+   },
+   "settings_controls_all_rotateCounterClockwise": {
+      "description": "Description for the rotate image 90 degrees counter-clockwise control in all controls, preceded by a key input element",
+      "message": " - περιστροφή εικόνας 90 μοίρες αριστερόστροφα"
+   },
+   "settings_controls_all_shiftMousewheel": {
+      "description": "Description for the Shift + mousewheel control in all controls",
+      "message": "Shift + Ροδέλα ποντικιού - οριζόντια κύλιση"
+   },
+   "settings_controls_all_showCheckeredBackground": {
+      "description": "Description for the show checkered background control in all controls, preceded by a key input element",
+      "message": " - εμφάνιση σκακιέρας φόντου"
+   },
+   "settings_controls_controls": {
+      "description": "Option label to select the type of controls for the image viewer",
+      "message": "Χειριστήρια:"
+   },
+   "settings_controls_controls_default": {
+      "description": "Option to use the default Chrome controls for the image viewer",
+      "message": "Προεπιλογή Chrome"
+   },
+   "settings_controls_controls_enhanced": {
+      "description": "Option to use enhanced controls for the image viewer",
+      "message": "Βελτιωμένα"
+   },
+   "settings_controls_default": {
+      "description": "Label for the description of the default Chrome controls",
+      "message": "Προεπιλεγμένα χειριστήρια Chrome:"
+   },
+   "settings_controls_default_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in default Chrome controls",
+      "message": "Ctrl + ροδέλα ποντικιού για ζουμ"
+   },
+   "settings_controls_default_mouseWheel": {
+      "description": "Description for the mousewheel control in default Chrome controls",
+      "message": "Ροδέλα ποντικιού για κάθετη κύλιση"
+   },
+   "settings_controls_enhanced": {
+      "description": "Label for the description of the enhanced controls",
+      "message": "Βελτιωμένα χειριστήρια:"
+   },
+   "settings_controls_enhanced_ctrlMousewheel": {
+      "description": "Description for the Ctrl + mousewheel control in enhanced controls",
+      "message": "Ctrl + ροδέλα ποντικιού για κάθετη κύλιση"
+   },
+   "settings_controls_enhanced_mousewheel": {
+      "description": "Description for the mousewheel control in enhanced controls",
+      "message": "Ροδέλα ποντικιού για ζουμ"
+   },
+   "settings_controls_heading": {
+      "description": "Heading for the controls section",
+      "message": "Χειριστήρια"
+   },
+   "settings_controls_invertHorizontalScroll": {
+      "description": "Option to invert scroll direction when scrolling horizontally",
+      "message": "Αντιστροφή κατεύθυνσης κύλισης κατά την οριζόντια κύλιση"
+   },
+   "settings_controls_invertRotateScroll": {
+      "description": "Option to invert scroll direction when rotating the image",
+      "message": "Αντιστροφή κατεύθυνσης κύλισης κατά την περιστροφή"
+   },
+   "settings_controls_invertVerticalScroll": {
+      "description": "Option to invert scroll direction when scrolling vertically",
+      "message": "Αντιστροφή κατεύθυνσης κύλισης κατά την κάθετη κύλιση"
+   },
+   "settings_controls_invertZoomScroll": {
+      "description": "Option to invert scroll direction when zooming",
+      "message": "Αντιστροφή κατεύθυνσης κύλισης κατά το ζουμ"
+   },
+   "settings_preferences_backgroundColor": {
+      "description": "Option to set the background color of the image viewer",
+      "message": "Χρώμα φόντου"
+   },
+   "settings_preferences_backgroundColorSvg": {
+      "description": "Option to set the background color of the image viewer for SVG images",
+      "message": "Χρώμα φόντου για εικόνες SVG"
+   },
+   "settings_preferences_backgroundMode": {
+      "description": "Option label for choosing background mode (solid color or blurred image)",
+      "message": "Λειτουργία φόντου:"
+   },
+   "settings_preferences_backgroundMode_blurredImage": {
+      "description": "Option for blurred image background mode",
+      "message": "Θολή εικόνα"
+   },
+   "settings_preferences_backgroundMode_solidColor": {
+      "description": "Option for solid color background mode",
+      "message": "Απλό χρώμα"
+   },
+   "settings_preferences_closeOverlayOnBackgroundClick": {
+      "description": "Option to close the image viewer overlay when clicking on the background",
+      "message": "Κλείσιμο επικάλυψης εικόνας με κλικ στο φόντο"
+   },
+   "settings_preferences_enableSmoothActions": {
+      "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
+      "message": "Ενεργοποίηση ομαλών κινήσεων ενεργειών"
+   },
+   "settings_preferences_enhanceImages": {
+      "description": "Option label to enhance images on specific sites",
+      "message": "Βελτίωση εικόνων σε:"
+   },
+   "settings_preferences_enhanceImages_imageHostingSites": {
+      "description": "Option to enhance images on image hosting sites",
+      "message": "Ιστότοποι φιλοξενίας εικόνων"
+   },
+   "settings_preferences_enhanceImages_reddit": {
+      "description": "Option to enhance images on Reddit",
+      "message": "Reddit"
+   },
+   "settings_preferences_enhanceImages_showNsfw": {
+      "description": "Button to show options for NSFW sites",
+      "message": "Εμφάνιση NSFW"
+   },
+   "settings_preferences_heading": {
+      "description": "Heading for the preferences section",
+      "message": "Προτιμήσεις"
+   },
+   "settings_preferences_imagePosition": {
+      "description": "Option label to set the image position",
+      "message": "Θέση εικόνας:"
+   },
+   "settings_preferences_imagePosition_bottomCenter": {
+      "description": "Preference: image position bottom center",
+      "message": "Κάτω κέντρο"
+   },
+   "settings_preferences_imagePosition_bottomLeft": {
+      "description": "Preference: image position bottom left",
+      "message": "Κάτω αριστερά"
+   },
+   "settings_preferences_imagePosition_bottomRight": {
+      "description": "Preference: image position bottom right",
+      "message": "Κάτω δεξιά"
+   },
+   "settings_preferences_imagePosition_center": {
+      "description": "Option to set the image position to the center",
+      "message": "Κέντρο"
+   },
+   "settings_preferences_imagePosition_centerLeft": {
+      "description": "Preference: image position center left",
+      "message": "Κέντρο αριστερά"
+   },
+   "settings_preferences_imagePosition_centerRight": {
+      "description": "Preference: image position center right",
+      "message": "Κέντρο δεξιά"
+   },
+   "settings_preferences_imagePosition_topCenter": {
+      "description": "Preference: image position top center",
+      "message": "Πάνω κέντρο"
+   },
+   "settings_preferences_imagePosition_topLeft": {
+      "description": "Preference: image position top left",
+      "message": "Πάνω αριστερά"
+   },
+   "settings_preferences_imagePosition_topRight": {
+      "description": "Preference: image position top right",
+      "message": "Πάνω δεξιά"
+   },
+   "settings_preferences_keepInsideViewport": {
+      "description": "Option to keep the image positioned and inside the viewport when zooming or panning",
+      "message": "Διατήρηση εικόνας τοποθετημένης και εντός του παραθύρου του περιηγητή"
+   },
+   "settings_preferences_openInCurrentTab": {
+      "description": "Option to show the context menu item for opening the image in the current tab",
+      "message": "Εμφάνιση επιλογής \"Άνοιγμα εικόνας στην τρέχουσα καρτέλα\" στο μενού περιβάλλοντος"
+   },
+   "settings_preferences_startZoom": {
+      "description": "Option label to set the initial zoom level when the image viewer is opened",
+      "message": "Αρχικό ζουμ:"
+   },
+   "settings_preferences_startZoom_actualSize": {
+      "description": "Option to set the initial zoom level to actual image size",
+      "message": "Πραγματικό μέγεθος"
+   },
+   "settings_preferences_startZoom_fillWindow": {
+      "description": "Option to set the initial zoom level to fill the window",
+      "message": "Γέμισμα παραθύρου"
+   },
+   "settings_preferences_startZoom_fillWindowIfLarger": {
+      "description": "Option to set the initial zoom level to fill the window if the image is larger",
+      "message": "Γέμισμα παραθύρου αν είναι μεγαλύτερη"
+   },
+   "settings_preferences_viewInCurrentTab": {
+      "description": "Option to show the context menu item for viewing the image in the current tab",
+      "message": "Εμφάνιση επιλογής \"Προβολή εικόνας στην τρέχουσα καρτέλα\" στο μενού περιβάλλοντος"
+   },
+   "tutorial_customize": {
+      "description": "Message explaining how to customize the controls",
+      "message": "Μπορείτε να προσαρμόσετε τα χειριστήρια που μόλις μάθατε στη σελίδα ρυθμίσεων."
+   },
+   "tutorial_end": {
+      "description": "Message indicating the end of the tutorial",
+      "message": "Αυτό ολοκληρώνει τον οδηγό του Enhanced Image Viewer. Μπορείτε να κλείσετε αυτήν την καρτέλα όταν τελειώσετε."
+   },
+   "tutorial_intro": {
+      "description": "Message giving an introduction to the tutorial",
+      "message": "Το Enhanced Image Viewer αντικαθιστά τον ενσωματωμένο προβολέα εικόνων. Αυτός ο σύντομος οδηγός θα σας καθοδηγήσει στη χρήση της επέκτασης."
+   },
+   "tutorial_next": {
+      "description": "Button to go to the next tutorial step",
+      "message": "Επόμενο"
+   },
+   "tutorial_pan": {
+      "description": "Message explaining how to pan the image",
+      "message": "Ενώ έχετε μεγεθύνει, κρατήστε πατημένο το αριστερό κουμπί του ποντικιού και μετακινήστε το ποντίκι για να μετακινήσετε την εικόνα."
+   },
+   "tutorial_previous": {
+      "description": "Button to go back to the previous tutorial step",
+      "message": "Προηγούμενο"
+   },
+   "tutorial_resetZoom": {
+      "description": "Message explaining how to reset the zoom level",
+      "message": "Κάντε κλικ στην εικόνα για να επαναφέρετε το επίπεδο ζουμ. Η επαναφορά ζουμ εναλλάσσεται μεταξύ γεμίσματος του παραθύρου και του πραγματικού μεγέθους της εικόνας."
+   },
+   "tutorial_rotate": {
+      "description": "Message explaining how to rotate the image",
+      "message": "Κρατήστε πατημένο το κουμπί Alt και κυλήστε τη ροδέλα του ποντικιού για να περιστρέψετε την εικόνα."
+   },
+   "tutorial_scrollHorizontally": {
+      "description": "Message explaining how to scroll the image horizontally",
+      "message": "Ενώ έχετε μεγεθύνει, κρατήστε πατημένο το κουμπί Shift και κυλήστε τη ροδέλα του ποντικιού για οριζόντια κύλιση της εικόνας."
+   },
+   "tutorial_scrollVertically": {
+      "description": "Message explaining how to scroll the image vertically",
+      "message": "Ενώ έχετε μεγεθύνει, κρατήστε πατημένο το κουμπί Ctrl και κυλήστε τη ροδέλα του ποντικιού για κάθετη κύλιση της εικόνας."
+   },
+   "tutorial_settings": {
+      "description": "Button to go to the settings page",
+      "message": "Μετάβαση στις ρυθμίσεις"
+   },
+   "tutorial_thanks": {
+      "description": "Message thanking the user for installing the extension",
+      "message": "Ευχαριστούμε που εγκαταστήσατε το Enhanced Image Viewer!"
+   },
+   "tutorial_zoom": {
+      "description": "Message explaining how to zoom the image",
+      "message": "Κυλήστε τη ροδέλα του ποντικιού για να μεγεθύνετε ή να σμικρύνετε την εικόνα. Η εικόνα μεγεθύνεται προς τη θέση του δρομέα."
+   }
+}
