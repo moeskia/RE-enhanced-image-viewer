@@ -69,13 +69,18 @@
   const CLOSE_BUTTON_STYLE =
     '\n        width: 30px;\n        height: 30px;\n        border: 0;\n        border-radius: 7px;\n' +
     '        background: hsl(0 0% 30% / 1);\n        color: white;\n        font-size: 20px;\n' +
-    '        font-weight: 400;\n        font-family: verdana, sans-serif;\n        display: flex;\n' +
+    '        font-weight: 400;\n        font-family: system-ui, sans-serif;\n        line-height: 1;\n' +
+    '        padding: 0 0 3px;\n        display: flex;\n' +
     '        align-items: center;\n        justify-content: center;\n        position: fixed;\n' +
     '        top: 20px;\n        right: 20px;\n        cursor: pointer;\n    ';
 
   // transition: none overrides site CSS that would animate every transform write during panning.
+  // The box resets stop site `img` rules from resizing the image away from the intrinsic size the
+  // centering math assumes. Not !important, so the SVG path can still set width/height inline.
   const VIEWER_IMAGE_STYLE =
-    'display: block; margin: 0; max-width: unset; position: absolute; transition: none !important;';
+    'display: block; margin: 0; padding: 0; border: 0; box-sizing: content-box; ' +
+    'width: auto; height: auto; min-width: 0; min-height: 0; max-width: none; max-height: none; ' +
+    'top: 0; left: 0; transform-origin: 50% 50%; position: absolute; transition: none !important;';
   const EMBEDDED_IMAGE_STYLE = 'margin: 0; max-width: unset; position: absolute; transition: none !important;';
   const EMBEDDED_IMAGE_STYLE_MAX =
     'margin: 0; max-width: unset; max-height: unset; position: absolute; transition: none !important;';
@@ -247,7 +252,7 @@
   function showNotification(messages, buttons) {
     const container = createElement('div', {
       style:
-        '\n        background: #8A0638;\n        color: white;\n        font-family: sans-serif;\n' +
+        '\n        background: #8A0638;\n        color: white;\n        font-family: system-ui, sans-serif;\n' +
         '        font-size: 16px;\n        position: fixed;\n        bottom: 20px;\n        left: 20px;\n' +
         '        padding: 20px;\n        border-radius: 5px;\n        z-index: 1000001;\n' +
         '        direction: ' + i18n('@@bidi_dir') + ';\n    ',
@@ -271,7 +276,7 @@
         style:
           '\n            border-radius: 5px;\n            border: 0;\n            padding: 10px 10px;\n' +
           '            background: #510925;\n            color: white;\n' +
-          '            font-family: verdana, sans-serif;\n            font-size: 16px;\n' +
+          '            font-family: system-ui, sans-serif;\n            font-size: 16px;\n' +
           '            font-weight: 400;\n            line-height: 1;\n            height: unset;\n' +
           '            cursor: pointer;\n        ',
       });
@@ -1326,10 +1331,14 @@
     if (source && source.classList) source.classList.add(ORIGINAL_IMAGE_CLASS);
 
     const overlay = createElement('div', { className: OVERLAY_CLASS, style: OVERLAY_STYLE });
+    // Sites may set CSS `zoom` on html/body (e.g. 1.1 on wide screens); undo it so the overlay matches the viewport.
+    const pageZoom = [document.documentElement, document.body]
+      .reduce((product, element) => product * (parseFloat(getComputedStyle(element).zoom) || 1), 1);
+    if (pageZoom !== 1) overlay.style.zoom = String(1 / pageZoom);
     const image = createElement('img', { style: VIEWER_IMAGE_STYLE });
     image.src = src;
 
-    const closeButton = createElement('button', { text: 'X', style: CLOSE_BUTTON_STYLE });
+    const closeButton = createElement('button', { text: '×', style: CLOSE_BUTTON_STYLE });
 
     let closeKeyHandler = null;
     let viewer = null;
@@ -1349,11 +1358,26 @@
       if (index >= 0) overlayClosers.splice(index, 1);
     };
 
-    if (settings.closeOverlayOnBackgroundClick) {
-      overlay.addEventListener('click', (event) => {
-        if (event.target === overlay) close();
-      });
-    }
+    // These capture listeners are registered before createViewer, so they run first. A press is a click
+    // only if the viewer wouldn't have started panning (same PAN_START_EVENTS rule); then the viewer's
+    // mouseup is suppressed so the click closes the overlay instead of toggling zoom.
+    let pressMoves = -1;
+    let backgroundClick = false;
+    overlay.addEventListener('mousedown', (event) => {
+      pressMoves = event.button === 0 && !event.altKey && event.target === overlay ? 0 : -1;
+    }, { capture: true });
+    overlay.addEventListener('mousemove', (event) => {
+      if (pressMoves >= 0 && event.buttons === 1) pressMoves += 1;
+    }, { capture: true });
+    overlay.addEventListener('mouseup', (event) => {
+      backgroundClick = pressMoves >= 0 && pressMoves < PAN_START_EVENTS && event.target === overlay;
+      pressMoves = -1;
+      if (backgroundClick) event.stopImmediatePropagation();
+    }, { capture: true });
+    overlay.addEventListener('click', (event) => {
+      if (backgroundClick && event.target === overlay) close();
+      backgroundClick = false;
+    });
 
     closeKeyHandler = (event) => {
       if (keysMatch(event.key, settings.closeImageOverlayKey)) {

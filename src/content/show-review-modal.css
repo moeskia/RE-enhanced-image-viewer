@@ -16,7 +16,7 @@
   color: rgba(255, 255, 255, 0.85);
   background: #262421;
   font-size: 16px;
-  font-family: Arial, sans-serif;
+  font-family: system-ui, sans-serif;
   border-radius: 10px;
   padding: 16px;
   direction: __MSG_@@bidi_dir__;

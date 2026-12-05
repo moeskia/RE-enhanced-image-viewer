@@ -647,9 +647,6 @@
       startZoomRow(),
       positionRow(),
       menuItemToggleRow(t('settings_preferences_openInCurrentTab'), 'openInCurrentTabShown', 'openInCurrentTab'),
-      checkboxRow(t('settings_preferences_closeOverlayOnBackgroundClick'), settings.closeOverlayOnBackgroundClick, (checked) =>
-        save({ closeOverlayOnBackgroundClick: checked })
-      ),
       checkboxRow(t('settings_preferences_keepInsideViewport'), settings.keepInsideViewport, (checked) =>
         save({ keepInsideViewport: checked })
       ),

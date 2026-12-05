@@ -11,7 +11,6 @@ globalThis.EIV_DEFAULT_SETTINGS = {
   openInCurrentTabShown: false,
   enableSmoothActions: true,
   keepInsideViewport: false,
-  closeOverlayOnBackgroundClick: false,
   pixelateKey: 'p',
   showCheckeredBackgroundKey: 't',
   rotateCounterClockwiseKey: 'q',

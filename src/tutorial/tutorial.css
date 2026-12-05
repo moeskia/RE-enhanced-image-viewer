@@ -7,7 +7,7 @@
   left: 14px;
   background-color: #8A0638;
   color: white;
-  font-family: "DM Sans";
+  font-family: system-ui, sans-serif;
   font-size: 16px;
   z-index: 1;
   direction: __MSG_@@bidi_dir__;
@@ -26,7 +26,7 @@
 }
 
 .description-text {
-  font-family: "DM Sans";
+  font-family: system-ui, sans-serif;
   margin-top: 0;
 }
 
@@ -181,7 +181,7 @@
 
 .button-previous, .button-next {
   padding: 6px 10px;
-  font-family: "DM Sans";
+  font-family: system-ui, sans-serif;
   font-weight: 600;
   font-size: 16px;
   border-radius: 4px;

@@ -465,7 +465,7 @@ body {
   margin: 50px auto;
   background: #510925;
   color: white;
-  font-family: "DM Sans";
+  font-family: system-ui, sans-serif;
 }
 
 .title {

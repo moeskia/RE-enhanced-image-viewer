@@ -293,10 +293,6 @@
       "description": "Option for solid color background mode",
       "message": "단색"
    },
-   "settings_preferences_closeOverlayOnBackgroundClick": {
-      "description": "Option to close the image viewer overlay when clicking on the background",
-      "message": "배경 클릭 시 이미지 오버레이 닫기"
-   },
    "settings_preferences_enableSmoothActions": {
       "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
       "message": "부드러운 액션 애니메이션 활성화"

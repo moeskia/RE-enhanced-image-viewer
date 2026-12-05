@@ -293,10 +293,6 @@
       "description": "Option for solid color background mode",
       "message": "Color sólido"
    },
-   "settings_preferences_closeOverlayOnBackgroundClick": {
-      "description": "Option to close the image viewer overlay when clicking on the background",
-      "message": "Cerrar superposición de imagen al hacer clic en el fondo"
-   },
    "settings_preferences_enableSmoothActions": {
       "description": "Option to enable smooth animations for image actions like zooming, scrolling, and rotating",
       "message": "Habilitar animaciones suaves de acciones"
