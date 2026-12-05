@@ -6,8 +6,7 @@
  *    in-page lightboxes): zoom / pan / rotate / flip / pixelate / checkerboard /
  *    keyboard shortcuts / clipboard copy / Escape & background close,
  *  - embedded enhancement for Reddit, X, Instagram, Pinterest, Pixiv, Fandom,
- *    Bilibili and 35 generic image-hosting sites,
- *  - the site-support notifications and the optional review modal.
+ *    Bilibili and 35 generic image-hosting sites.
  *
  * Transform state lives in `image.style.transform`, exactly like the original
  * engine; all actions animate linearly over 100 ms unless smooth actions are off.
@@ -36,7 +35,6 @@
   const MIDDLE_PAN_STOP_DISTANCE = 10;
   const EMBEDDED_POLL_INTERVAL = 100;
   const TURBO_TIMEOUT_MS = 1000;
-  const REVIEW_MODAL_THRESHOLD = 49;
 
   const OVERLAY_CLASS = 'eiv-enhanced-container';
   const EMBEDDED_CLASS = 'eiv-embedded-container';
@@ -261,28 +259,8 @@
     document.addEventListener('DOMContentLoaded', () => document.body && document.body.appendChild(node), { once: true });
   }
 
-  const notifiedSites = new Set();
-
-  async function showWorksOnNotification(storageKey, siteName) {
-    if (notifiedSites.has(storageKey)) return;
-    notifiedSites.add(storageKey);
-
-    const stored = await getStored({ [storageKey]: false });
-    if (stored[storageKey]) return;
-
-    showNotification([`Enhanced Image Viewer 也改进了 ${siteName}！`], [
-      { buttonText: '关闭' },
-      {
-        buttonText: '打开设置',
-        buttonCallback: () => sendMessage({ openOptionsPage: true }, 'Error sending openOptionsPage message to background'),
-      },
-    ]);
-
-    await setStored({ [storageKey]: true });
-  }
-
   /* ================================================================ */
-  /* Review modal                                                     */
+  /* Stylesheets                                                      */
   /* ================================================================ */
 
   // Called on every polling tick; avoid a document-wide selector scan each time.
@@ -297,94 +275,6 @@
     injectedStyleSheets.set(fileName, link);
     if (document.head) document.head.appendChild(link);
     else document.addEventListener('DOMContentLoaded', () => document.head && document.head.appendChild(link), { once: true });
-  }
-
-  function buildReviewModal() {
-    const background = createElement('div', { className: 'eiv-review-modal-background' });
-    const modal = createElement('div', { className: 'eiv-review-modal' });
-    const remove = () => background.remove();
-
-    const closeButton = createElement('button', { className: 'eiv-review-modal-close', text: '\u2716' });
-    closeButton.addEventListener('click', remove);
-
-    const heading = createElement('div', {
-      className: 'eiv-review-modal-heading',
-      text: '感谢您使用 Enhanced Image Viewer！🎉',
-    });
-    const intro = createElement('div', {
-      className: 'eiv-review-modal-paragraph',
-      text: '看来 Enhanced Image Viewer 已经成为您浏览习惯的一部分，我很想听听您的想法。',
-    });
-
-    const reviewParagraph = createElement('div', { className: 'eiv-review-modal-paragraph' });
-    reviewParagraph.append(
-      createElement('b', { text: '❤️ 喜欢它吗？ ' }),
-      createElement('b', { text: '快速评价可以帮助其他用户发现这个扩展，并激励我继续改进它。' })
-    );
-
-    const feedbackParagraph = createElement('div', { className: 'eiv-review-modal-paragraph' });
-    feedbackParagraph.append(
-      createElement('b', { text: '🔨 有改进空间？ ' }),
-      createElement('b', { text: '我会亲自阅读每一条反馈。告诉我如何让 Enhanced Image Viewer 为您更好地工作。' })
-    );
-
-    const buttons = createElement('div', { className: 'eiv-review-modal-buttons' });
-
-    const reviewButton = createElement('button', {
-      className: 'eiv-review-modal-button',
-      text: '留下评价 ⭐',
-    });
-    reviewButton.addEventListener('click', () => {
-      remove();
-      window.open(
-        'https://chromewebstore.google.com/detail/enhanced-image-viewer/gefiaaeadjbmhjndnhedfccdjjlgjhho/reviews',
-        '_blank'
-      );
-    });
-
-    const feedbackButton = createElement('button', {
-      className: 'eiv-review-modal-button',
-      text: '提交反馈 📝',
-    });
-    feedbackButton.addEventListener('click', () => {
-      remove();
-      window.open(
-        'https://docs.google.com/forms/d/e/1FAIpQLSdlurOzYe664eJB-Kcl4yTya-iT7qSYc63RPoE-Xb-RJJQPgw/viewform?usp=dialog',
-        '_blank'
-      );
-    });
-
-    buttons.append(reviewButton, feedbackButton);
-    modal.append(closeButton, heading, intro, reviewParagraph, feedbackParagraph, buttons);
-    background.appendChild(modal);
-    return background;
-  }
-
-  let pendingImagesEnhanced = 0;
-  let reviewCountTimer = 0;
-
-  // Batched: a gallery mounts many viewers at once, and every sync write costs quota.
-  function countEnhancedImage() {
-    pendingImagesEnhanced += 1;
-    if (!reviewCountTimer) reviewCountTimer = setTimeout(maybeShowReviewModal, 1000);
-  }
-
-  async function maybeShowReviewModal() {
-    const count = pendingImagesEnhanced;
-    pendingImagesEnhanced = 0;
-    reviewCountTimer = 0;
-    const stored = await getStored({ imagesEnhanced: 0, reviewModalShown: false });
-    // The counter is only read here; once the modal was shown, stop spending sync write quota on it.
-    if (stored.reviewModalShown === true) return;
-    const imagesEnhanced = (stored.imagesEnhanced | 0) + count;
-
-    if (imagesEnhanced >= REVIEW_MODAL_THRESHOLD) {
-      injectStyleSheet('src/content/show-review-modal.css');
-      appendToBody(buildReviewModal());
-      await setStored({ imagesEnhanced, reviewModalShown: true });
-      return;
-    }
-    await setStored({ imagesEnhanced });
   }
 
   /* ================================================================ */
@@ -1182,7 +1072,6 @@
 
       registerEvents();
 
-      countEnhancedImage();
     }
 
     initialize();
@@ -1628,7 +1517,6 @@
     {
       match: (url) => url.startsWith('https://danbooru.donmai.us/posts/'),
       setting: 'danbooruEmbeddedEnhance',
-      siteName: 'Danbooru 图片',
       selector: '#image',
       prepare: (image) => {
         const section = image.closest('section[data-file-url]');
@@ -1639,7 +1527,6 @@
     {
       match: (url) => url.startsWith('https://gelbooru.com/'),
       setting: 'gelbooruEmbeddedEnhance',
-      siteName: 'Gelbooru 图片',
       selector: '#image',
       prepare: (image) => {
         let source = image.src.replace('sample_', '');
@@ -1657,25 +1544,21 @@
     {
       match: (url) => url.startsWith('https://rule34.xxx/'),
       setting: 'rule34EmbeddedEnhance',
-      siteName: 'Rule34 图片',
       selector: '#image',
     },
     {
       match: (url) => url.startsWith('https://rule34hentai.net/post/view/'),
       setting: 'rule34HentaiEmbeddedEnhance',
-      siteName: 'Rule34Hentai 图片',
       selector: '#main_image',
     },
     {
       match: (url) => /^https:\/\/fapello\.com\/.+\/.+\//.test(url),
       setting: 'fapelloEmbeddedEnhance',
-      siteName: 'Fapello 图片',
       selector: 'a.uk-align-center > img',
     },
     {
       match: (url) => url.startsWith('https://www.imagefap.com/'),
       setting: 'imageFapEmbeddedEnhance',
-      siteName: 'ImageFap 图片',
       selector: '#slideshow img',
       prepare: () => {
         for (const thumb of queryAll('.gal_thumb._lazy:not(.eiv-original-image)')) {
@@ -2022,51 +1905,44 @@
 
   // The notification key is derived from `setting`; `css` is re-injected each tick in case the site removed it.
   const EMBEDDED_SITES = [
-    ...IMAGE_HOSTING_ROWS.map((row) => ({ ...row, setting: 'imageHostingEmbeddedEnhance', siteName: '图片托管网站' })),
+    ...IMAGE_HOSTING_ROWS.map((row) => ({ ...row, setting: 'imageHostingEmbeddedEnhance' })),
     ...NSFW_IMAGE_SITES.map((site) => ({ ...site, run: (settings) => enhanceFirst(site.selector, settings, site.prepare) })),
     {
       match: (url) => url.startsWith('https://www.reddit.com') || url.startsWith('https://sh.reddit.com'),
       setting: 'redditEmbeddedEnhance',
-      siteName: 'Reddit 图片',
       css: 'src/content/run-embedded-enhance-reddit.css',
       run: runRedditEnhance,
     },
     {
       match: (url) => url.startsWith('https://www.instagram.com/'),
       setting: 'instagramEmbeddedEnhance',
-      siteName: 'Instagram 图片',
       run: runInstagramEnhance,
     },
     {
       match: (url) => url.startsWith('https://www.pinterest.com/'),
       setting: 'pinterestEmbeddedEnhance',
-      siteName: 'Pinterest 图片',
       run: runPinterestEnhance,
     },
     {
       match: (url) => /^https:\/\/.+.fandom\.com\//.test(url),
       setting: 'fandomEmbeddedEnhance',
-      siteName: 'Fandom 图片',
       css: 'src/content/run-embedded-enhance-fandom.css',
       run: runFandomEnhance,
     },
     {
       match: (url) => url.startsWith('https://www.pixiv.net/'),
       setting: 'pixivEmbeddedEnhance',
-      siteName: 'Pixiv 图片',
       run: runPixivEnhance,
     },
     {
       match: (url) => url.startsWith('https://x.com/'),
       setting: 'xEmbeddedEnhance',
-      siteName: 'X 图片',
       css: 'src/content/run-embedded-enhance-x.css',
       run: runXEnhance,
     },
     {
       match: (url) => url.startsWith('https://www.bilibili.com/'),
       setting: 'bilibiliEmbeddedEnhance',
-      siteName: 'Bilibili 图片',
       run: runBilibiliEnhance,
     },
   ];
@@ -2084,9 +1960,6 @@
     const url = window.location.href;
     const sites = EMBEDDED_SITES.filter((site) => site.match(url) && isSiteEnabled(settings[site.setting]));
     if (!sites.length) return;
-    for (const site of sites) {
-      showWorksOnNotification(site.setting.replace('EmbeddedEnhance', 'NotificationDismissed'), site.siteName);
-    }
 
     const run = () => {
       if (embeddedPollingPaused || document.hidden) return;

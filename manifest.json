@@ -58,14 +58,6 @@
   "web_accessible_resources": [
     {
       "matches": [
-        "<all_urls>"
-      ],
-      "resources": [
-        "src/content/show-review-modal.css"
-      ]
-    },
-    {
-      "matches": [
         "https://*.reddit.com/*"
       ],
       "resources": [

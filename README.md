@@ -5,7 +5,7 @@
 与原版相比，这个版本：
 
 - 界面只保留简体中文，去掉了 `_locales` / `chrome.i18n`
-- 用 `declarativeNetRequest` 屏蔽 `enhancedimageviewer.com` 的所有请求，扩展不再与原作者的站点通信
+- 移除了所有与原作者相关的外部通信和链接，包括评价弹窗（指向原版商店页和原作者的反馈表单）；同时去掉了首次访问适配站点时的推广提示
 - 删除了更新日志页和联系页
 - 修复了平移大图时的卡顿、"保持图片在窗口内"会把拖动过的图片弹回原位等问题
 - 降低了内容脚本和 Service Worker 的空闲开销：没有适配规则的页面不读取设置、不轮询 DOM
@@ -77,7 +77,7 @@
 | `storage` | 保存设置 |
 | `webNavigation` | 检测原图重定向目标，以及单页应用切换路由后重新注入脚本 |
 | `scripting` | 向尚未加载内容脚本的标签页注入查看器 |
-| `declarativeNetRequest` | Reddit 预览图重定向，屏蔽原作者站点 |
+| `declarativeNetRequest` | Reddit 预览图重定向到原图 |
 
 扩展不收集、不上传任何数据，也不发起统计或遥测请求。
 

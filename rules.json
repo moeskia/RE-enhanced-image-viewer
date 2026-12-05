@@ -15,26 +15,5 @@
         "sub_frame"
       ]
     }
-  },
-  {
-    "id": 2,
-    "priority": 1,
-    "action": {
-      "type": "block"
-    },
-    "condition": {
-      "urlFilter": "||enhancedimageviewer.com^",
-      "resourceTypes": [
-        "main_frame",
-        "sub_frame",
-        "stylesheet",
-        "script",
-        "image",
-        "xmlhttprequest",
-        "ping",
-        "websocket",
-        "other"
-      ]
-    }
   }
 ]

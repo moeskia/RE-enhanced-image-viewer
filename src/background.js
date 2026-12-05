@@ -178,12 +178,6 @@ function openViewerForBlobOrDataUrl(tabId, url) {
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
   if (!request || typeof request !== 'object') return false;
 
-  if (request.openOptionsPage) {
-    openOptionsPage();
-    sendResponse(true);
-    return false;
-  }
-
   if (request.enhanceSvgImage) {
     const tab = sender && sender.tab;
     const tabId = tab && tab.id;
