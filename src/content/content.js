@@ -515,14 +515,14 @@
       return state.animationInProgress ? { ...state.animationInProgress.transformAfter } : parseTransform(image);
     }
 
-    function afterTransformSettled() {
+    function afterTransformSettled(moveFreely) {
       if (!options.keepInsideViewport) return;
       const adjust = state.adjustAfterResize;
-      clampToViewport();
+      clampToViewport(moveFreely);
       state.adjustAfterResize = adjust;
     }
 
-    function changeTransform(next, anchorEvent) {
+    function changeTransform(next, anchorEvent, moveFreely) {
       state.adjustAfterResize = false;
       const current = targetTransform();
       const target = anchorEvent
@@ -531,7 +531,7 @@
 
       if (!options.enableSmoothActions) {
         setTransformImmediate(target);
-        afterTransformSettled();
+        afterTransformSettled(moveFreely);
         return;
       }
 
@@ -539,6 +539,7 @@
         startTimestamp: performance.now(),
         transformBefore: current,
         transformAfter: target,
+        moveFreely,
       };
 
       if (animationFrame) return;
@@ -556,7 +557,7 @@
         if (progress === 1) {
           animationFrame = 0;
           state.animationInProgress = null;
-          afterTransformSettled();
+          afterTransformSettled(animation.moveFreely);
         } else {
           animationFrame = requestAnimationFrame(frame);
         }
@@ -622,7 +623,9 @@
       return table[position] || table.center;
     }
 
-    function clampToViewport() {
+    // moveFreely (user translations): an axis that fits only keeps the image inside the viewport, instead of
+    // snapping it back to options.position, which would undo every scroll/pan of a fitted image.
+    function clampToViewport(moveFreely) {
       const rect = imageRect();
       const box = containerRect();
       const leftEdge = rect.left - box.left;
@@ -651,11 +654,15 @@
 
       const transform = parseTransform(image);
 
-      if (fitsHorizontally) transform.translateX = grid.left + leftAtZero;
+      const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
+
+      if (fitsHorizontally && moveFreely) transform.translateX = clamp(transform.translateX, leftAtZero, rightAtViewportRight);
+      else if (fitsHorizontally) transform.translateX = grid.left + leftAtZero;
       else if (leftEdge > 0) transform.translateX = leftAtZero;
       else if (rightEdge < viewportWidth) transform.translateX = rightAtViewportRight;
 
-      if (fitsVertically) transform.translateY = grid.top + topAtZero;
+      if (fitsVertically && moveFreely) transform.translateY = clamp(transform.translateY, topAtZero, bottomAtViewportBottom);
+      else if (fitsVertically) transform.translateY = grid.top + topAtZero;
       else if (topEdge > 0) transform.translateY = topAtZero;
       else if (bottomEdge < viewportHeight) transform.translateY = bottomAtViewportBottom;
 
@@ -723,7 +730,7 @@
 
     function translateBy(dx, dy) {
       const current = targetTransform();
-      changeTransform({ ...current, translateX: current.translateX + dx, translateY: current.translateY + dy });
+      changeTransform({ ...current, translateX: current.translateX + dx, translateY: current.translateY + dy }, null, true);
     }
 
     function togglePixelate() {
@@ -786,7 +793,7 @@
         translateY: transform.translateY - panDelta.y,
       });
       panDelta = { x: 0, y: 0 };
-      if (options.keepInsideViewport) clampToViewport();
+      if (options.keepInsideViewport) clampToViewport(true);
       state.adjustAfterResize = false;
     }
 
@@ -854,7 +861,7 @@
         translateX: transform.translateX - moveX,
         translateY: transform.translateY - moveY,
       });
-      if (options.keepInsideViewport) clampToViewport();
+      if (options.keepInsideViewport) clampToViewport(true);
       middleFrame = requestAnimationFrame(runMiddleButtonPanning);
     }
 
@@ -925,8 +932,8 @@
 
       if (event.shiftKey) {
         const direction = options.invertHorizontalScroll ? -1 : 1;
-        const transform = targetTransform();
-        changeTransform({ ...transform, translateX: transform.translateX - event.deltaY * direction });
+        // Some platforms report Shift+wheel as deltaX only.
+        translateBy(-(event.deltaY || event.deltaX) * direction, 0);
         return;
       }
 
@@ -941,8 +948,7 @@
 
       if (wantsScroll) {
         const direction = options.invertVerticalScroll ? -1 : 1;
-        const transform = targetTransform();
-        changeTransform({ ...transform, translateY: transform.translateY - event.deltaY * direction });
+        translateBy(0, -event.deltaY * direction);
         return;
       }
 
