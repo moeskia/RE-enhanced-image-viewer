@@ -8,12 +8,9 @@
 'use strict';
 
 (() => {
-  const t = (key) => chrome.i18n.getMessage(key);
-
   const DEFAULT_SETTINGS = globalThis.EIV_DEFAULT_SETTINGS;
 
   let settings = { ...DEFAULT_SETTINGS };
-  let nsfwListRevealed = false;
   let root = null;
 
   /* ---------------------------------------------------------------- */
@@ -52,28 +49,31 @@
     });
   }
 
-  function rowLabel(text) {
-    return el('span', { text });
-  }
-
   function checkboxRow(text, checked, onChange) {
     const input = el('input', { attrs: { type: 'checkbox' } });
     input.checked = checked;
     input.addEventListener('change', () => onChange(input.checked));
-    return el('label', { className: 'option' }, [document.createTextNode(text), input]);
+    return el('label', { className: 'check' }, [input, el('span', { text })]);
   }
 
-  function radioRow(text, name, options) {
-    const children = [rowLabel(text)];
-    for (const option of options) {
-      const input = el('input', { attrs: { type: 'radio', name, value: option.value } });
-      input.checked = option.checked;
-      input.addEventListener('change', () => {
-        if (input.checked) option.onChange(option.value);
-      });
-      children.push(el('label', { className: 'radio-label' }, [input, document.createTextNode(option.text)]));
-    }
-    return el('div', { className: 'option' }, children);
+  function radioGroup(name, options) {
+    return el(
+      'div',
+      { className: 'radio-group' },
+      options.map((option) => {
+        const input = el('input', { attrs: { type: 'radio', name, value: option.value } });
+        input.checked = option.checked;
+        input.addEventListener('change', () => {
+          if (input.checked) option.onChange(option.value);
+        });
+        return el('label', { className: 'radio-label' }, [input, document.createTextNode(option.text)]);
+      })
+    );
+  }
+
+  // .form-row is display: contents, so the label and control land in the two columns of the parent .form-grid.
+  function formRow(text, control) {
+    return el('div', { className: 'form-row' }, [el('span', { className: 'form-label', text }), control]);
   }
 
   /* ---------------------------------------------------------------- */
@@ -82,8 +82,12 @@
 
   const MODIFIER_KEYS = ['Shift', 'Control', 'Alt', 'AltGraph', 'Meta'];
 
+  const ARROWS = { ArrowUp: '↑', ArrowDown: '↓', ArrowLeft: '←', ArrowRight: '→' };
+
   function displayKey(key) {
     if (key === ' ') return 'Space';
+    if (key === 'Escape') return 'Esc';
+    if (ARROWS[key]) return ARROWS[key];
     if ([...key].length === 1) return key.toUpperCase();
     return key;
   }
@@ -316,20 +320,14 @@
   }
 
   function colorPickerRow(labelText, currentColor, hidden, onChange) {
-    const label = el('label', { className: 'option color-picker-label', style: 'position: relative' + (hidden ? '; display: none' : '') });
-    label.appendChild(document.createTextNode(labelText));
-
-    const reference = el('button', { className: 'alwan__reference' });
+    const reference = el('button', { className: 'alwan__reference', attrs: { 'aria-label': labelText } });
     reference.style.setProperty('--color', currentColor);
-    reference.setAttribute('aria-label', 'Color picker');
-    label.appendChild(reference);
 
-    let picker = null;
     // Dragging fires per pointermove; debounce so storage.sync stays under its write quota.
     let saveTimer = 0;
-    label.addEventListener('click', (event) => {
+    reference.addEventListener('click', (event) => {
       event.preventDefault();
-      if (openPicker && openPicker.label === label) {
+      if (openPicker && openPicker.anchor === reference) {
         closePicker();
         return;
       }
@@ -342,22 +340,24 @@
       });
       instance.container.style.display = 'block';
       // The container's transform makes it the containing block of the fixed picker, so offsets are relative to it.
-      const rect = label.getBoundingClientRect();
+      const rect = reference.getBoundingClientRect();
       const base = instance.container.getBoundingClientRect();
       instance.element.style.position = 'fixed';
       instance.element.style.top = rect.bottom + 4 - base.top + 'px';
       instance.element.style.left = rect.left - base.left + 'px';
       instance.element.style.zIndex = '999999';
-      openPicker = { label, picker: instance };
+      openPicker = { anchor: reference, picker: instance };
     });
 
-    return label;
+    const row = formRow(labelText, reference);
+    if (hidden) row.style.display = 'none';
+    return row;
   }
 
   document.addEventListener('mousedown', (event) => {
     if (!openPicker) return;
     if (openPicker.picker.container.contains(event.target)) return;
-    if (openPicker.label.contains(event.target)) return;
+    if (openPicker.anchor.contains(event.target)) return;
     closePicker();
   });
   document.addEventListener('keydown', (event) => {
@@ -371,7 +371,7 @@
   function titleBar() {
     return el('h1', { className: 'title' }, [
       el('img', { attrs: { src: '/icons/icon64.png' } }),
-      document.createTextNode(t('menu_title')),
+      document.createTextNode('Enhanced Image Viewer'),
     ]);
   }
 
@@ -379,98 +379,63 @@
     return el('h2', { className: 'heading', text });
   }
 
-  function backgroundModeRow() {
-    const solid = settings.backgroundMode === 'solidColor';
-    const backgroundColorRow = colorPickerRow(
-      t('settings_preferences_backgroundColor'),
-      settings.backgroundColor,
-      !solid,
-      (hex) => save({ backgroundColor: hex })
-    );
-
-    return el('div', {}, [
-      radioRow(t('settings_preferences_backgroundMode'), 'backgroundMode', [
-        {
-          value: 'solidColor',
-          text: t('settings_preferences_backgroundMode_solidColor'),
-          checked: solid,
-          onChange: (value) => {
-            save({ backgroundMode: value });
-            render();
-          },
-        },
-        {
-          value: 'blurredImage',
-          text: t('settings_preferences_backgroundMode_blurredImage'),
-          checked: !solid,
-          onChange: (value) => {
-            save({ backgroundMode: value });
-            render();
-          },
-        },
-      ]),
-      backgroundColorRow,
-    ]);
+  function card(title, children) {
+    return el('section', { className: 'card' }, [heading(title), ...children]);
   }
 
-  function backgroundColorSvgRow() {
-    return colorPickerRow(
-      t('settings_preferences_backgroundColorSvg'),
-      settings.backgroundColorSvg,
-      false,
-      (hex) => save({ backgroundColorSvg: hex })
+  function backgroundModeRow() {
+    const onChange = (value) => {
+      save({ backgroundMode: value });
+      render();
+    };
+    const solid = settings.backgroundMode === 'solidColor';
+    return formRow(
+      '背景模式',
+      radioGroup('backgroundMode', [
+        { value: 'solidColor', text: '纯色', checked: solid, onChange },
+        { value: 'blurredImage', text: '模糊图片', checked: !solid, onChange },
+      ])
     );
   }
 
   function startZoomRow() {
-    return radioRow(t('settings_preferences_startZoom'), 'startZoom', [
-      {
-        value: 'actual',
-        text: t('settings_preferences_startZoom_actualSize'),
-        checked: settings.startZoom === 'actual',
-        onChange: (value) => save({ startZoom: value }),
-      },
-      {
-        value: 'fill',
-        text: t('settings_preferences_startZoom_fillWindow'),
-        checked: settings.startZoom === 'fill',
-        onChange: (value) => save({ startZoom: value }),
-      },
-      {
-        value: 'fillIfLarger',
-        text: t('settings_preferences_startZoom_fillWindowIfLarger'),
-        checked: settings.startZoom === 'fillIfLarger',
-        onChange: (value) => save({ startZoom: value }),
-      },
-    ]);
+    const onChange = (value) => save({ startZoom: value });
+    const options = [
+      ['actual', '实际大小'],
+      ['fill', '填充窗口'],
+      ['fillIfLarger', '大于窗口时填充'],
+    ].map(([value, text]) => ({ value, text, checked: settings.startZoom === value, onChange }));
+    return formRow('初始缩放', radioGroup('startZoom', options));
   }
 
   function positionRow() {
     const positions = [
-      ['topLeft', 'settings_preferences_imagePosition_topLeft'],
-      ['topCenter', 'settings_preferences_imagePosition_topCenter'],
-      ['topRight', 'settings_preferences_imagePosition_topRight'],
-      ['centerLeft', 'settings_preferences_imagePosition_centerLeft'],
-      ['center', 'settings_preferences_imagePosition_center'],
-      ['centerRight', 'settings_preferences_imagePosition_centerRight'],
-      ['bottomLeft', 'settings_preferences_imagePosition_bottomLeft'],
-      ['bottomCenter', 'settings_preferences_imagePosition_bottomCenter'],
-      ['bottomRight', 'settings_preferences_imagePosition_bottomRight'],
+      ['topLeft', '上左'],
+      ['topCenter', '上中'],
+      ['topRight', '上右'],
+      ['centerLeft', '中左'],
+      ['center', '居中'],
+      ['centerRight', '中右'],
+      ['bottomLeft', '下左'],
+      ['bottomCenter', '下中'],
+      ['bottomRight', '下右'],
     ];
 
+    const current = el('span', { className: 'position-name' });
     const grid = el('div', { className: 'position-grid' });
-    for (const [value, labelKey] of positions) {
-      const input = el('input', { attrs: { type: 'radio', name: 'position', value } });
+    for (const [value, name] of positions) {
+      const input = el('input', { attrs: { type: 'radio', name: 'position', value, 'aria-label': name } });
       input.checked = settings.position === value;
+      if (input.checked) current.textContent = name;
       input.addEventListener('change', () => {
-        if (input.checked) save({ position: value });
+        if (!input.checked) return;
+        current.textContent = name;
+        save({ position: value });
       });
-      grid.appendChild(
-        el('label', { className: 'position-cell' }, [input, document.createTextNode(t(labelKey))])
-      );
+      grid.appendChild(el('label', { className: 'position-cell', attrs: { title: name } }, [input]));
     }
 
-    return el('div', { className: 'option' }, [rowLabel(t('settings_preferences_imagePosition')), grid]);
+    return formRow('图片位置', el('div', { className: 'position-picker' }, [grid, current]));
   }
 
   function menuItemToggleRow(text, key, messageKey) {
@@ -480,7 +445,7 @@
     });
   }
 
-  function enhanceImagesSection() {
+  function enhanceImagesRow() {
     const sites = [
       ['Reddit', 'redditEmbeddedEnhance'],
       ['Instagram', 'instagramEmbeddedEnhance'],
@@ -489,7 +454,7 @@
       ['Pixiv', 'pixivEmbeddedEnhance'],
       ['Fandom', 'fandomEmbeddedEnhance'],
       ['Bilibili', 'bilibiliEmbeddedEnhance'],
-      [t('settings_preferences_enhanceImages_imageHostingSites'), 'imageHostingEmbeddedEnhance'],
+      ['图片托管网站', 'imageHostingEmbeddedEnhance'],
     ];
     const nsfwSites = [
       ['Danbooru', 'danbooruEmbeddedEnhance'],
@@ -500,136 +465,112 @@
       ['ImageFap', 'imageFapEmbeddedEnhance'],
     ];
 
-    const container = el('div', {});
-    container.appendChild(el('div', { className: 'option' }, [rowLabel(t('settings_preferences_enhanceImages'))]));
-
     const siteRow = ([label, key]) =>
       checkboxRow(label, settings[key] === 'enabled', (checked) =>
         save({ [key]: checked ? 'enabled' : 'disabled' })
       );
 
-    for (const site of sites) container.appendChild(siteRow(site));
+    const grid = el('div', { className: 'check-grid cols-4' }, [...sites, ...nsfwSites].map(siteRow));
 
-    if (settings.nsfwSitesShown) {
-      if (nsfwListRevealed) {
-        for (const site of nsfwSites) container.appendChild(siteRow(site));
-      } else {
-        const button = el('button', { text: t('settings_preferences_enhanceImages_showNsfw') });
-        button.addEventListener('click', () => {
-          nsfwListRevealed = true;
-          render();
-        });
-        container.appendChild(el('div', { className: 'option' }, [button]));
-      }
-    }
-
-    return container;
+    return formRow('增强以下网站的图片', grid);
   }
 
-  function keyRow(keyName, labelKey, settingKey) {
-    return el('li', {}, [
+  function preferencesSection() {
+    return [
+      el('div', { className: 'form-grid' }, [
+        backgroundModeRow(),
+        colorPickerRow(
+          '背景颜色',
+          settings.backgroundColor,
+          settings.backgroundMode !== 'solidColor',
+          (hex) => save({ backgroundColor: hex })
+        ),
+        colorPickerRow('SVG图像的背景颜色', settings.backgroundColorSvg, false, (hex) =>
+          save({ backgroundColorSvg: hex })
+        ),
+        startZoomRow(),
+        positionRow(),
+        enhanceImagesRow(),
+      ]),
+      el('div', { className: 'check-grid cols-2 divided' }, [
+        menuItemToggleRow('显示"在当前标签页打开图片"右键菜单项', 'openInCurrentTabShown', 'openInCurrentTab'),
+        menuItemToggleRow('显示"在当前标签页查看图片"右键菜单项', 'viewInCurrentTabShown', 'viewInCurrentTab'),
+        checkboxRow('保持图片定位并在浏览器窗口内', settings.keepInsideViewport, (checked) =>
+          save({ keepInsideViewport: checked })
+        ),
+        checkboxRow('启用平滑动作动画', settings.enableSmoothActions, (checked) =>
+          save({ enableSmoothActions: checked })
+        ),
+      ]),
+    ];
+  }
+
+  function keyRow(text, settingKey) {
+    return el('label', { className: 'key-row' }, [
       keyInput(settings[settingKey], (value) => save({ [settingKey]: value })),
-      document.createTextNode(t(labelKey)),
+      el('span', { text }),
     ]);
   }
 
   function controlsSection() {
     const isDefault = settings.controls === 'default';
-    const children = [];
+    const onChange = (value) => {
+      save({ controls: value });
+      render();
+    };
 
-    children.push(
-      radioRow(t('settings_controls_controls'), 'controls', [
-        {
-          value: 'default',
-          text: t('settings_controls_controls_default'),
-          checked: isDefault,
-          onChange: (value) => {
-            save({ controls: value });
-            render();
-          },
-        },
-        {
-          value: 'enhanced',
-          text: t('settings_controls_controls_enhanced'),
-          checked: !isDefault,
-          onChange: (value) => {
-            save({ controls: value });
-            render();
-          },
-        },
-      ])
-    );
+    const mouseGrid = el('div', { className: 'binding-grid divided' });
+    for (const [input, action] of [
+      ['鼠标左键单击', '缩放图片以适应窗口或恢复实际大小'],
+      ['鼠标左键拖动', '平移图片'],
+      ['Alt + 鼠标左键拖动', 'Chrome 默认行为'],
+      ['鼠标滚轮', isDefault ? '垂直滚动' : '缩放图片'],
+      ['Ctrl + 鼠标滚轮', isDefault ? '缩放图片' : '垂直滚动'],
+      ['Shift + 鼠标滚轮', '水平滚动'],
+      ['Alt + 鼠标滚轮', '旋转图片'],
+    ]) {
+      mouseGrid.append(el('span', { className: 'binding-input', text: input }), el('span', { text: action }));
+    }
 
-    const descriptions = el('div', { style: 'margin-bottom: 20px' });
-
-    descriptions.appendChild(document.createTextNode(t('settings_controls_default')));
-    descriptions.appendChild(
-      el('ul', {}, [
-        el('li', { text: t('settings_controls_default_mouseWheel') }),
-        el('li', { text: t('settings_controls_default_ctrlMousewheel') }),
-      ])
-    );
-
-    descriptions.appendChild(document.createTextNode(t('settings_controls_enhanced')));
-    descriptions.appendChild(
-      el('ul', {}, [
-        el('li', { text: t('settings_controls_enhanced_mousewheel') }),
-        el('li', { text: t('settings_controls_enhanced_ctrlMousewheel') }),
-      ])
-    );
-
-    descriptions.appendChild(document.createTextNode(t('settings_controls_all')));
-    const all = el('ul', {}, [
-      el('li', { text: t('settings_controls_all_leftClick') }),
-      el('li', { text: t('settings_controls_all_leftDrag') }),
-      el('li', { text: t('settings_controls_all_altLeftDrag') }),
-      el('li'),
-      el('li', { text: t(isDefault ? 'settings_controls_all_mousewheelDefault' : 'settings_controls_all_mousewheelEnhanced') }),
-      el('li', { text: t(isDefault ? 'settings_controls_all_ctrlMousewheelDefault' : 'settings_controls_all_ctrlMousewheelEnhanced') }),
-      el('li', { text: t('settings_controls_all_shiftMousewheel') }),
-      el('li', { text: t('settings_controls_all_altMousewheel') }),
-      el('li'),
-      keyRow('flipHorizontallyKey', 'settings_controls_all_flipHorizontally', 'flipHorizontallyKey'),
-      keyRow('flipVerticallyKey', 'settings_controls_all_flipVertically', 'flipVerticallyKey'),
-      el('li'),
-      keyRow('rotateCounterClockwiseKey', 'settings_controls_all_rotateCounterClockwise', 'rotateCounterClockwiseKey'),
-      keyRow('rotateClockwiseKey', 'settings_controls_all_rotateClockwise', 'rotateClockwiseKey'),
-      el('li'),
-      keyRow('pixelateKey', 'settings_controls_all_pixelate', 'pixelateKey'),
-      keyRow('showCheckeredBackgroundKey', 'settings_controls_all_showCheckeredBackground', 'showCheckeredBackgroundKey'),
-      el('li'),
-      keyRow('moveViewUpKey', 'settings_controls_all_moveViewUp', 'moveViewUpKey'),
-      keyRow('moveViewDownKey', 'settings_controls_all_moveViewDown', 'moveViewDownKey'),
-      keyRow('moveViewLeftKey', 'settings_controls_all_moveViewLeft', 'moveViewLeftKey'),
-      keyRow('moveViewRightKey', 'settings_controls_all_moveViewRight', 'moveViewRightKey'),
-      el('li'),
-      keyRow('closeImageOverlayKey', 'settings_controls_all_closeImageOverlay', 'closeImageOverlayKey'),
+    const keyGrid = el('div', { className: 'key-grid divided' }, [
+      keyRow('水平翻转图片', 'flipHorizontallyKey'),
+      keyRow('垂直翻转图片', 'flipVerticallyKey'),
+      keyRow('逆时针旋转图片 90 度', 'rotateCounterClockwiseKey'),
+      keyRow('顺时针旋转图片 90 度', 'rotateClockwiseKey'),
+      keyRow('像素化图片', 'pixelateKey'),
+      keyRow('显示棋盘背景', 'showCheckeredBackgroundKey'),
+      keyRow('向上移动视图 / 向下移动图像', 'moveViewUpKey'),
+      keyRow('向下移动视图 / 向上移动图像', 'moveViewDownKey'),
+      keyRow('向左移动视图 / 向右移动图像', 'moveViewLeftKey'),
+      keyRow('向右移动视图 / 向左移动图像', 'moveViewRightKey'),
+      keyRow('关闭图像覆盖层', 'closeImageOverlayKey'),
     ]);
-    descriptions.appendChild(all);
-    children.push(descriptions);
 
-    children.push(
-      checkboxRow(t('settings_controls_invertZoomScroll'), settings.invertZoomScroll, (checked) =>
-        save({ invertZoomScroll: checked })
-      )
-    );
-    children.push(
-      checkboxRow(t('settings_controls_invertVerticalScroll'), settings.invertVerticalScroll, (checked) =>
-        save({ invertVerticalScroll: checked })
-      )
-    );
-    children.push(
-      checkboxRow(t('settings_controls_invertHorizontalScroll'), settings.invertHorizontalScroll, (checked) =>
-        save({ invertHorizontalScroll: checked })
-      )
-    );
-    children.push(
-      checkboxRow(t('settings_controls_invertRotateScroll'), settings.invertRotateScroll, (checked) =>
-        save({ invertRotateScroll: checked })
-      )
+    const invertGrid = el(
+      'div',
+      { className: 'check-grid cols-2 divided' },
+      [
+        ['缩放时反转滚动方向', 'invertZoomScroll'],
+        ['垂直滚动时反转滚动方向', 'invertVerticalScroll'],
+        ['水平滚动时反转滚动方向', 'invertHorizontalScroll'],
+        ['旋转时反转滚动方向', 'invertRotateScroll'],
+      ].map(([text, key]) => checkboxRow(text, settings[key], (checked) => save({ [key]: checked })))
     );
 
-    return el('div', {}, children);
+    return [
+      el('div', { className: 'form-grid' }, [
+        formRow(
+          '滚轮模式',
+          radioGroup('controls', [
+            { value: 'default', text: 'Chrome 默认', checked: isDefault, onChange },
+            { value: 'enhanced', text: '增强', checked: !isDefault, onChange },
+          ])
+        ),
+      ]),
+      mouseGrid,
+      keyGrid,
+      invertGrid,
+    ];
   }
 
   /* ---------------------------------------------------------------- */
@@ -640,28 +581,13 @@
     if (!root) return;
     closePicker();
 
-    const content = el('div', {}, [
-      heading(t('settings_preferences_heading')),
-      backgroundModeRow(),
-      backgroundColorSvgRow(),
-      startZoomRow(),
-      positionRow(),
-      menuItemToggleRow(t('settings_preferences_openInCurrentTab'), 'openInCurrentTabShown', 'openInCurrentTab'),
-      checkboxRow(t('settings_preferences_keepInsideViewport'), settings.keepInsideViewport, (checked) =>
-        save({ keepInsideViewport: checked })
-      ),
-      checkboxRow(t('settings_preferences_enableSmoothActions'), settings.enableSmoothActions, (checked) =>
-        save({ enableSmoothActions: checked })
-      ),
-      enhanceImagesSection(),
-      menuItemToggleRow(t('settings_preferences_viewInCurrentTab'), 'viewInCurrentTabShown', 'viewInCurrentTab'),
-      heading(t('settings_controls_heading')),
-      controlsSection(),
-    ]);
-
     const scroll = window.scrollY;
     root.textContent = '';
-    root.append(titleBar(), content);
+    root.append(
+      titleBar(),
+      card('偏好设置', preferencesSection()),
+      card('控制方式', controlsSection())
+    );
     window.scrollTo(0, scroll);
   }
 

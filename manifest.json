@@ -29,8 +29,7 @@
       }
     ]
   },
-  "default_locale": "en",
-  "description": "__MSG_manifest_description__",
+  "description": "更好的 Chrome 图片查看体验",
   "host_permissions": [
     "<all_urls>"
   ],
@@ -43,7 +42,7 @@
     "96": "icons/icon96.png"
   },
   "manifest_version": 3,
-  "name": "__MSG_manifest_name__",
+  "name": "Enhanced Image Viewer",
   "options_ui": {
     "open_in_tab": true,
     "page": "src/options/options.html"

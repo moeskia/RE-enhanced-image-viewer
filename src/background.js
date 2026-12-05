@@ -82,10 +82,6 @@ function api(call) {
   });
 }
 
-function message(text) {
-  return chrome.i18n.getMessage(text);
-}
-
 function isBrowserInternalUrl(url) {
   if (!url) return true;
   return (
@@ -109,7 +105,7 @@ async function createViewInCurrentTabMenuItem() {
   }
   return createMenuItem({
     id: MENU_ITEM_VIEW_IN_CURRENT_TAB,
-    title: message('contextMenu_viewInCurrentTab'),
+    title: '在当前标签页查看图片',
     contexts: ['image'],
   });
 }
@@ -122,7 +118,7 @@ async function createOpenInCurrentTabMenuItem() {
   }
   return createMenuItem({
     id: MENU_ITEM_OPEN_IN_CURRENT_TAB,
-    title: message('contextMenu_openInCurrentTab'),
+    title: '在当前标签页打开图片',
     contexts: ['image'],
   });
 }

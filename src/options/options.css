@@ -459,84 +459,189 @@
 
 
 body {
-  direction: __MSG_@@bidi_dir__;
-  width: 600px;
-  font-size: 16px;
-  margin: 50px auto;
+  width: 820px;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 24px auto;
   background: #510925;
   color: white;
   font-family: system-ui, sans-serif;
 }
 
 .title {
-  font-size: 24px;
+  font-size: 18px;
   font-weight: 500;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 10px;
+  margin: 0 0 12px;
   color: #FFE6A5;
 }
 .title > img {
-  height: 42px;
+  height: 28px;
   border: 2px solid white;
-  border-radius: 10px;
+  border-radius: 6px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 12px 16px 16px;
+  margin-bottom: 16px;
 }
 
 .heading {
+  font-size: 17px;
   font-weight: 500;
   color: #FFE6A5;
+  margin: 0 0 12px;
 }
 
-.option {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 14px;
+.divided {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.radio-label {
+.form-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 20px;
+  align-items: center;
+}
+.form-row {
+  display: contents;
+}
+.form-label {
+  color: rgba(255, 255, 255, 0.75);
+}
+.form-row:has(.check-grid, .position-picker) > .form-label {
+  align-self: start;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.radio-label,
+.check {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
+  cursor: pointer;
 }
 
 input[type=radio],
 input[type=checkbox] {
+  flex-shrink: 0;
   margin: 0;
   accent-color: rgb(241, 193, 66);
   width: 15px;
   height: 15px;
 }
 
-ul {
-  margin: 5px 0 10px;
+.check-grid {
+  display: grid;
+  gap: 6px 16px;
+}
+.check-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.check-grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(max-content, 1fr));
 }
 
-li {
-  line-height: 1.5;
+.position-picker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
-
-.key-input {
-  width: 70px;
+.position-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 22px);
+  gap: 3px;
 }
-
-a {
-  color: #FFE6A5;
+.position-cell {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  cursor: pointer;
 }
-
-p {
-  line-height: 1.5;
+.position-cell:hover {
+  background: rgba(255, 255, 255, 0.25);
 }
-
-#options-spa {
-  width: fit-content;
-  margin: auto;
+.position-cell:has(:checked) {
+  background: rgb(241, 193, 66);
+}
+.position-cell:has(:focus-visible) {
+  outline: 2px solid #FFE6A5;
+  outline-offset: 1px;
+}
+.position-cell input[type=radio] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.position-name {
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .alwan__reference {
-  width: 50px;
+  width: 44px;
   height: 20px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  background: var(--color);
+  cursor: pointer;
+}
+
+.binding-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 20px;
+}
+.binding-input {
+  color: #FFE6A5;
+}
+
+.key-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(6, auto);
+  grid-auto-flow: column;
+  gap: 6px 16px;
+}
+.key-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.key-input {
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 56px;
+  padding: 2px 6px;
+  text-align: center;
+  font: 12px ui-monospace, Consolas, monospace;
+  color: white;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  caret-color: transparent;
+}
+.key-input:focus {
+  outline: none;
+  border-color: rgb(241, 193, 66);
 }
 
 .alwan {
@@ -546,28 +651,27 @@ p {
   overflow: hidden;
 }
 
-.option:has(.position-grid) {
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.position-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin-top: 8px;
-  max-width: 400px;
-}
-
-.position-cell {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 8px;
-  cursor: pointer;
-  transition: background-color 0.2s;
-  text-align: center;
-}
-.position-cell input[type=radio] {
-  margin-bottom: 4px;
+@media (min-width: 1200px) {
+  body {
+    width: 1160px;
+  }
+  #options-spa {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: stretch;
+  }
+  .title {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+  .card {
+    margin-bottom: 0;
+  }
+  .check-grid.cols-4 {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+  .form-grid + .check-grid {
+    grid-template-columns: 1fr;
+  }
 }

@@ -99,7 +99,6 @@
     '\n            width: 100vw;\n            height: 100vh;\n            position: relative;\n' +
     '            color-scheme: light dark;\n            overflow: hidden;';
 
-  const i18n = (key, substitutions) => chrome.i18n.getMessage(key, substitutions);
   const isSiteEnabled = (value) => value === 'enabled';
 
   // Set by a viewer while its image is moving, so the embedded DOM polling doesn't steal frames.
@@ -255,7 +254,7 @@
         '\n        background: #8A0638;\n        color: white;\n        font-family: system-ui, sans-serif;\n' +
         '        font-size: 16px;\n        position: fixed;\n        bottom: 20px;\n        left: 20px;\n' +
         '        padding: 20px;\n        border-radius: 5px;\n        z-index: 1000001;\n' +
-        '        direction: ' + i18n('@@bidi_dir') + ';\n    ',
+        '        direction: ltr;\n    ',
     });
 
     const close = () => container.remove();
@@ -302,17 +301,17 @@
 
   const notifiedSites = new Set();
 
-  async function showWorksOnNotification(storageKey, siteMessageKey) {
+  async function showWorksOnNotification(storageKey, siteName) {
     if (notifiedSites.has(storageKey)) return;
     notifiedSites.add(storageKey);
 
     const stored = await getStored({ [storageKey]: false });
     if (stored[storageKey]) return;
 
-    showNotification([i18n('content_worksOn', [i18n(siteMessageKey)])], [
-      { buttonText: i18n('content_close'), buttonCallback: () => {} },
+    showNotification([`Enhanced Image Viewer 也改进了 ${siteName}！`], [
+      { buttonText: '关闭', buttonCallback: () => {} },
       {
-        buttonText: i18n('content_worksOn_openSettings'),
+        buttonText: '打开设置',
         buttonCallback: () => sendMessage({ openOptionsPage: true }, 'Error sending openOptionsPage message to background'),
       },
     ]);
@@ -348,30 +347,30 @@
 
     const heading = createElement('div', {
       className: 'eiv-review-modal-heading',
-      text: i18n('content_reviewModal_heading'),
+      text: '感谢您使用 Enhanced Image Viewer！🎉',
     });
     const intro = createElement('div', {
       className: 'eiv-review-modal-paragraph',
-      text: i18n('content_reviewModal_intro'),
+      text: '看来 Enhanced Image Viewer 已经成为您浏览习惯的一部分，我很想听听您的想法。',
     });
 
     const reviewParagraph = createElement('div', { className: 'eiv-review-modal-paragraph' });
     reviewParagraph.append(
-      createElement('b', { text: i18n('content_reviewModal_reviewPre') }),
-      createElement('b', { text: i18n('content_reviewModal_reviewPost') })
+      createElement('b', { text: '❤️ 喜欢它吗？ ' }),
+      createElement('b', { text: '快速评价可以帮助其他用户发现这个扩展，并激励我继续改进它。' })
     );
 
     const feedbackParagraph = createElement('div', { className: 'eiv-review-modal-paragraph' });
     feedbackParagraph.append(
-      createElement('b', { text: i18n('content_reviewModal_feedbackPre') }),
-      createElement('b', { text: i18n('content_reviewModal_feedbackPost') })
+      createElement('b', { text: '🔨 有改进空间？ ' }),
+      createElement('b', { text: '我会亲自阅读每一条反馈。告诉我如何让 Enhanced Image Viewer 为您更好地工作。' })
     );
 
     const buttons = createElement('div', { className: 'eiv-review-modal-buttons' });
 
     const reviewButton = createElement('button', {
       className: 'eiv-review-modal-button',
-      text: i18n('content_reviewModal_reviewButton'),
+      text: '留下评价 ⭐',
     });
     reviewButton.addEventListener('click', () => {
       remove();
@@ -383,7 +382,7 @@
 
     const feedbackButton = createElement('button', {
       className: 'eiv-review-modal-button',
-      text: i18n('content_reviewModal_feedbackButton'),
+      text: '提交反馈 📝',
     });
     feedbackButton.addEventListener('click', () => {
       remove();
@@ -938,12 +937,12 @@
       getStored({ dragOutsideWindowNotificationDismissed: false }).then((stored) => {
         if (stored.dragOutsideWindowNotificationDismissed || state.panning.dragNotificationShown) return;
         state.panning = { ...state.panning, dragNotificationShown: true };
-        showNotification([i18n('content_altDrag')], [
+        showNotification(['将图片拖出窗口时按住 Alt 键可保持浏览器默认行为。'], [
           {
-            buttonText: i18n('content_altDrag_dontShowAgain'),
+            buttonText: '不再显示',
             buttonCallback: () => setStored({ dragOutsideWindowNotificationDismissed: true }),
           },
-          { buttonText: i18n('content_close'), buttonCallback: () => {} },
+          { buttonText: '关闭', buttonCallback: () => {} },
         ]);
       });
     }
@@ -1706,7 +1705,7 @@
     {
       match: (url) => url.startsWith('https://danbooru.donmai.us/posts/'),
       setting: 'danbooruEmbeddedEnhance',
-      messageKey: 'content_worksOn_danbooru',
+      siteName:'Danbooru 图片',
       notificationKey: 'danbooruNotificationDismissed',
       selector: '#image:not(.eiv-original-image)',
       prepare: (image) => {
@@ -1718,7 +1717,7 @@
     {
       match: (url) => url.startsWith('https://gelbooru.com/'),
       setting: 'gelbooruEmbeddedEnhance',
-      messageKey: 'content_worksOn_gelbooru',
+      siteName:'Gelbooru 图片',
       notificationKey: 'gelbooruNotificationDismissed',
       selector: '#image:not(.eiv-original-image)',
       prepare: (image) => {
@@ -1737,28 +1736,28 @@
     {
       match: (url) => url.startsWith('https://rule34.xxx/'),
       setting: 'rule34EmbeddedEnhance',
-      messageKey: 'content_worksOn_rule34',
+      siteName:'Rule34 图片',
       notificationKey: 'rule34NotificationDismissed',
       selector: '#image:not(.eiv-original-image)',
     },
     {
       match: (url) => url.startsWith('https://rule34hentai.net/post/view/'),
       setting: 'rule34HentaiEmbeddedEnhance',
-      messageKey: 'content_worksOn_rule34Hentai',
+      siteName:'Rule34Hentai 图片',
       notificationKey: 'rule34HentaiNotificationDismissed',
       selector: '#main_image:not(.eiv-original-image)',
     },
     {
       match: (url) => /^https:\/\/fapello\.com\/.+\/.+\//.test(url),
       setting: 'fapelloEmbeddedEnhance',
-      messageKey: 'content_worksOn_fapello',
+      siteName:'Fapello 图片',
       notificationKey: 'fapelloNotificationDismissed',
       selector: 'a.uk-align-center > img:not(.eiv-original-image)',
     },
     {
       match: (url) => url.startsWith('https://www.imagefap.com/'),
       setting: 'imageFapEmbeddedEnhance',
-      messageKey: 'content_worksOn_imageFap',
+      siteName:'ImageFap 图片',
       notificationKey: 'imageFapNotificationDismissed',
       selector: '#slideshow img:not(.eiv-original-image)',
       extra: () => {
@@ -1783,7 +1782,7 @@
     for (const row of IMAGE_HOSTING_ROWS) {
       if (!row.match(url)) continue;
       if (!isSiteEnabled(settings.imageHostingEmbeddedEnhance)) return;
-      showWorksOnNotification('imageHostingNotificationDismissed', 'content_worksOn_imageHostingSites');
+      showWorksOnNotification('imageHostingNotificationDismissed', '图片托管网站');
       row.run(settings);
       return;
     }
@@ -1791,11 +1790,7 @@
     for (const site of NSFW_IMAGE_SITES) {
       if (!site.match(url)) continue;
       if (!isSiteEnabled(settings[site.setting])) return;
-      showWorksOnNotification(site.notificationKey, site.messageKey);
-      if (!settings.nsfwSitesShown) {
-        settings.nsfwSitesShown = true;
-        setStored({ nsfwSitesShown: true });
-      }
+      showWorksOnNotification(site.notificationKey, site.siteName);
       const image = queryOne(site.selector);
       if (!image) return;
       if (site.prepare) site.prepare(image);
@@ -1858,7 +1853,7 @@
     const url = window.location.href;
     if (!isSiteEnabled(settings.redditEmbeddedEnhance)) return;
 
-    showWorksOnNotification('redditNotificationDismissed', 'content_worksOn_reddit');
+    showWorksOnNotification('redditNotificationDismissed', 'Reddit 图片');
     injectStyleSheet('src/content/run-embedded-enhance-reddit.css');
 
     const isMediaPage = url.startsWith('https://www.reddit.com/media') || url.startsWith('https://sh.reddit.com/media');
@@ -1981,7 +1976,7 @@
   function runInstagramEnhance(settings) {
     if (!isSiteEnabled(settings.instagramEmbeddedEnhance)) return;
 
-    showWorksOnNotification('instagramNotificationDismissed', 'content_worksOn_instagram');
+    showWorksOnNotification('instagramNotificationDismissed', 'Instagram 图片');
 
     enhanceInstagramProfilePicture();
 
@@ -2016,7 +2011,7 @@
   function runPinterestEnhance(settings) {
     if (!isSiteEnabled(settings.pinterestEmbeddedEnhance)) return;
 
-    showWorksOnNotification('pinterestNotificationDismissed', 'content_worksOn_pinterest');
+    showWorksOnNotification('pinterestNotificationDismissed', 'Pinterest 图片');
 
     const avatar = queryOne("[data-test-id='gestalt-avatar-svg'] img:not(.eiv-full-size-loaded)");
     if (avatar) {
@@ -2061,7 +2056,7 @@
   function runFandomEnhance(settings) {
     if (!isSiteEnabled(settings.fandomEmbeddedEnhance)) return;
 
-    showWorksOnNotification('fandomNotificationDismissed', 'content_worksOn_fandom');
+    showWorksOnNotification('fandomNotificationDismissed', 'Fandom 图片');
 
     // Only the first link can take effect: replaceWith detaches the image, so later replacements were no-ops.
     const link = queryOne('.see-full-size-link');
@@ -2088,7 +2083,7 @@
   function runPixivEnhance(settings) {
     if (!isSiteEnabled(settings.pixivEmbeddedEnhance)) return;
 
-    showWorksOnNotification('pixivNotificationDismissed', 'content_worksOn_pixiv');
+    showWorksOnNotification('pixivNotificationDismissed', 'Pixiv 图片');
 
     const images = queryAll('main section figure a img:not(.eiv-original-image)').concat(
       queryAll('div[dir] a img:not(.eiv-original-image)')
@@ -2116,7 +2111,7 @@
   function runXEnhance(settings) {
     if (!isSiteEnabled(settings.xEmbeddedEnhance)) return;
 
-    showWorksOnNotification('xNotificationDismissed', 'content_worksOn_x');
+    showWorksOnNotification('xNotificationDismissed', 'X 图片');
     injectStyleSheet('src/content/run-embedded-enhance-x.css');
 
     const primary = queryAll("div[aria-label='Image'] img[alt='Image'][draggable='true']:not(.eiv-original-image)");
@@ -2180,7 +2175,7 @@
   function runBilibiliEnhance(settings) {
     if (!isSiteEnabled(settings.bilibiliEmbeddedEnhance)) return;
 
-    showWorksOnNotification('bilibiliNotificationDismissed', 'content_worksOn_bilibili');
+    showWorksOnNotification('bilibiliNotificationDismissed', 'Bilibili 图片');
 
     for (const source of queryAll('img.pswp__img:not(.eiv-original-image)')) {
       const image = createElement('img', { style: EMBEDDED_IMAGE_STYLE });

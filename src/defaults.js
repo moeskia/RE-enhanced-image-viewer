@@ -40,5 +40,4 @@ globalThis.EIV_DEFAULT_SETTINGS = {
   rule34HentaiEmbeddedEnhance: 'enabled',
   fapelloEmbeddedEnhance: 'enabled',
   imageFapEmbeddedEnhance: 'enabled',
-  nsfwSitesShown: false,
 };

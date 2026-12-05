@@ -10,7 +10,6 @@
   font-family: system-ui, sans-serif;
   font-size: 16px;
   z-index: 1;
-  direction: __MSG_@@bidi_dir__;
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: auto auto auto;
