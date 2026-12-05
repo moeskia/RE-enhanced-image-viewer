@@ -1,246 +1,4 @@
 {
-   "changelog_60_1": {
-      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
-      "message": "Kaikki kuvamanipulaatiotoiminnot ovat nyt sulavia, mukaan lukien zoomaus, vieritys ja kierto."
-   },
-   "changelog_60_2": {
-      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
-      "message": "Kuvia voi nyt siirtää vapaasti näytöllä, eikä niitä enää pakoteta keskelle/vasempaan yläkulmaan."
-   },
-   "changelog_60_3": {
-      "description": "Changelog entry for version 6.0, inviting users to report issues",
-      "message": "Tämä versio tuo suuren uudistuksen Enhanced Image Viewerin toimintaan. Jos huomaat, että jokin ei toimi oikein, ilmoita siitä!"
-   },
-   "changelog_610_1": {
-      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
-      "message": "Korjattu HTML-dokumenttien käsittely SVG-kuvina, kun URL päättyy .svg:hen."
-   },
-   "changelog_611_1": {
-      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
-      "message": "Lisätty valinnainen kehote arvostelun jättämiseen tai palautteen jakamiseen laajennuksen käytön jälkeen."
-   },
-   "changelog_612_1": {
-      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
-      "message": "Korjattu näppäinoikotiet, kun Caps Lock on päällä tai Shift on painettuna."
-   },
-   "changelog_612_2": {
-      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
-      "message": "Korjattu tuki kuvien hosting-sivustoille, joilla on vaihtuvia verkkotunnuksia."
-   },
-   "changelog_613_1": {
-      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
-      "message": "Korjattu kuvan panorointi keskimmäisen hiiren painikkeen painamisen jälkeen."
-   },
-   "changelog_613_2": {
-      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
-      "message": "Lisätty vaihtoehto sulkea kuvan peittokuva napsauttamalla taustaa."
-   },
-   "changelog_613_3": {
-      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
-      "message": "Otettu käyttöön Redditin käyttäjien ja subreddittien bannerien katselu."
-   },
-   "changelog_614_1": {
-      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
-      "message": "Lisättiin erikoistuki useille uusille sivustoille:"
-   },
-   "changelog_614_fandom_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
-      "message": "Gallerian kuvat saavat parannetut ohjaimet aivan kuten yksittäiset kuvat."
-   },
-   "changelog_614_fandom_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
-      "message": "Sivusto lataa gallerioiden kuvat aina täydessä koossa."
-   },
-   "changelog_614_instagram_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
-      "message": "Hiiren kakkospainikkeen valikko toimii kuvissa oikein, joten ne voi avata uuteen välilehteen tai katsoa nykyisessä."
-   },
-   "changelog_614_instagram_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
-      "message": "Sivusto lataa profiilikuvat aina täydessä koossa."
-   },
-   "changelog_614_pixiv_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
-      "message": "Kuvan napsautus avaa täysikokoisen version laajennuksen overlayhin eikä sivuston overlayhin."
-   },
-   "changelog_614_x_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Gallerian kuvat saavat parannetut ohjaimet aivan kuten yksittäiset kuvat."
-   },
-   "changelog_614_x_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
-      "message": "Sivusto lataa gallerioiden kuvat aina täydessä koossa."
-   },
-   "changelog_614_x_3": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Kuvia sisältävät julkaisut avautuvat automaattisesti galleriatilassa."
-   },
-   "changelog_615_1": {
-      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
-      "message": "Lisättiin erikoistuki Bilibilille. Kuvat avataan täysikokoisina ja gallerioissa on parannetut hallintalaitteet."
-   },
-   "changelog_615_2": {
-      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
-      "message": "Instagramin kuvat ladataan nyt täysikokoisina."
-   },
-   "changelog_616_1": {
-      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
-      "message": "Korjattu kuvien lataaminen Instagramissa."
-   },
-   "changelog_617_1": {
-      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
-      "message": "Korjattu kuvien lataaminen Instagramissa lisäsivuilla."
-   },
-   "changelog_618_1": {
-      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
-      "message": "Pinterest-kuvat, profiilikuvat ja profiilin bannerit ladataan nyt täydessä koossa."
-   },
-   "changelog_619_1": {
-      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
-      "message": "Korjattu profiili- ja bannerikuvien avaaminen X:ssä."
-   },
-   "changelog_619_2": {
-      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
-      "message": "X ei enää avaa julkaisujen kuvia automaattisesti peittokuvassa."
-   },
-   "changelog_619_3": {
-      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
-      "message": "Korjattu Reddit-gallerian navigointi nuolinäppäimillä."
-   },
-   "changelog_61_1": {
-      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
-      "message": "Näkymää voidaan nyt siirtää nuolinäppäimillä. Näppäimet voidaan vaihtaa asetuksista."
-   },
-   "changelog_61_2": {
-      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
-      "message": "Sujuvat toimintojen animaatiot voidaan nyt poistaa käytöstä asetuksista."
-   },
-   "changelog_620_1": {
-      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
-      "message": "Korjattu ongelma, jossa SVG-kuvat näkyivät joskus väärän kokoisina."
-   },
-   "changelog_620_2": {
-      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
-      "message": "Lisätty asetus, jolla taustana voi käyttää sumennettua kuvaa."
-   },
-   "changelog_620_3": {
-      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
-      "message": "Kursori muuttuu nyt, kun kuvaa siirretään hiiren keskipainikkeella."
-   },
-   "changelog_620_4": {
-      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
-      "message": "X:ssä taustan napsautus sulkee nyt kuvapeitteen."
-   },
-   "changelog_621_1": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
-      "message": "Korjattu profiilikuvien lataaminen täydessä koossa Instagramissa."
-   },
-   "changelog_621_2": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
-      "message": "Korjattu kuvien lataaminen täydessä koossa Redditissä."
-   },
-   "changelog_62_1": {
-      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
-      "message": "Shift + D:n käyttö kuvien lataamiseen Google Photosissa on korjattu."
-   },
-   "changelog_62_2": {
-      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
-      "message": "Vierityssuunta zoomauksessa, kierrossa ja pysty-/vaakasuuntaisessa vierityksessä voidaan nyt kääntää."
-   },
-   "changelog_62_3": {
-      "description": "Changelog entry for version 6.2, describing the new image placement options",
-      "message": "Lisätty uusia kuvan sijoitteluvaihtoehtoja."
-   },
-   "changelog_62_4": {
-      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
-      "message": "Ilmoitus näytetään nyt kun laajennus päivittyy. Tämän voi poistaa käytöstä."
-   },
-   "changelog_63_1": {
-      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
-      "message": "Lisätty vaihtoehto pitää kuva paikallaan ja selaimen ikkunan sisällä."
-   },
-   "changelog_64_1": {
-      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
-      "message": "Kuvia voi nyt zoomata painamalla + ja - näppäimiä. Shift-näppäimen pitäminen pohjassa näitä näppäimiä painaessa pyörittää kuvaa. Pidä Ctrl ja Shift pohjassa hienompaa pyöritystä varten."
-   },
-   "changelog_64_2": {
-      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
-      "message": "Lisätty ohjain ruudullisen taustan näyttämiseen."
-   },
-   "changelog_64_3": {
-      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
-      "message": "Alt-näppäimen painaminen ei enää saa välilehteä menettämään fokusta."
-   },
-   "changelog_64_4": {
-      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
-      "message": "Parannuksia kuvan käyttäytymiseen klikkauksessa."
-   },
-   "changelog_64_5": {
-      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
-      "message": "Tuki lisäkuvagalleriasivustoille."
-   },
-   "changelog_65_1": {
-      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
-      "message": "Näytä päivitysilmoitus vain parannetuilla sivuilla ja vain päivityksen yhteydessä."
-   },
-   "changelog_66_1": {
-      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
-      "message": "Korjattu tekstin kopiointi kuvan peittokuvan sulkemisen jälkeen."
-   },
-   "changelog_67_1": {
-      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
-      "message": "Redditin kuvat ladataan nyt aina täysikokoisina."
-   },
-   "changelog_68_1": {
-      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
-      "message": "Otettu käyttöön nuolinäppäinnavigaatio Reddit-gallerioissa."
-   },
-   "changelog_68_2": {
-      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
-      "message": "Otettu käyttöön SVG-kuvien parantaminen."
-   },
-   "changelog_68_3": {
-      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
-      "message": "Korjattu kuvan katselu nykyisessä välilehdessä, joka ei toiminut tietyissä tapauksissa."
-   },
-   "changelog_69_1": {
-      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
-      "message": "Otettu käyttöön näppäimen uudelleenmääritys kuvan peittokuvan sulkemiseen."
-   },
-   "changelog_haveAnIdea": {
-      "description": "Asking users if they have an idea for the next update",
-      "message": "Onko sinulla idea seuraavaa päivitystä varten?"
-   },
-   "changelog_letMeKnow": {
-      "description": "Link to let the user provide feedback or suggestions",
-      "message": "Kerro minulle!"
-   },
-   "changelog_showNotificationOnUpdate": {
-      "description": "Option to show a notification when the extension is updated",
-      "message": "Näytä ilmoitus kun laajennus päivittyy"
-   },
-   "changelog_version": {
-      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
-      "message": "Versio $VERSION$",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "1.0.0"
-         }
-      }
-   },
-   "contact_chromeWebStore": {
-      "description": "Link to the Chrome Web Store support page",
-      "message": "Chrome Web Store -sivu"
-   },
-   "contact_feedback": {
-      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
-      "message": "Onko sinulla ongelmia tietyllä verkkosivustolla? Onko sinulla ominaisuusehdotus tai yleistä palautetta? Kerro meille! Voit ottaa yhteyttä:"
-   },
-   "contact_feedbackForm": {
-      "description": "Link to the feedback form",
-      "message": "Palautelomake"
-   },
    "content_altDrag": {
       "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
       "message": "Pidä Alt pohjassa vetäessäsi kuvaa ulos ikkunasta säilyttääksesi selaimen oletustoiminnon."
@@ -285,20 +43,6 @@
       "description": "Pre-text for the review section in the review modal",
       "message": "❤️ Pidätkö siitä? "
    },
-   "content_updated_message": {
-      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
-      "message": "Enhanced Image Viewer on päivitetty versioon $VERSION$.",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "6.2"
-         }
-      }
-   },
-   "content_updated_seeWhatsNew": {
-      "description": "Button to open the changelog page",
-      "message": "Katso uudet ominaisuudet"
-   },
    "content_worksOn": {
       "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
       "message": "Enhanced Image Viewer parantaa myös $SITE$!",
@@ -316,10 +60,6 @@
    "content_worksOn_danbooru": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
       "message": "Danbooru-kuvat"
-   },
-   "content_worksOn_disable": {
-      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
-      "message": "Tämän voi poistaa käytöstä laajennuksen asetuksissa."
    },
    "content_worksOn_fandom": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
@@ -388,18 +128,6 @@
    "manifest_name": {
       "description": "Extension name to be shown on the Chrome Web Store",
       "message": "Enhanced Image Viewer"
-   },
-   "menu_changelog": {
-      "description": "Menu item to open the extension changelog",
-      "message": "Muutosloki"
-   },
-   "menu_contact": {
-      "description": "Menu item to open the contact information",
-      "message": "Yhteystiedot"
-   },
-   "menu_settings": {
-      "description": "Menu item to open the extension settings",
-      "message": "Asetukset"
    },
    "menu_title": {
       "description": "Title for the extension menu",
@@ -580,10 +308,6 @@
    "settings_preferences_enhanceImages_imageHostingSites": {
       "description": "Option to enhance images on image hosting sites",
       "message": "Kuvien tallennussivustot"
-   },
-   "settings_preferences_enhanceImages_reddit": {
-      "description": "Option to enhance images on Reddit",
-      "message": "Reddit"
    },
    "settings_preferences_enhanceImages_showNsfw": {
       "description": "Button to show options for NSFW sites",

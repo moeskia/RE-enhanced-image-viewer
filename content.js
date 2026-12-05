@@ -7,7 +7,7 @@
  *    keyboard shortcuts / clipboard copy / Escape & background close,
  *  - embedded enhancement for Reddit, X, Instagram, Pinterest, Pixiv, Fandom,
  *    Bilibili and 35 generic image-hosting sites,
- *  - the update / site-support notifications and the optional review modal.
+ *  - the site-support notifications and the optional review modal.
  *
  * Transform state lives in `image.style.transform`, exactly like the original
  * engine; all actions animate linearly over 100 ms unless smooth actions are off.
@@ -23,51 +23,7 @@
   /* Settings                                                         */
   /* ================================================================ */
 
-  const DEFAULT_SETTINGS = {
-    backgroundMode: 'solidColor',
-    backgroundColor: '#0e0e0e',
-    backgroundColorSvg: '#ffffff',
-    startZoom: 'fillIfLarger',
-    position: 'center',
-    controls: 'enhanced',
-    viewInCurrentTabShown: true,
-    openInCurrentTabShown: false,
-    enableSmoothActions: true,
-    keepInsideViewport: false,
-    closeOverlayOnBackgroundClick: false,
-    pixelateKey: 'p',
-    showCheckeredBackgroundKey: 't',
-    rotateCounterClockwiseKey: 'q',
-    rotateClockwiseKey: 'e',
-    flipHorizontallyKey: 'h',
-    flipVerticallyKey: 'v',
-    moveViewUpKey: 'ArrowUp',
-    moveViewDownKey: 'ArrowDown',
-    moveViewLeftKey: 'ArrowLeft',
-    moveViewRightKey: 'ArrowRight',
-    closeImageOverlayKey: 'Escape',
-    invertZoomScroll: false,
-    invertVerticalScroll: false,
-    invertHorizontalScroll: false,
-    invertRotateScroll: false,
-    redditEmbeddedEnhance: 'enabled',
-    instagramEmbeddedEnhance: 'enabled',
-    pinterestEmbeddedEnhance: 'enabled',
-    fandomEmbeddedEnhance: 'enabled',
-    imageHostingEmbeddedEnhance: 'enabled',
-    pixivEmbeddedEnhance: 'enabled',
-    xEmbeddedEnhance: 'enabled',
-    bilibiliEmbeddedEnhance: 'enabled',
-    danbooruEmbeddedEnhance: 'enabled',
-    gelbooruEmbeddedEnhance: 'enabled',
-    rule34EmbeddedEnhance: 'enabled',
-    rule34HentaiEmbeddedEnhance: 'enabled',
-    fapelloEmbeddedEnhance: 'enabled',
-    imageFapEmbeddedEnhance: 'enabled',
-    nsfwSitesShown: false,
-    showChangelogOnUpdate: true,
-    lastShownChangelogVersion: '1.0',
-  };
+  const DEFAULT_SETTINGS = globalThis.EIV_DEFAULT_SETTINGS;
 
   const ANIMATION_DURATION_MS = 100;
   const ZOOM_FACTOR = 1.1;
@@ -357,50 +313,6 @@
     ]);
 
     await setStored({ [storageKey]: true });
-  }
-
-  function compareVersions(left, right) {
-    const a = String(left).split('.').map((part) => parseInt(part, 10) || 0);
-    const b = String(right).split('.').map((part) => parseInt(part, 10) || 0);
-    for (let index = 0; index < Math.max(a.length, b.length); index += 1) {
-      const difference = (a[index] || 0) - (b[index] || 0);
-      if (difference !== 0) return difference;
-    }
-    return 0;
-  }
-
-  let updateNotificationChecked = false;
-
-  async function maybeShowUpdateNotification(settings) {
-    if (updateNotificationChecked) return;
-    updateNotificationChecked = true;
-
-    let version;
-    try {
-      version = chrome.runtime.getManifest().version;
-    } catch (error) {
-      return;
-    }
-    if (settings.lastShownChangelogVersion === version) return;
-
-    const previousVersion = settings.lastShownChangelogVersion;
-    await setStored({ lastShownChangelogVersion: version });
-
-    const isNewerThanBaseline = compareVersions(version, '6.14.0') > 0;
-    const isFirstRun = previousVersion === '1.0';
-    if (isFirstRun || !isNewerThanBaseline || !settings.showChangelogOnUpdate) return;
-
-    showNotification([i18n('content_updated_message', [version])], [
-      {
-        buttonText: i18n('content_updated_seeWhatsNew'),
-        buttonCallback: () => sendMessage({ openChangelogPage: true }, 'Error sending openChangelogPage message to background'),
-      },
-      {
-        buttonText: i18n('content_altDrag_dontShowAgain'),
-        buttonCallback: () => setStored({ showChangelogOnUpdate: false }),
-      },
-      { buttonText: i18n('content_close'), buttonCallback: () => {} },
-    ]);
   }
 
   /* ================================================================ */
@@ -1272,7 +1184,6 @@
 
       registerEvents();
 
-      maybeShowUpdateNotification(options);
       maybeShowReviewModal();
     }
 

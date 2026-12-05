@@ -11,6 +11,7 @@
   "content_scripts": [
     {
       "js": [
+        "defaults.js",
         "content.js"
       ],
       "matches": [

@@ -1,246 +1,4 @@
 {
-   "changelog_60_1": {
-      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
-      "message": "Alle billedmanipulationshandlinger er nu glidende, inklusive zoom, rulning og rotation."
-   },
-   "changelog_60_2": {
-      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
-      "message": "Billeder kan nu frit flyttes rundt på skærmen og er ikke længere tvunget til at være centreret/øverst til venstre."
-   },
-   "changelog_60_3": {
-      "description": "Changelog entry for version 6.0, inviting users to report issues",
-      "message": "Denne version bringer en stor opdatering til hvordan Enhanced Image Viewer fungerer. Hvis du oplever problemer, så kontakt mig!"
-   },
-   "changelog_610_1": {
-      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
-      "message": "Rettet behandling af HTML-dokumenter med URL'er, der ender på .svg, som SVG-billeder."
-   },
-   "changelog_611_1": {
-      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
-      "message": "Tilføjet en valgfri opfordring til at skrive en anmeldelse eller dele feedback efter at have brugt udvidelsen et stykke tid."
-   },
-   "changelog_612_1": {
-      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
-      "message": "Rettet tastaturgenveje, når Caps Lock er tændt eller Shift er trykket ned."
-   },
-   "changelog_612_2": {
-      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
-      "message": "Rettet understøttelse for billedhostingsider med skiftende domæner."
-   },
-   "changelog_613_1": {
-      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
-      "message": "Rettet billedpanorering efter at have trykket på den midterste museknap."
-   },
-   "changelog_613_2": {
-      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
-      "message": "Tilføjet mulighed for at lukke billedoverlejring ved klik på baggrunden."
-   },
-   "changelog_613_3": {
-      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
-      "message": "Aktiveret visning af Reddit-bruger- og subreddit-bannere."
-   },
-   "changelog_614_1": {
-      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
-      "message": "Tilføjede særlig understøttelse af flere nye sites:"
-   },
-   "changelog_614_fandom_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
-      "message": "Galleri-billeder har forbedrede kontroller ligesom enkeltstående billeder."
-   },
-   "changelog_614_fandom_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
-      "message": "Sitet indlæser altid billeder i gallerier i fuld størrelse."
-   },
-   "changelog_614_instagram_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
-      "message": "Højreklikmenuen fungerer nu korrekt på billeder og lader dem åbne i en ny fane eller vises i den aktuelle."
-   },
-   "changelog_614_instagram_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
-      "message": "Sitet indlæser altid profilbilleder i fuld størrelse."
-   },
-   "changelog_614_pixiv_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
-      "message": "Et klik på et billede åbner fuld størrelse i udvidelsens overlay i stedet for webstedets overlay."
-   },
-   "changelog_614_x_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Galleri-billeder har forbedrede kontroller ligesom enkeltstående billeder."
-   },
-   "changelog_614_x_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
-      "message": "Sitet indlæser altid billeder i gallerier i fuld størrelse."
-   },
-   "changelog_614_x_3": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Opslag med billeder åbnes automatisk i gallerivisning."
-   },
-   "changelog_615_1": {
-      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
-      "message": "Tilføjede særlig understøttelse af Bilibili. Billeder åbnes i fuld størrelse, og gallerier har forbedrede kontroller."
-   },
-   "changelog_615_2": {
-      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
-      "message": "Billeder på Instagram indlæses nu i fuld størrelse."
-   },
-   "changelog_616_1": {
-      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
-      "message": "Rettede indlæsning af billeder på Instagram."
-   },
-   "changelog_617_1": {
-      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
-      "message": "Rettede indlæsning af billeder på Instagram på yderligere sider."
-   },
-   "changelog_618_1": {
-      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
-      "message": "Pinterest-billeder, profilbilleder og profilbannere indlæses nu i deres fulde størrelse."
-   },
-   "changelog_619_1": {
-      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
-      "message": "Rettet åbning af profil- og bannerbilleder på X."
-   },
-   "changelog_619_2": {
-      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
-      "message": "X åbner ikke længere automatisk opslagsbilleder i et overlay."
-   },
-   "changelog_619_3": {
-      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
-      "message": "Rettet Reddit-gallerinavigation med piletaster."
-   },
-   "changelog_61_1": {
-      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
-      "message": "Visning kan nu flyttes ved hjælp af piletaster. Tasterne kan ændres i indstillingerne."
-   },
-   "changelog_61_2": {
-      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
-      "message": "Glatte handlingsanimationer kan nu slås fra i indstillingerne."
-   },
-   "changelog_620_1": {
-      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
-      "message": "Rettet et problem, hvor SVG-billeder nogle gange blev vist i forkert størrelse."
-   },
-   "changelog_620_2": {
-      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
-      "message": "Tilføjet mulighed for at bruge et sløret billede som baggrund."
-   },
-   "changelog_620_3": {
-      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
-      "message": "Markøren ændres nu under panorering med den midterste museknap."
-   },
-   "changelog_620_4": {
-      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
-      "message": "På X lukker et klik på baggrunden nu billedoverlejringen."
-   },
-   "changelog_621_1": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
-      "message": "Rettede indlæsning af profilbilleder i fuld størrelse på Instagram."
-   },
-   "changelog_621_2": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
-      "message": "Rettede indlæsning af billeder i fuld størrelse på Reddit."
-   },
-   "changelog_62_1": {
-      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
-      "message": "Brugen af Shift + D til at downloade billeder på Google Photos er blevet rettet."
-   },
-   "changelog_62_2": {
-      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
-      "message": "Rulleretning for zoom, rotation og lodret/vandret rulning kan nu omvendes."
-   },
-   "changelog_62_3": {
-      "description": "Changelog entry for version 6.2, describing the new image placement options",
-      "message": "Tilføjet yderligere billedplaceringsmuligheder."
-   },
-   "changelog_62_4": {
-      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
-      "message": "Der vises nu en notifikation når udvidelsen opdateres. Dette kan slås fra."
-   },
-   "changelog_63_1": {
-      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
-      "message": "Tilføjet mulighed for at holde billede placeret og inde i browservinduet."
-   },
-   "changelog_64_1": {
-      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
-      "message": "Billeder kan nu zoomes ved at trykke på + og - tasterne. At holde Shift mens du trykker på disse taster roterer billedet. Hold Ctrl og Shift for finere rotation."
-   },
-   "changelog_64_2": {
-      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
-      "message": "Tilføjet kontrol for at vise en ternet baggrund."
-   },
-   "changelog_64_3": {
-      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
-      "message": "At trykke på Alt-tasten får ikke længere fanen til at miste fokus."
-   },
-   "changelog_64_4": {
-      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
-      "message": "Forbedringer til billedadfærd ved klik."
-   },
-   "changelog_64_5": {
-      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
-      "message": "Support for yderligere billedgalleri-sider."
-   },
-   "changelog_65_1": {
-      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
-      "message": "Vis opdateringsnotifikation kun på forbedrede sider og kun ved opdatering."
-   },
-   "changelog_66_1": {
-      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
-      "message": "Rettet kopiering af tekst efter lukning af billedoverlay."
-   },
-   "changelog_67_1": {
-      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
-      "message": "Billeder på Reddit indlæses nu altid i fuld størrelse."
-   },
-   "changelog_68_1": {
-      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
-      "message": "Aktiveret piletastnavigation i Reddit-gallerier."
-   },
-   "changelog_68_2": {
-      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
-      "message": "Aktiveret forbedring af SVG-billeder."
-   },
-   "changelog_68_3": {
-      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
-      "message": "Rettet visning af billede i nuværende fane, der ikke virkede i visse tilfælde."
-   },
-   "changelog_69_1": {
-      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
-      "message": "Aktiveret omtildeling af tasten til at lukke billedoverlay."
-   },
-   "changelog_haveAnIdea": {
-      "description": "Asking users if they have an idea for the next update",
-      "message": "Har du en idé til den næste opdatering?"
-   },
-   "changelog_letMeKnow": {
-      "description": "Link to let the user provide feedback or suggestions",
-      "message": "Lad mig vide det!"
-   },
-   "changelog_showNotificationOnUpdate": {
-      "description": "Option to show a notification when the extension is updated",
-      "message": "Vis notifikation når udvidelsen opdateres"
-   },
-   "changelog_version": {
-      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
-      "message": "Version $VERSION$",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "1.0.0"
-         }
-      }
-   },
-   "contact_chromeWebStore": {
-      "description": "Link to the Chrome Web Store support page",
-      "message": "Chrome Web Store side"
-   },
-   "contact_feedback": {
-      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
-      "message": "Oplever du problemer på en bestemt hjemmeside? Har du et forslag til en funktion eller generel feedback? Lad os det vide! Du kan kontakte os via:"
-   },
-   "contact_feedbackForm": {
-      "description": "Link to the feedback form",
-      "message": "Feedback formular"
-   },
    "content_altDrag": {
       "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
       "message": "Hold Alt nede når du trækker billedet ud af vinduet for standard browseradfærd."
@@ -285,20 +43,6 @@
       "description": "Pre-text for the review section in the review modal",
       "message": "❤️ Elsker du det? "
    },
-   "content_updated_message": {
-      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
-      "message": "Enhanced Image Viewer er blevet opdateret til version $VERSION$.",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "6.2"
-         }
-      }
-   },
-   "content_updated_seeWhatsNew": {
-      "description": "Button to open the changelog page",
-      "message": "Se hvad der er nyt"
-   },
    "content_worksOn": {
       "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
       "message": "Enhanced Image Viewer forbedrer også $SITE$!",
@@ -316,10 +60,6 @@
    "content_worksOn_danbooru": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
       "message": "Danbooru billeder"
-   },
-   "content_worksOn_disable": {
-      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
-      "message": "Dette kan deaktiveres i udvidelsesindstillingerne."
    },
    "content_worksOn_fandom": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
@@ -388,18 +128,6 @@
    "manifest_name": {
       "description": "Extension name to be shown on the Chrome Web Store",
       "message": "Enhanced Image Viewer"
-   },
-   "menu_changelog": {
-      "description": "Menu item to open the extension changelog",
-      "message": "Ændringslog"
-   },
-   "menu_contact": {
-      "description": "Menu item to open the contact information",
-      "message": "Kontakt"
-   },
-   "menu_settings": {
-      "description": "Menu item to open the extension settings",
-      "message": "Indstillinger"
    },
    "menu_title": {
       "description": "Title for the extension menu",
@@ -580,10 +308,6 @@
    "settings_preferences_enhanceImages_imageHostingSites": {
       "description": "Option to enhance images on image hosting sites",
       "message": "Billeddelingstjenester"
-   },
-   "settings_preferences_enhanceImages_reddit": {
-      "description": "Option to enhance images on Reddit",
-      "message": "Reddit"
    },
    "settings_preferences_enhanceImages_showNsfw": {
       "description": "Button to show options for NSFW sites",

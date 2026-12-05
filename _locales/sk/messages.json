@@ -1,246 +1,4 @@
 {
-   "changelog_60_1": {
-      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
-      "message": "Všetky manipulácie s obrázkom sú teraz plynulé, vrátane priblíženia, posúvania a otáčania."
-   },
-   "changelog_60_2": {
-      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
-      "message": "Obrázky je teraz možné voľne presúvať po obrazovke a už nie sú nútene umiestnené v strede/ľavom hornom rohu."
-   },
-   "changelog_60_3": {
-      "description": "Changelog entry for version 6.0, inviting users to report issues",
-      "message": "Táto verzia prináša významnú modernizáciu fungovania Enhanced Image Viewer. Ak si všimnete, že niečo nefunguje správne, dajte mi prosím vedieť!"
-   },
-   "changelog_610_1": {
-      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
-      "message": "Opravené zaobchádzanie s HTML dokumentmi s URL adresami končiacimi na .svg ako s obrázkami SVG."
-   },
-   "changelog_611_1": {
-      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
-      "message": "Pridaná voliteľná výzva na zanechanie recenzie alebo zdieľanie spätnej väzby po určitom čase používania rozšírenia."
-   },
-   "changelog_612_1": {
-      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
-      "message": "Opravené klávesové skratky, keď je zapnutý Caps Lock alebo stlačený Shift."
-   },
-   "changelog_612_2": {
-      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
-      "message": "Opravená podpora pre stránky hostujúce obrázky s meniacimi sa doménami."
-   },
-   "changelog_613_1": {
-      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
-      "message": "Opravené posúvanie obrázka po stlačení stredného tlačidla myši."
-   },
-   "changelog_613_2": {
-      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
-      "message": "Pridaná možnosť zavrieť prekrytie obrázka pri kliknutí na pozadie."
-   },
-   "changelog_613_3": {
-      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
-      "message": "Povolené zobrazenie bannerov používateľov a subredditov Reddit."
-   },
-   "changelog_614_1": {
-      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
-      "message": "Pridaná špeciálna podpora pre niekoľko nových webov:"
-   },
-   "changelog_614_fandom_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
-      "message": "Obrázky v galériách majú vylepšené ovládanie rovnako ako samostatné obrázky."
-   },
-   "changelog_614_fandom_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
-      "message": "Web vždy načítava obrázky v galériách v plnom rozlíšení."
-   },
-   "changelog_614_instagram_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
-      "message": "Kontextové menu po kliknutí pravým tlačidlom na obrázkoch funguje správne, takže ich možno otvoriť v novej karte alebo zobraziť v aktuálnej."
-   },
-   "changelog_614_instagram_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
-      "message": "Web vždy načíta profilové fotky v plnej veľkosti."
-   },
-   "changelog_614_pixiv_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
-      "message": "Kliknutie na obrázok otvorí verziu v plnej veľkosti v prekrytí rozšírenia namiesto prekrytia stránky."
-   },
-   "changelog_614_x_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Obrázky v galériách majú vylepšené ovládanie rovnako ako samostatné obrázky."
-   },
-   "changelog_614_x_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
-      "message": "Web vždy načítava obrázky v galériách v plnom rozlíšení."
-   },
-   "changelog_614_x_3": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Príspevky s obrázkami sa automaticky otvárajú v zobrazení galérie."
-   },
-   "changelog_615_1": {
-      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
-      "message": "Pridaná špeciálna podpora pre Bilibili. Obrázky sa otvárajú v plnej veľkosti a galérie majú vylepšené ovládanie."
-   },
-   "changelog_615_2": {
-      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
-      "message": "Obrázky na Instagrame sa teraz načítavajú v plnej veľkosti."
-   },
-   "changelog_616_1": {
-      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
-      "message": "Opravené načítanie obrázkov na Instagrame."
-   },
-   "changelog_617_1": {
-      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
-      "message": "Opravené načítanie obrázkov na Instagrame na ďalších stránkach."
-   },
-   "changelog_618_1": {
-      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
-      "message": "Obrázky na Pintereste, profilové fotky a bannery profilov sa teraz načítavajú v plnej veľkosti."
-   },
-   "changelog_619_1": {
-      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
-      "message": "Opravené otváranie profilových a bannerových obrázkov na X."
-   },
-   "changelog_619_2": {
-      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
-      "message": "X už automaticky neotvára obrázky príspevkov v prekrytí."
-   },
-   "changelog_619_3": {
-      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
-      "message": "Opravená navigácia v galérii Redditu pomocou šípok."
-   },
-   "changelog_61_1": {
-      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
-      "message": "Zobrazenie sa teraz môže pohybovať pomocou šípok. Klávesy sa dajú zmeniť v nastaveniach."
-   },
-   "changelog_61_2": {
-      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
-      "message": "Plynulé animácie akcií sa teraz môžu vypnúť v nastaveniach."
-   },
-   "changelog_620_1": {
-      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
-      "message": "Opravený problém, pri ktorom sa obrázky SVG niekedy zobrazovali v nesprávnej veľkosti."
-   },
-   "changelog_620_2": {
-      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
-      "message": "Pridaná možnosť použiť rozmazaný obrázok ako pozadie."
-   },
-   "changelog_620_3": {
-      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
-      "message": "Kurzor sa teraz mení pri posúvaní prostredným tlačidlom myši."
-   },
-   "changelog_620_4": {
-      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
-      "message": "Na X teraz kliknutie na pozadie zatvorí prekrytie obrázka."
-   },
-   "changelog_621_1": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
-      "message": "Opravené načítanie profilových fotiek v plnej veľkosti na Instagrame."
-   },
-   "changelog_621_2": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
-      "message": "Opravené načítanie obrázkov v plnej veľkosti na Reddite."
-   },
-   "changelog_62_1": {
-      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
-      "message": "Používanie Shift + D na sťahovanie obrázkov na Google Photos bolo opravené."
-   },
-   "changelog_62_2": {
-      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
-      "message": "Smer posúvania pre priblíženie, otáčanie a vertikálne/horizontálne posúvanie teraz môže byť obrátený."
-   },
-   "changelog_62_3": {
-      "description": "Changelog entry for version 6.2, describing the new image placement options",
-      "message": "Pridané dodatočné možnosti umiestnenia obrázka."
-   },
-   "changelog_62_4": {
-      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
-      "message": "Oznámenie sa teraz zobrazuje pri aktualizácii rozšírenia. Toto sa dá vypnúť."
-   },
-   "changelog_63_1": {
-      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
-      "message": "Pridaná možnosť udržať obrázok umiestnený a v okne prehliadača."
-   },
-   "changelog_64_1": {
-      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
-      "message": "Obrázky je teraz možné priblížiť stlačením klávesov + a -. Držanie Shift pri stlačení týchto klávesov otáča obrázok. Držte Ctrl a Shift pre jemnejšie otáčanie."
-   },
-   "changelog_64_2": {
-      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
-      "message": "Pridané ovládanie na zobrazenie šachovnicového pozadia."
-   },
-   "changelog_64_3": {
-      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
-      "message": "Stlačenie klávesu Alt už nespôsobuje stratu zamerania karty."
-   },
-   "changelog_64_4": {
-      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
-      "message": "Vylepšenia správania obrázka pri kliknutí."
-   },
-   "changelog_64_5": {
-      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
-      "message": "Podpora pre ďalšie stránky galérií obrázkov."
-   },
-   "changelog_65_1": {
-      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
-      "message": "Zobraziť oznámenie o aktualizácii len na vylepšených stránkach a len pri aktualizácii."
-   },
-   "changelog_66_1": {
-      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
-      "message": "Opravené kopírovanie textu po zatvorení prekrytia obrázka."
-   },
-   "changelog_67_1": {
-      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
-      "message": "Obrázky na Reddite sa teraz vždy načítajú v plnej veľkosti."
-   },
-   "changelog_68_1": {
-      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
-      "message": "Povolená navigácia pomocou šípok v galériách Reddit."
-   },
-   "changelog_68_2": {
-      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
-      "message": "Povolené vylepšovanie obrázkov SVG."
-   },
-   "changelog_68_3": {
-      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
-      "message": "Opravené zobrazenie obrázka v aktuálnej karte, ktoré nefungovalo v určitých prípadoch."
-   },
-   "changelog_69_1": {
-      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
-      "message": "Povolené premapovanie klávesy na zatvorenie prekrytia obrázka."
-   },
-   "changelog_haveAnIdea": {
-      "description": "Asking users if they have an idea for the next update",
-      "message": "Máte nápad na ďalšiu aktualizáciu?"
-   },
-   "changelog_letMeKnow": {
-      "description": "Link to let the user provide feedback or suggestions",
-      "message": "Dajte mi vedieť!"
-   },
-   "changelog_showNotificationOnUpdate": {
-      "description": "Option to show a notification when the extension is updated",
-      "message": "Zobraziť oznámenie pri aktualizácii rozšírenia"
-   },
-   "changelog_version": {
-      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
-      "message": "Verzia $VERSION$",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "1.0.0"
-         }
-      }
-   },
-   "contact_chromeWebStore": {
-      "description": "Link to the Chrome Web Store support page",
-      "message": "Stránka Chrome Web Store"
-   },
-   "contact_feedback": {
-      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
-      "message": "Máte problémy na konkrétnej webovej stránke? Máte návrh na funkciu alebo všeobecnú spätnú väzbu? Dajte nám prosím vedieť! Môžete nás kontaktovať cez:"
-   },
-   "contact_feedbackForm": {
-      "description": "Link to the feedback form",
-      "message": "Formulár spätnej väzby"
-   },
    "content_altDrag": {
       "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
       "message": "Pri ťahaní obrázka mimo okna podržte Alt pre predvolené správanie prehliadača."
@@ -285,20 +43,6 @@
       "description": "Pre-text for the review section in the review modal",
       "message": "❤️ Páči sa vám? "
    },
-   "content_updated_message": {
-      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
-      "message": "Enhanced Image Viewer bol aktualizovaný na verziu $VERSION$.",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "6.2"
-         }
-      }
-   },
-   "content_updated_seeWhatsNew": {
-      "description": "Button to open the changelog page",
-      "message": "Pozrite si novinky"
-   },
    "content_worksOn": {
       "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
       "message": "Enhanced Image Viewer tiež vylepšuje $SITE$!",
@@ -316,10 +60,6 @@
    "content_worksOn_danbooru": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
       "message": "obrázky Danbooru"
-   },
-   "content_worksOn_disable": {
-      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
-      "message": "Toto je možné vypnúť v nastaveniach rozšírenia."
    },
    "content_worksOn_fandom": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
@@ -388,18 +128,6 @@
    "manifest_name": {
       "description": "Extension name to be shown on the Chrome Web Store",
       "message": "Enhanced Image Viewer"
-   },
-   "menu_changelog": {
-      "description": "Menu item to open the extension changelog",
-      "message": "História aktualizácií"
-   },
-   "menu_contact": {
-      "description": "Menu item to open the contact information",
-      "message": "Kontakt"
-   },
-   "menu_settings": {
-      "description": "Menu item to open the extension settings",
-      "message": "Nastavenia"
    },
    "menu_title": {
       "description": "Title for the extension menu",
@@ -580,10 +308,6 @@
    "settings_preferences_enhanceImages_imageHostingSites": {
       "description": "Option to enhance images on image hosting sites",
       "message": "Stránky s obrázkami"
-   },
-   "settings_preferences_enhanceImages_reddit": {
-      "description": "Option to enhance images on Reddit",
-      "message": "Reddit"
    },
    "settings_preferences_enhanceImages_showNsfw": {
       "description": "Button to show options for NSFW sites",

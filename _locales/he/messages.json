@@ -1,246 +1,4 @@
 {
-   "changelog_60_1": {
-      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
-      "message": "כל פעולות עריכת התמונות כעת חלקות, כולל זום, גלילה וסיבוב."
-   },
-   "changelog_60_2": {
-      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
-      "message": "ניתן כעת להזיז תמונות בחופשיות על המסך, והן אינן ממוקמות בכפייה במרכז/בפינה השמאלית העליונה."
-   },
-   "changelog_60_3": {
-      "description": "Changelog entry for version 6.0, inviting users to report issues",
-      "message": "גרסה זו מביאה שינוי משמעותי לאופן שבו Enhanced Image Viewer פועל. אם משהו לא עובד כראוי, אנא דווח לי!"
-   },
-   "changelog_610_1": {
-      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
-      "message": "תוקן טיפול במסמכי HTML עם כתובות URL המסתיימות ב-.svg כתמונות SVG."
-   },
-   "changelog_611_1": {
-      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
-      "message": "נוספה בקשה אופציונלית להשאיר ביקורת או לשתף משוב לאחר שימוש בהרחבה למשך תקופה."
-   },
-   "changelog_612_1": {
-      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
-      "message": "תוקנו קיצורי מקלדת כאשר Caps Lock מופעל או Shift לחוצ."
-   },
-   "changelog_612_2": {
-      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
-      "message": "תוקנה תמיכה באתרי אירוח תמונות עם דומיינים משתנים."
-   },
-   "changelog_613_1": {
-      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
-      "message": "תוקן גלילת התמונה לאחר לחיצה על לחצן האמצעי של העכבר."
-   },
-   "changelog_613_2": {
-      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
-      "message": "נוספה אפשרות לסגור שכבת תמונה בלחיצה על הרקע."
-   },
-   "changelog_613_3": {
-      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
-      "message": "אופשרה צפייה בבאנרים של משתמשים ו-subreddit-ים ב-Reddit."
-   },
-   "changelog_614_1": {
-      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
-      "message": "נוספה תמיכה ייעודית למספר אתרים חדשים:"
-   },
-   "changelog_614_fandom_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
-      "message": "לתמונות בגלריה יש בקרות משופרות בדיוק כמו לתמונות בודדות."
-   },
-   "changelog_614_fandom_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
-      "message": "האתר טוען תמיד גרסאות בגודל מלא של התמונות בגלריות."
-   },
-   "changelog_614_instagram_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
-      "message": "תפריט הלחיצה הימנית פועל כראוי על תמונות, ומאפשר לפתוח אותן בלשונית חדשה או לצפות בהן בלשונית הנוכחית."
-   },
-   "changelog_614_instagram_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
-      "message": "האתר טוען תמיד גרסאות בגודל מלא של תמונות הפרופיל."
-   },
-   "changelog_614_pixiv_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
-      "message": "לחיצה על תמונה פותחת את הגרסה בגודל מלא בשכבת-העל של התוסף במקום בזו של האתר."
-   },
-   "changelog_614_x_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "לתמונות בגלריה יש בקרות משופרות בדיוק כמו לתמונות בודדות."
-   },
-   "changelog_614_x_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
-      "message": "האתר טוען תמיד גרסאות בגודל מלא של התמונות בגלריות."
-   },
-   "changelog_614_x_3": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "פוסטים עם תמונות נפתחים אוטומטית בתצוגת גלריה."
-   },
-   "changelog_615_1": {
-      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
-      "message": "נוספה תמיכה ייעודית ל-Bilibili. תמונות נפתחות בגודל המלא שלהן וגלריות זוכות לפקדים משופרים."
-   },
-   "changelog_615_2": {
-      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
-      "message": "תמונות ב-Instagram נטענות כעת בגודלן המלא."
-   },
-   "changelog_616_1": {
-      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
-      "message": "תוקנה טעינת תמונות ב-Instagram."
-   },
-   "changelog_617_1": {
-      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
-      "message": "תוקנה טעינת תמונות ב-Instagram בעמודים נוספים."
-   },
-   "changelog_618_1": {
-      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
-      "message": "תמונות Pinterest, תמונות פרופיל ובאנרים של פרופיל נטענים כעת בגודל מלא."
-   },
-   "changelog_619_1": {
-      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
-      "message": "תוקנה פתיחת תמונות פרופיל ובאנר ב-X."
-   },
-   "changelog_619_2": {
-      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
-      "message": "X כבר לא פותח אוטומטית תמונות של פוסטים בשכבת-על."
-   },
-   "changelog_619_3": {
-      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
-      "message": "תוקנה הניווט בגלריה של Reddit באמצעות מקשי החצים."
-   },
-   "changelog_61_1": {
-      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
-      "message": "כעת ניתן להזיז את התצוגה באמצעות מקשי החצים. ניתן לשנות את המקשים בהגדרות."
-   },
-   "changelog_61_2": {
-      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
-      "message": "אנימציות פעולה חלקות יכולות כעת להיות מכובות בהגדרות."
-   },
-   "changelog_620_1": {
-      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
-      "message": "תוקנה בעיה שבה תמונות SVG הופיעו לפעמים בגודל שגוי."
-   },
-   "changelog_620_2": {
-      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
-      "message": "נוספה אפשרות להשתמש בתמונה מטושטשת כרקע."
-   },
-   "changelog_620_3": {
-      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
-      "message": "הסמן משתנה עכשיו בזמן גרירה עם כפתור העכבר האמצעי."
-   },
-   "changelog_620_4": {
-      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
-      "message": "ב-X, לחיצה על הרקע סוגרת עכשיו את שכבת התמונה."
-   },
-   "changelog_621_1": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
-      "message": "תוקנה טעינת תמונות הפרופיל בגודל מלא ב-Instagram."
-   },
-   "changelog_621_2": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
-      "message": "תוקנה טעינת התמונות בגודל מלא ב-Reddit."
-   },
-   "changelog_62_1": {
-      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
-      "message": "השימוש ב-Shift + D להורדת תמונות ב-Google Photos תוקן."
-   },
-   "changelog_62_2": {
-      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
-      "message": "כיוון הגלילה לזום, סיבוב וגלילה אנכית/אופקית ניתן כעת להפיכה."
-   },
-   "changelog_62_3": {
-      "description": "Changelog entry for version 6.2, describing the new image placement options",
-      "message": "נוספו אפשרויות נוספות למיקום תמונה."
-   },
-   "changelog_62_4": {
-      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
-      "message": "כעת מוצגת התראה כאשר התוסף מתעדכן. ניתן לכבות זאת."
-   },
-   "changelog_63_1": {
-      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
-      "message": "נוספה אפשרות לשמור את התמונה במיקום ובתוך חלון הדפדפן."
-   },
-   "changelog_64_1": {
-      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
-      "message": "כעת ניתן לזום תמונות על ידי לחיצה על המקשים + ו-. החזקת Shift בזמן לחיצה על מקשים אלה מסובבת את התמונה. החזק Ctrl ו-Shift לסיבוב עדין יותר."
-   },
-   "changelog_64_2": {
-      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
-      "message": "נוסף בקרה להצגת רקע משובץ."
-   },
-   "changelog_64_3": {
-      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
-      "message": "לחיצה על מקש Alt כבר לא גורמת לכרטיסייה לאבד פוקוס."
-   },
-   "changelog_64_4": {
-      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
-      "message": "שיפורים בהתנהגות התמונה בלחיצה."
-   },
-   "changelog_64_5": {
-      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
-      "message": "תמיכה באתרי גלריות תמונות נוספים."
-   },
-   "changelog_65_1": {
-      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
-      "message": "הצג התראת עדכון רק בדפים משופרים ורק בעת עדכון."
-   },
-   "changelog_66_1": {
-      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
-      "message": "תוקן העתקת טקסט לאחר סגירת שכבת התמונה."
-   },
-   "changelog_67_1": {
-      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
-      "message": "תמונות ב-Reddit נטענות כעת תמיד בגודל מלא."
-   },
-   "changelog_68_1": {
-      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
-      "message": "הופעל ניווט במקשי חצים בגלריות Reddit."
-   },
-   "changelog_68_2": {
-      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
-      "message": "הופעל שיפור תמונות SVG."
-   },
-   "changelog_68_3": {
-      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
-      "message": "תוקנה צפייה בתמונה בכרטיסייה הנוכחית שלא עבדה במקרים מסוימים."
-   },
-   "changelog_69_1": {
-      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
-      "message": "הופעל מיפוי מחדש של המקש לסגירת שכבת התמונה."
-   },
-   "changelog_haveAnIdea": {
-      "description": "Asking users if they have an idea for the next update",
-      "message": "יש לך רעיון לעדכון הבא?"
-   },
-   "changelog_letMeKnow": {
-      "description": "Link to let the user provide feedback or suggestions",
-      "message": "ספר לי!"
-   },
-   "changelog_showNotificationOnUpdate": {
-      "description": "Option to show a notification when the extension is updated",
-      "message": "הצג התראה כאשר התוסף מתעדכן"
-   },
-   "changelog_version": {
-      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
-      "message": "גרסה $VERSION$",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "1.0.0"
-         }
-      }
-   },
-   "contact_chromeWebStore": {
-      "description": "Link to the Chrome Web Store support page",
-      "message": "דף Chrome Web Store"
-   },
-   "contact_feedback": {
-      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
-      "message": "נתקלת בבעיות באתר מסוים? יש לך הצעה לתכונה או משוב כללי? אנא ספר לנו! ניתן ליצור קשר דרך:"
-   },
-   "contact_feedbackForm": {
-      "description": "Link to the feedback form",
-      "message": "טופס משוב"
-   },
    "content_altDrag": {
       "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
       "message": "החזק Alt בעת גרירת התמונה מחוץ לחלון להתנהגות ברירת המחדל של הדפדפן."
@@ -285,20 +43,6 @@
       "description": "Pre-text for the review section in the review modal",
       "message": "❤️ אוהב את זה? "
    },
-   "content_updated_message": {
-      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
-      "message": "Enhanced Image Viewer עודכן לגרסה $VERSION$.",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "6.2"
-         }
-      }
-   },
-   "content_updated_seeWhatsNew": {
-      "description": "Button to open the changelog page",
-      "message": "ראה מה חדש"
-   },
    "content_worksOn": {
       "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
       "message": "Enhanced Image Viewer משפר גם את $SITE$!",
@@ -316,10 +60,6 @@
    "content_worksOn_danbooru": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
       "message": "תמונות Danbooru"
-   },
-   "content_worksOn_disable": {
-      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
-      "message": "ניתן לבטל זאת בהגדרות התוסף."
    },
    "content_worksOn_fandom": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
@@ -388,18 +128,6 @@
    "manifest_name": {
       "description": "Extension name to be shown on the Chrome Web Store",
       "message": "Enhanced Image Viewer"
-   },
-   "menu_changelog": {
-      "description": "Menu item to open the extension changelog",
-      "message": "יומן שינויים"
-   },
-   "menu_contact": {
-      "description": "Menu item to open the contact information",
-      "message": "יצירת קשר"
-   },
-   "menu_settings": {
-      "description": "Menu item to open the extension settings",
-      "message": "הגדרות"
    },
    "menu_title": {
       "description": "Title for the extension menu",
@@ -580,10 +308,6 @@
    "settings_preferences_enhanceImages_imageHostingSites": {
       "description": "Option to enhance images on image hosting sites",
       "message": "אתרי אירוח תמונות"
-   },
-   "settings_preferences_enhanceImages_reddit": {
-      "description": "Option to enhance images on Reddit",
-      "message": "Reddit"
    },
    "settings_preferences_enhanceImages_showNsfw": {
       "description": "Button to show options for NSFW sites",

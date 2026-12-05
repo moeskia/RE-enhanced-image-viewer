@@ -1,246 +1,4 @@
 {
-   "changelog_60_1": {
-      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
-      "message": "Toutes les actions de manipulation d'image sont désormais fluides, y compris le zoom, le défilement et la rotation."
-   },
-   "changelog_60_2": {
-      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
-      "message": "Les images peuvent désormais être déplacées librement sur l'écran et ne sont plus forcées d'être centrées ou en haut à gauche."
-   },
-   "changelog_60_3": {
-      "description": "Changelog entry for version 6.0, inviting users to report issues",
-      "message": "Cette version apporte une refonte majeure du fonctionnement d'Enhanced Image Viewer. Si vous constatez un dysfonctionnement, faites-le moi savoir !"
-   },
-   "changelog_610_1": {
-      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
-      "message": "Correction du traitement des documents HTML avec des URL se terminant par .svg comme des images SVG."
-   },
-   "changelog_611_1": {
-      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
-      "message": "Ajout d'une invitation optionnelle à laisser un avis ou partager des commentaires après avoir utilisé l'extension pendant un certain temps."
-   },
-   "changelog_612_1": {
-      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
-      "message": "Correction des raccourcis clavier lorsque Verr. Maj. est activé ou que Maj est enfoncé."
-   },
-   "changelog_612_2": {
-      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
-      "message": "Correction de la prise en charge des sites d'hébergement d'images avec des domaines changeants."
-   },
-   "changelog_613_1": {
-      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
-      "message": "Correction du déplacement de l'image après avoir appuyé sur le bouton central de la souris."
-   },
-   "changelog_613_2": {
-      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
-      "message": "Ajout d'une option pour fermer la superposition d'image en cliquant sur l'arrière-plan."
-   },
-   "changelog_613_3": {
-      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
-      "message": "Activation de la visualisation des bannières d'utilisateurs et de subreddits Reddit."
-   },
-   "changelog_614_1": {
-      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
-      "message": "Ajout d'une prise en charge spéciale pour plusieurs nouveaux sites :"
-   },
-   "changelog_614_fandom_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
-      "message": "Les images des galeries disposent de contrôles améliorés, comme les images individuelles."
-   },
-   "changelog_614_fandom_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
-      "message": "Le site charge toujours les images des galeries en pleine taille."
-   },
-   "changelog_614_instagram_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
-      "message": "Le menu contextuel au clic droit fonctionne correctement sur les images et permet de les ouvrir dans un nouvel onglet ou de les afficher dans l'onglet actuel."
-   },
-   "changelog_614_instagram_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
-      "message": "Le site charge désormais toujours les photos de profil en pleine résolution."
-   },
-   "changelog_614_pixiv_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
-      "message": "Un clic sur une image ouvre la version pleine taille dans la superposition de l’extension plutôt que dans celle du site."
-   },
-   "changelog_614_x_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Les images des galeries disposent de contrôles améliorés, comme les images individuelles."
-   },
-   "changelog_614_x_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
-      "message": "Le site charge toujours les images des galeries en pleine taille."
-   },
-   "changelog_614_x_3": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "Les publications avec images s’ouvrent automatiquement en vue galerie."
-   },
-   "changelog_615_1": {
-      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
-      "message": "Ajout d'une prise en charge spéciale pour Bilibili. Les images s'ouvrent en taille réelle et les galeries disposent de contrôles améliorés."
-   },
-   "changelog_615_2": {
-      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
-      "message": "Les images sur Instagram sont désormais chargées en taille réelle."
-   },
-   "changelog_616_1": {
-      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
-      "message": "Correction du chargement des images sur Instagram."
-   },
-   "changelog_617_1": {
-      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
-      "message": "Correction du chargement des images sur Instagram sur des pages supplémentaires."
-   },
-   "changelog_618_1": {
-      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
-      "message": "Les images Pinterest, les photos de profil et les bannières de profil sont maintenant chargées en taille réelle."
-   },
-   "changelog_619_1": {
-      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
-      "message": "Correction de l'ouverture des images de profil et de bannière sur X."
-   },
-   "changelog_619_2": {
-      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
-      "message": "X n'ouvre plus automatiquement les images des publications dans une superposition."
-   },
-   "changelog_619_3": {
-      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
-      "message": "Correction de la navigation dans la galerie Reddit avec les touches fléchées."
-   },
-   "changelog_61_1": {
-      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
-      "message": "La vue peut maintenant être déplacée à l'aide des touches fléchées. Les touches peuvent être modifiées dans les paramètres."
-   },
-   "changelog_61_2": {
-      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
-      "message": "Les animations d'actions fluides peuvent maintenant être désactivées dans les paramètres."
-   },
-   "changelog_620_1": {
-      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
-      "message": "Correction d’un problème où les images SVG s’affichaient parfois à la mauvaise taille."
-   },
-   "changelog_620_2": {
-      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
-      "message": "Ajout d’une option pour utiliser une image floue en arrière-plan."
-   },
-   "changelog_620_3": {
-      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
-      "message": "Le curseur change désormais pendant le déplacement avec le bouton central de la souris."
-   },
-   "changelog_620_4": {
-      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
-      "message": "Sur X, cliquer sur l’arrière-plan ferme désormais la superposition d’image."
-   },
-   "changelog_621_1": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
-      "message": "Correction du chargement des photos de profil en pleine résolution sur Instagram."
-   },
-   "changelog_621_2": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
-      "message": "Correction du chargement des images en pleine résolution sur Reddit."
-   },
-   "changelog_62_1": {
-      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
-      "message": "L'utilisation de Maj + D pour télécharger des images sur Google Photos a été corrigée."
-   },
-   "changelog_62_2": {
-      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
-      "message": "La direction de défilement pour le zoom, la rotation et le défilement vertical/horizontal peut maintenant être inversée."
-   },
-   "changelog_62_3": {
-      "description": "Changelog entry for version 6.2, describing the new image placement options",
-      "message": "Ajout d'options supplémentaires de positionnement d'image."
-   },
-   "changelog_62_4": {
-      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
-      "message": "Une notification est maintenant affichée lorsque l'extension est mise à jour. Cela peut être désactivé."
-   },
-   "changelog_63_1": {
-      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
-      "message": "Ajout de l'option pour garder l'image positionnée et dans la fenêtre du navigateur."
-   },
-   "changelog_64_1": {
-      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
-      "message": "Les images peuvent maintenant être zoomées en appuyant sur les touches + et -. Maintenir Shift en appuyant sur ces touches fait tourner l'image. Maintenez Ctrl et Shift pour une rotation plus fine."
-   },
-   "changelog_64_2": {
-      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
-      "message": "Ajout d'un contrôle pour afficher un arrière-plan en damier."
-   },
-   "changelog_64_3": {
-      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
-      "message": "Appuyer sur la touche Alt ne fait plus perdre le focus à l'onglet."
-   },
-   "changelog_64_4": {
-      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
-      "message": "Améliorations du comportement de l'image au clic."
-   },
-   "changelog_64_5": {
-      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
-      "message": "Support pour des sites de galeries d'images supplémentaires."
-   },
-   "changelog_65_1": {
-      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
-      "message": "Afficher la notification de mise à jour uniquement sur les pages améliorées et uniquement lors de la mise à jour."
-   },
-   "changelog_66_1": {
-      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
-      "message": "Correction de la copie de texte après fermeture de la superposition d'image."
-   },
-   "changelog_67_1": {
-      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
-      "message": "Les images sur Reddit sont désormais toujours chargées en taille réelle."
-   },
-   "changelog_68_1": {
-      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
-      "message": "Activation de la navigation par touches fléchées dans les galeries Reddit."
-   },
-   "changelog_68_2": {
-      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
-      "message": "Activation de l'amélioration des images SVG."
-   },
-   "changelog_68_3": {
-      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
-      "message": "Correction de l'affichage de l'image dans l'onglet actuel qui ne fonctionnait pas dans certains cas."
-   },
-   "changelog_69_1": {
-      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
-      "message": "Activation du remappage de la touche pour fermer la superposition d'image."
-   },
-   "changelog_haveAnIdea": {
-      "description": "Asking users if they have an idea for the next update",
-      "message": "Avez-vous une idée pour la prochaine mise à jour ?"
-   },
-   "changelog_letMeKnow": {
-      "description": "Link to let the user provide feedback or suggestions",
-      "message": "Faites-le moi savoir !"
-   },
-   "changelog_showNotificationOnUpdate": {
-      "description": "Option to show a notification when the extension is updated",
-      "message": "Afficher une notification lors de la mise à jour de l'extension"
-   },
-   "changelog_version": {
-      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
-      "message": "Version $VERSION$",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "1.0.0"
-         }
-      }
-   },
-   "contact_chromeWebStore": {
-      "description": "Link to the Chrome Web Store support page",
-      "message": "Page Chrome Web Store"
-   },
-   "contact_feedback": {
-      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
-      "message": "Vous rencontrez des problèmes sur un site web spécifique ? Vous avez une suggestion de fonctionnalité ou des commentaires généraux ? Faites-le nous savoir ! Vous pouvez nous contacter via :"
-   },
-   "contact_feedbackForm": {
-      "description": "Link to the feedback form",
-      "message": "Formulaire de commentaires"
-   },
    "content_altDrag": {
       "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
       "message": "Maintenez Alt lorsque vous faites glisser l'image hors de la fenêtre pour conserver le comportement par défaut du navigateur."
@@ -285,20 +43,6 @@
       "description": "Pre-text for the review section in the review modal",
       "message": "❤️ Vous l'adorez ? "
    },
-   "content_updated_message": {
-      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
-      "message": "Enhanced Image Viewer a été mis à jour vers la version $VERSION$.",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "6.2"
-         }
-      }
-   },
-   "content_updated_seeWhatsNew": {
-      "description": "Button to open the changelog page",
-      "message": "Voir les nouveautés"
-   },
    "content_worksOn": {
       "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
       "message": "Enhanced Image Viewer améliore également $SITE$ !",
@@ -316,10 +60,6 @@
    "content_worksOn_danbooru": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
       "message": "les images Danbooru"
-   },
-   "content_worksOn_disable": {
-      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
-      "message": "Ceci peut être désactivé dans les paramètres de l'extension."
    },
    "content_worksOn_fandom": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
@@ -388,18 +128,6 @@
    "manifest_name": {
       "description": "Extension name to be shown on the Chrome Web Store",
       "message": "Enhanced Image Viewer"
-   },
-   "menu_changelog": {
-      "description": "Menu item to open the extension changelog",
-      "message": "Journal des modifications"
-   },
-   "menu_contact": {
-      "description": "Menu item to open the contact information",
-      "message": "Contact"
-   },
-   "menu_settings": {
-      "description": "Menu item to open the extension settings",
-      "message": "Paramètres"
    },
    "menu_title": {
       "description": "Title for the extension menu",
@@ -580,10 +308,6 @@
    "settings_preferences_enhanceImages_imageHostingSites": {
       "description": "Option to enhance images on image hosting sites",
       "message": "Sites d'hébergement d'images"
-   },
-   "settings_preferences_enhanceImages_reddit": {
-      "description": "Option to enhance images on Reddit",
-      "message": "Reddit"
    },
    "settings_preferences_enhanceImages_showNsfw": {
       "description": "Button to show options for NSFW sites",

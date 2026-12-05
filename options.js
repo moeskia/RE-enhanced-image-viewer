@@ -10,51 +10,7 @@
 (() => {
   const t = (key) => chrome.i18n.getMessage(key);
 
-  const DEFAULT_SETTINGS = {
-    backgroundMode: 'solidColor',
-    backgroundColor: '#0e0e0e',
-    backgroundColorSvg: '#ffffff',
-    startZoom: 'fillIfLarger',
-    position: 'center',
-    controls: 'enhanced',
-    viewInCurrentTabShown: true,
-    openInCurrentTabShown: false,
-    enableSmoothActions: true,
-    keepInsideViewport: false,
-    closeOverlayOnBackgroundClick: false,
-    pixelateKey: 'p',
-    showCheckeredBackgroundKey: 't',
-    rotateCounterClockwiseKey: 'q',
-    rotateClockwiseKey: 'e',
-    flipHorizontallyKey: 'h',
-    flipVerticallyKey: 'v',
-    moveViewUpKey: 'ArrowUp',
-    moveViewDownKey: 'ArrowDown',
-    moveViewLeftKey: 'ArrowLeft',
-    moveViewRightKey: 'ArrowRight',
-    closeImageOverlayKey: 'Escape',
-    invertZoomScroll: false,
-    invertVerticalScroll: false,
-    invertHorizontalScroll: false,
-    invertRotateScroll: false,
-    redditEmbeddedEnhance: 'enabled',
-    instagramEmbeddedEnhance: 'enabled',
-    pinterestEmbeddedEnhance: 'enabled',
-    fandomEmbeddedEnhance: 'enabled',
-    imageHostingEmbeddedEnhance: 'enabled',
-    pixivEmbeddedEnhance: 'enabled',
-    xEmbeddedEnhance: 'enabled',
-    bilibiliEmbeddedEnhance: 'enabled',
-    danbooruEmbeddedEnhance: 'enabled',
-    gelbooruEmbeddedEnhance: 'enabled',
-    rule34EmbeddedEnhance: 'enabled',
-    rule34HentaiEmbeddedEnhance: 'enabled',
-    fapelloEmbeddedEnhance: 'enabled',
-    imageFapEmbeddedEnhance: 'enabled',
-    nsfwSitesShown: false,
-    showChangelogOnUpdate: true,
-    lastShownChangelogVersion: '1.0',
-  };
+  const DEFAULT_SETTINGS = globalThis.EIV_DEFAULT_SETTINGS;
 
   let settings = { ...DEFAULT_SETTINGS };
   let nsfwListRevealed = false;
@@ -419,25 +375,6 @@
     ]);
   }
 
-  function tabs(active) {
-    const links = [
-      { href: '/options.html', label: 'menu_settings', name: 'options' },
-      { href: '/changelog.html', label: 'menu_changelog', name: 'changelog' },
-      { href: '/contact.html', label: 'menu_contact', name: 'contact' },
-    ];
-    return el(
-      'div',
-      { className: 'tabs' },
-      links.map((link) =>
-        el('a', {
-          className: link.name === active ? 'tab active' : 'tab',
-          text: t(link.label),
-          attrs: { href: link.href },
-        })
-      )
-    );
-  }
-
   function heading(text) {
     return el('h2', { className: 'heading', text });
   }
@@ -727,7 +664,7 @@
 
     const scroll = window.scrollY;
     root.textContent = '';
-    root.append(titleBar(), tabs('options'), content);
+    root.append(titleBar(), content);
     window.scrollTo(0, scroll);
   }
 

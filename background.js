@@ -12,55 +12,9 @@
 
 'use strict';
 
-/* ------------------------------------------------------------------ */
-/* Defaults (must match content.js / options.js)                       */
-/* ------------------------------------------------------------------ */
+importScripts('defaults.js');
 
-const DEFAULT_SETTINGS = {
-  backgroundMode: 'solidColor',
-  backgroundColor: '#0e0e0e',
-  backgroundColorSvg: '#ffffff',
-  startZoom: 'fillIfLarger',
-  position: 'center',
-  controls: 'enhanced',
-  viewInCurrentTabShown: true,
-  openInCurrentTabShown: false,
-  enableSmoothActions: true,
-  keepInsideViewport: false,
-  closeOverlayOnBackgroundClick: false,
-  pixelateKey: 'p',
-  showCheckeredBackgroundKey: 't',
-  rotateCounterClockwiseKey: 'q',
-  rotateClockwiseKey: 'e',
-  flipHorizontallyKey: 'h',
-  flipVerticallyKey: 'v',
-  moveViewUpKey: 'ArrowUp',
-  moveViewDownKey: 'ArrowDown',
-  moveViewLeftKey: 'ArrowLeft',
-  moveViewRightKey: 'ArrowRight',
-  closeImageOverlayKey: 'Escape',
-  invertZoomScroll: false,
-  invertVerticalScroll: false,
-  invertHorizontalScroll: false,
-  invertRotateScroll: false,
-  redditEmbeddedEnhance: 'enabled',
-  instagramEmbeddedEnhance: 'enabled',
-  pinterestEmbeddedEnhance: 'enabled',
-  fandomEmbeddedEnhance: 'enabled',
-  imageHostingEmbeddedEnhance: 'enabled',
-  pixivEmbeddedEnhance: 'enabled',
-  xEmbeddedEnhance: 'enabled',
-  bilibiliEmbeddedEnhance: 'enabled',
-  danbooruEmbeddedEnhance: 'enabled',
-  gelbooruEmbeddedEnhance: 'enabled',
-  rule34EmbeddedEnhance: 'enabled',
-  rule34HentaiEmbeddedEnhance: 'enabled',
-  fapelloEmbeddedEnhance: 'enabled',
-  imageFapEmbeddedEnhance: 'enabled',
-  nsfwSitesShown: false,
-  showChangelogOnUpdate: true,
-  lastShownChangelogVersion: '1.0',
-};
+const DEFAULT_SETTINGS = EIV_DEFAULT_SETTINGS;
 
 const MENU_ITEM_VIEW_IN_CURRENT_TAB = 'viewInCurrentTab';
 const MENU_ITEM_OPEN_IN_CURRENT_TAB = 'openInCurrentTab';
@@ -290,15 +244,6 @@ function openOptionsPage() {
   });
 }
 
-function openChangelogPage() {
-  const url = chrome.runtime.getURL('changelog.html');
-  chrome.tabs.create({ url }, () => {
-    if (chrome.runtime.lastError) {
-      console.error('Error opening changelog page', chrome.runtime.lastError.message);
-    }
-  });
-}
-
 function openViewerForBlobOrDataUrl(tabId, url) {
   if (!url) return;
   chrome.tabs.update(tabId, { url: chrome.runtime.getURL(VIEWER_PAGE) + '?image-url=' + encodeURIComponent(url) }, () => {
@@ -316,12 +261,6 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
 
   if (request.openOptionsPage) {
     openOptionsPage();
-    sendResponse(true);
-    return false;
-  }
-
-  if (request.openChangelogPage) {
-    openChangelogPage();
     sendResponse(true);
     return false;
   }
@@ -433,7 +372,7 @@ const UNSCRIPTABLE_ERRORS = [
 function injectContentScript(tabId) {
   return new Promise((resolve) => {
     chrome.scripting.executeScript(
-      { target: { tabId }, files: [CONTENT_SCRIPT] },
+      { target: { tabId }, files: ['defaults.js', CONTENT_SCRIPT] },
       () => {
         if (chrome.runtime.lastError) {
           const text = chrome.runtime.lastError.message || '';
@@ -483,7 +422,7 @@ function injectIntoAllTabs() {
         if (tab.id === undefined) continue;
         if (isBrowserInternalUrl(tab.url)) continue;
         chrome.scripting.executeScript(
-          { target: { tabId: tab.id }, files: [CONTENT_SCRIPT] },
+          { target: { tabId: tab.id }, files: ['defaults.js', CONTENT_SCRIPT] },
           () => {
             if (chrome.runtime.lastError) {
               console.error(

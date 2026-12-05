@@ -1,246 +1,4 @@
 {
-   "changelog_60_1": {
-      "description": "Changelog entry for version 6.0, describing the smoothness of image manipulation actions",
-      "message": "اکنون همه اقدامات ویرایش تصویر، از جمله بزرگنمایی، پیمایش و چرخش، روان هستند."
-   },
-   "changelog_60_2": {
-      "description": "Changelog entry for version 6.0, describing the new image positioning feature",
-      "message": "اکنون تصاویر را می‌توان آزادانه در صفحه جابجا کرد و دیگر به اجبار در مرکز/گوشه بالا سمت چپ قرار نمی‌گیرند."
-   },
-   "changelog_60_3": {
-      "description": "Changelog entry for version 6.0, inviting users to report issues",
-      "message": "این نسخه تغییرات عمده‌ای در نحوه عملکرد Enhanced Image Viewer ایجاد کرده است. اگر متوجه شدید چیزی درست کار نمی‌کند، لطفاً اطلاع دهید!"
-   },
-   "changelog_610_1": {
-      "description": "Changelog entry for version 6.10, describing the fix for treating HTML documents with URLs that end in .svg as SVG images.",
-      "message": "رفع شد: برخورد با اسناد HTML با آدرس‌های اینترنتی که به .svg ختم می‌شوند به عنوان تصاویر SVG."
-   },
-   "changelog_611_1": {
-      "description": "Changelog entry for version 6.11, describing the addition of an optional prompt to review the extension or share feedback.",
-      "message": "یک درخواست اختیاری برای گذاشتن بررسی یا اشتراک‌گذاری بازخورد پس از استفاده از افزونه برای مدتی اضافه شد."
-   },
-   "changelog_612_1": {
-      "description": "Changelog entry for version 6.12, describing the fix for keyboard shortcuts when Caps Lock is on or Shift is pressed.",
-      "message": "میانبرهای صفحه‌کلید زمانی که Caps Lock روشن است یا Shift فشرده شده است درست شد."
-   },
-   "changelog_612_2": {
-      "description": "Changelog entry for version 6.12, describing the fix for support for image hosting sites with changing domains.",
-      "message": "پشتیبانی سایت‌های میزبانی تصاویر با دامنه‌های متغیر درست شد."
-   },
-   "changelog_613_1": {
-      "description": "Changelog entry for version 6.13, describing the fix for image panning after pressing the middle mouse button.",
-      "message": "جابه‌جایی تصویر پس از فشردن دکمه وسط ماوس برطرف شد."
-   },
-   "changelog_613_2": {
-      "description": "Changelog entry for version 6.13, describing the addition of an option to close the image overlay when clicking on the background.",
-      "message": "گزینه‌ای برای بستن لایه تصویر با کلیک روی پس‌زمینه اضافه شد."
-   },
-   "changelog_613_3": {
-      "description": "Changelog entry for version 6.13, describing the addition of support for viewing Reddit user and subreddit banners.",
-      "message": "مشاهده بنرهای کاربران و ساب‌ردیت‌های Reddit فعال شد."
-   },
-   "changelog_614_1": {
-      "description": "Changelog entry for version 6.14, introducing special support for new sites.",
-      "message": "پشتیبانی ویژه برای چند سایت جدید اضافه شد:"
-   },
-   "changelog_614_fandom_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for Fandom gallery images.",
-      "message": "تصاویر گالری درست مانند تصاویر تکی کنترل‌های بهبودیافته دارند."
-   },
-   "changelog_614_fandom_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Fandom loading full-size images.",
-      "message": "سایت همیشه تصاویر موجود در گالری‌ها را با اندازه کامل بارگذاری می‌کند."
-   },
-   "changelog_614_instagram_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for right-click context menu on Instagram images.",
-      "message": "منوی کلیک راست روی تصاویر به‌درستی کار می‌کند و اجازه می‌دهد آن‌ها را در زبانه‌ای جدید باز کنید یا در زبانه فعلی ببینید."
-   },
-   "changelog_614_instagram_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for Instagram loading full-size profile pictures.",
-      "message": "سایت همیشه نسخه با اندازه کامل عکس‌های پروفایل را بارگذاری می‌کند."
-   },
-   "changelog_614_pixiv_1": {
-      "description": "Changelog entry for version 6.14, describing the fix for Pixiv image click behavior.",
-      "message": "با کلیک روی تصویر، نسخه با اندازه کامل در لایه افزونه و نه لایه سایت باز می‌شود."
-   },
-   "changelog_614_x_1": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "تصاویر گالری درست مانند تصاویر تکی کنترل‌های بهبودیافته دارند."
-   },
-   "changelog_614_x_2": {
-      "description": "Changelog entry for version 6.14, describing the fix for X loading full-size images.",
-      "message": "سایت همیشه تصاویر موجود در گالری‌ها را با اندازه کامل بارگذاری می‌کند."
-   },
-   "changelog_614_x_3": {
-      "description": "Changelog entry for version 6.14, describing the addition of enhanced controls for X gallery images.",
-      "message": "پست‌های دارای تصویر به‌صورت خودکار در نمای گالری باز می‌شوند."
-   },
-   "changelog_615_1": {
-      "description": "Changelog entry for version 6.15, introducing special support for Bilibili.",
-      "message": "پشتیبانی ویژه برای Bilibili اضافه شد. تصاویر در اندازه کامل باز می‌شوند و گالری‌ها دارای کنترل‌های بهبودیافته هستند."
-   },
-   "changelog_615_2": {
-      "description": "Changelog entry for version 6.15, describing the fix for Instagram loading full-size images.",
-      "message": "تصاویر در Instagram اکنون در اندازه کامل بارگیری می‌شوند."
-   },
-   "changelog_616_1": {
-      "description": "Changelog entry for version 6.16, describing the fix for Instagram loading images.",
-      "message": "بارگیری تصاویر در Instagram برطرف شد."
-   },
-   "changelog_617_1": {
-      "description": "Changelog entry for version 6.17, describing the fix for Instagram loading images on additional pages.",
-      "message": "بارگیری تصاویر در Instagram در صفحات اضافی برطرف شد."
-   },
-   "changelog_618_1": {
-      "description": "Changelog entry for version 6.18, describing the fix for Instagram loading images on additional pages.",
-      "message": "تصاویر Pinterest، تصاویر نمایه و بنرهای نمایه اکنون در اندازه کامل بارگیری می‌شوند."
-   },
-   "changelog_619_1": {
-      "description": "Changelog entry for version 6.19, describing the fix for opening profile and banner images on X.",
-      "message": "باز کردن تصاویر پروفایل و بنر در X اصلاح شد."
-   },
-   "changelog_619_2": {
-      "description": "Changelog entry for version 6.19, describing that X no longer automatically opens post images in an overlay.",
-      "message": "X دیگر تصاویر پست‌ها را به صورت خودکار در یک پوشش باز نمی‌کند."
-   },
-   "changelog_619_3": {
-      "description": "Changelog entry for version 6.19, describing the fix for Reddit gallery navigation with arrow keys.",
-      "message": "رفع مشکل پیمایش گالری Reddit با کلیدهای جهت‌نما."
-   },
-   "changelog_61_1": {
-      "description": "Changelog entry for version 6.1, describing the new arrow key movement feature",
-      "message": "اکنون می‌توان نما را با استفاده از کلیدهای جهت‌نما حرکت داد. کلیدها را می‌توان در تنظیمات تغییر داد."
-   },
-   "changelog_61_2": {
-      "description": "Changelog entry for version 6.1, describing the new smooth action animations toggle",
-      "message": "انیمیشن‌های نرم اقدامات اکنون می‌توانند در تنظیمات خاموش شوند."
-   },
-   "changelog_620_1": {
-      "description": "Changelog entry for version 6.20: fixed SVG sizing issues.",
-      "message": "مشکلی برطرف شد که باعث می‌شد تصاویر SVG گاهی با اندازه نادرست نمایش داده شوند."
-   },
-   "changelog_620_2": {
-      "description": "Changelog entry for version 6.20: added optional blurred image background mode.",
-      "message": "گزینه‌ای برای استفاده از تصویر محو به‌عنوان پس‌زمینه اضافه شد."
-   },
-   "changelog_620_3": {
-      "description": "Changelog entry for version 6.20: cursor now changes during middle mouse button panning.",
-      "message": "اکنون هنگام جابه‌جایی با دکمه وسط ماوس، نشانگر تغییر می‌کند."
-   },
-   "changelog_620_4": {
-      "description": "Changelog entry for version 6.20: X image overlay now closes on background click.",
-      "message": "در X، کلیک روی پس‌زمینه اکنون پوشش تصویر را می‌بندد."
-   },
-   "changelog_621_1": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size profile pictures on Instagram.",
-      "message": "بارگیری نسخه با اندازه کامل عکس‌های پروفایل در Instagram برطرف شد."
-   },
-   "changelog_621_2": {
-      "description": "Changelog entry for version 6.21, describing the fix for loading full-size images on Reddit.",
-      "message": "بارگیری نسخه با اندازه کامل تصاویر در Reddit برطرف شد."
-   },
-   "changelog_62_1": {
-      "description": "Changelog entry for version 6.2, describing the fix for downloading images on Google Photos",
-      "message": "استفاده از Shift + D برای دانلود تصاویر در Google Photos اصلاح شد."
-   },
-   "changelog_62_2": {
-      "description": "Changelog entry for version 6.2, describing the new option to invert scroll direction",
-      "message": "جهت پیمایش برای بزرگنمایی، چرخش و پیمایش عمودی/افقی اکنون می‌تواند معکوس شود."
-   },
-   "changelog_62_3": {
-      "description": "Changelog entry for version 6.2, describing the new image placement options",
-      "message": "گزینه‌های اضافی موقعیت‌یابی تصویر اضافه شد."
-   },
-   "changelog_62_4": {
-      "description": "Changelog entry for version 6.2, describing the new option to disable notification display on updates",
-      "message": "هنگام به‌روزرسانی افزونه اکنون اعلانی نمایش داده می‌شود. این قابل خاموش کردن است."
-   },
-   "changelog_63_1": {
-      "description": "Changelog entry for version 6.3, describing the new option to keep the image positioned and inside the browser window",
-      "message": "گزینه‌ای برای حفظ موقعیت تصویر و داخل پنجره مرورگر اضافه شد."
-   },
-   "changelog_64_1": {
-      "description": "Changelog entry for version 6.4, describing the new zoom and rotation controls using keyboard keys",
-      "message": "اکنون می‌توان تصاویر را با فشردن کلیدهای + و - بزرگ‌نمایی کرد. نگه داشتن Shift هنگام فشردن این کلیدها تصویر را می‌چرخاند. Ctrl و Shift را برای چرخش دقیق‌تر نگه دارید."
-   },
-   "changelog_64_2": {
-      "description": "Changelog entry for version 6.4, describing the new control to show a checkered background",
-      "message": "کنترل نمایش پس‌زمینه شطرنجی اضافه شد."
-   },
-   "changelog_64_3": {
-      "description": "Changelog entry for version 6.4, describing the fix for the Alt key behavior",
-      "message": "فشردن کلید Alt دیگر باعث از دست دادن فوکوس تب نمی‌شود."
-   },
-   "changelog_64_4": {
-      "description": "Changelog entry for version 6.4, describing the improvements to image behavior on click.",
-      "message": "بهبودهایی در رفتار تصویر هنگام کلیک."
-   },
-   "changelog_64_5": {
-      "description": "Changelog entry for version 6.4, describing the support for additional image gallery sites.",
-      "message": "پشتیبانی از سایت‌های گالری تصویر اضافی."
-   },
-   "changelog_65_1": {
-      "description": "Changelog entry for version 6.5, describing the new update notification behavior",
-      "message": "نمایش اعلان به‌روزرسانی فقط در صفحات بهبود یافته و فقط هنگام به‌روزرسانی."
-   },
-   "changelog_66_1": {
-      "description": "Changelog entry for version 6.6, describing the fix for copying text after closing the image overlay",
-      "message": "مشکل کپی متن پس از بستن پوشش تصویر برطرف شد."
-   },
-   "changelog_67_1": {
-      "description": "Changelog entry for version 6.7, describing the fix for loading full size images on Reddit",
-      "message": "تصاویر در Reddit اکنون همیشه با اندازه کامل بارگذاری می‌شوند."
-   },
-   "changelog_68_1": {
-      "description": "Changelog entry for version 6.8, describing the new arrow key navigation feature in Reddit galleries.",
-      "message": "ناوبری با کلیدهای جهت‌دار در گالری‌های Reddit فعال شد."
-   },
-   "changelog_68_2": {
-      "description": "Changelog entry for version 6.8, describing the new feature to enhance SVG images.",
-      "message": "بهبود تصاویر SVG فعال شد."
-   },
-   "changelog_68_3": {
-      "description": "Changelog entry for version 6.8, describing the fix for viewing image in current tab not working in certain cases.",
-      "message": "مشاهده تصویر در تب فعلی که در موارد خاصی کار نمی‌کرد برطرف شد."
-   },
-   "changelog_69_1": {
-      "description": "Changelog entry for version 6.9, describing the new key remapping feature for closing the image overlay.",
-      "message": "تغییر تخصیص کلید برای بستن پوشش تصویر فعال شد."
-   },
-   "changelog_haveAnIdea": {
-      "description": "Asking users if they have an idea for the next update",
-      "message": "ایده‌ای برای به‌روزرسانی بعدی دارید؟"
-   },
-   "changelog_letMeKnow": {
-      "description": "Link to let the user provide feedback or suggestions",
-      "message": "به من اطلاع دهید!"
-   },
-   "changelog_showNotificationOnUpdate": {
-      "description": "Option to show a notification when the extension is updated",
-      "message": "نمایش اعلان هنگام به‌روزرسانی افزونه"
-   },
-   "changelog_version": {
-      "description": "Label for a version in the changelog, where $VERSION$ is replaced with the actual version number",
-      "message": "نسخه $VERSION$",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "1.0.0"
-         }
-      }
-   },
-   "contact_chromeWebStore": {
-      "description": "Link to the Chrome Web Store support page",
-      "message": "صفحه Chrome Web Store"
-   },
-   "contact_feedback": {
-      "description": "Message telling users how to contact the developers with suggestions or issues. Will be followed by a list of contact methods.",
-      "message": "در وب‌سایت خاصی مشکل دارید؟ پیشنهادی برای ویژگی جدید یا بازخورد کلی دارید؟ لطفاً به ما اطلاع دهید! می‌توانید از طریق موارد زیر با ما تماس بگیرید:"
-   },
-   "contact_feedbackForm": {
-      "description": "Link to the feedback form",
-      "message": "فرم بازخورد"
-   },
    "content_altDrag": {
       "description": "Popup message telling the user what to do to keep the default browser behavior when dragging the image out of the browser window.",
       "message": "هنگام کشیدن تصویر به خارج از پنجره، Alt را نگه دارید تا رفتار پیش‌فرض مرورگر حفظ شود."
@@ -285,20 +43,6 @@
       "description": "Pre-text for the review section in the review modal",
       "message": "❤️ دوستش دارید؟ "
    },
-   "content_updated_message": {
-      "description": "Popup message telling the user that the extension has been updated. $VERSION$ is a placeholder for the new version number.",
-      "message": "Enhanced Image Viewer به نسخه $VERSION$ به‌روزرسانی شد.",
-      "placeholders": {
-         "VERSION": {
-            "content": "$1",
-            "example": "6.2"
-         }
-      }
-   },
-   "content_updated_seeWhatsNew": {
-      "description": "Button to open the changelog page",
-      "message": "مشاهده تغییرات جدید"
-   },
    "content_worksOn": {
       "description": "Popup message shown to the user when they visit a site for which the extension has special support. $SITE$ is a placeholder for the site name or type of images.",
       "message": "Enhanced Image Viewer همچنین $SITE$ را بهبود می‌بخشد!",
@@ -316,10 +60,6 @@
    "content_worksOn_danbooru": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Danbooru images!'",
       "message": "تصاویر Danbooru"
-   },
-   "content_worksOn_disable": {
-      "description": "Text telling the user that special support for the current site can be disabled in extension settings",
-      "message": "این قابلیت را می‌توان در تنظیمات افزونه غیرفعال کرد."
    },
    "content_worksOn_fandom": {
       "description": "Used as a placeholder in the content_worksOn message. The full message would read 'Enhanced Image Viewer also improves Fandom images!'",
@@ -388,18 +128,6 @@
    "manifest_name": {
       "description": "Extension name to be shown on the Chrome Web Store",
       "message": "Enhanced Image Viewer"
-   },
-   "menu_changelog": {
-      "description": "Menu item to open the extension changelog",
-      "message": "گزارش تغییرات"
-   },
-   "menu_contact": {
-      "description": "Menu item to open the contact information",
-      "message": "تماس"
-   },
-   "menu_settings": {
-      "description": "Menu item to open the extension settings",
-      "message": "تنظیمات"
    },
    "menu_title": {
       "description": "Title for the extension menu",
@@ -580,10 +308,6 @@
    "settings_preferences_enhanceImages_imageHostingSites": {
       "description": "Option to enhance images on image hosting sites",
       "message": "سایت‌های میزبانی تصویر"
-   },
-   "settings_preferences_enhanceImages_reddit": {
-      "description": "Option to enhance images on Reddit",
-      "message": "Reddit"
    },
    "settings_preferences_enhanceImages_showNsfw": {
       "description": "Button to show options for NSFW sites",

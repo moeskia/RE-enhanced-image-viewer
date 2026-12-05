@@ -483,25 +483,6 @@ body {
   border-radius: 10px;
 }
 
-.tabs {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  font-size: 18px;
-  font-weight: 500;
-}
-
-.tab {
-  text-decoration: none;
-  padding: 4px 10px;
-  border-radius: 5px;
-}
-
-.tab.active {
-  color: #510925;
-  background: #FFE6A5;
-}
-
 .heading {
   font-weight: 500;
   color: #FFE6A5;
@@ -590,5 +571,3 @@ p {
 .position-cell input[type=radio] {
   margin-bottom: 4px;
 }
-
-/*# sourceMappingURL=options.css.map */
