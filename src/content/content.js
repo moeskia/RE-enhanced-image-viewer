@@ -393,7 +393,7 @@
     const imagesEnhanced = (stored.imagesEnhanced | 0) + 1;
 
     if (stored.reviewModalShown !== true && imagesEnhanced >= REVIEW_MODAL_THRESHOLD) {
-      injectStyleSheet('show-review-modal.css');
+      injectStyleSheet('src/content/show-review-modal.css');
       appendToBody(buildReviewModal());
       await setStored({ imagesEnhanced, reviewModalShown: true });
       return;
@@ -1745,7 +1745,7 @@
     if (!isSiteEnabled(settings.redditEmbeddedEnhance)) return;
 
     showWorksOnNotification('redditNotificationDismissed', 'content_worksOn_reddit');
-    injectStyleSheet('run-embedded-enhance-reddit.css');
+    injectStyleSheet('src/content/run-embedded-enhance-reddit.css');
 
     const isMediaPage = url.startsWith('https://www.reddit.com/media') || url.startsWith('https://sh.reddit.com/media');
     if (isMediaPage) {
@@ -1969,7 +1969,7 @@
       }
     }
 
-    injectStyleSheet('run-embedded-enhance-fandom.css');
+    injectStyleSheet('src/content/run-embedded-enhance-fandom.css');
   }
 
   /* ================================================================ */
@@ -2010,7 +2010,7 @@
     if (!isSiteEnabled(settings.xEmbeddedEnhance)) return;
 
     showWorksOnNotification('xNotificationDismissed', 'content_worksOn_x');
-    injectStyleSheet('run-embedded-enhance-x.css');
+    injectStyleSheet('src/content/run-embedded-enhance-x.css');
 
     const primary = queryAll("div[aria-label='Image'] img[alt='Image'][draggable='true']:not(.eiv-original-image)");
     const linked = queryAll("a div[aria-label='Image'] img[alt='Image'][draggable='true']");

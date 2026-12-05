@@ -19,9 +19,9 @@ const DEFAULT_SETTINGS = EIV_DEFAULT_SETTINGS;
 const MENU_ITEM_VIEW_IN_CURRENT_TAB = 'viewInCurrentTab';
 const MENU_ITEM_OPEN_IN_CURRENT_TAB = 'openInCurrentTab';
 
-const VIEWER_PAGE = 'enhanced-image-viewer.html';
-const TUTORIAL_PAGE = 'enhanced-image-viewer-tutorial.html';
-const CONTENT_SCRIPT = 'content.js';
+const VIEWER_PAGE = 'src/viewer/viewer.html';
+const TUTORIAL_PAGE = 'src/tutorial/tutorial.html';
+const CONTENT_SCRIPT = 'src/content/content.js';
 
 /* ------------------------------------------------------------------ */
 /* Small helpers                                                       */
@@ -372,7 +372,7 @@ const UNSCRIPTABLE_ERRORS = [
 function injectContentScript(tabId) {
   return new Promise((resolve) => {
     chrome.scripting.executeScript(
-      { target: { tabId }, files: ['defaults.js', CONTENT_SCRIPT] },
+      { target: { tabId }, files: ['src/defaults.js', CONTENT_SCRIPT] },
       () => {
         if (chrome.runtime.lastError) {
           const text = chrome.runtime.lastError.message || '';
@@ -422,7 +422,7 @@ function injectIntoAllTabs() {
         if (tab.id === undefined) continue;
         if (isBrowserInternalUrl(tab.url)) continue;
         chrome.scripting.executeScript(
-          { target: { tabId: tab.id }, files: ['defaults.js', CONTENT_SCRIPT] },
+          { target: { tabId: tab.id }, files: ['src/defaults.js', CONTENT_SCRIPT] },
           () => {
             if (chrome.runtime.lastError) {
               console.error(

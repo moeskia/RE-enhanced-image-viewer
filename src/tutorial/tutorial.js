@@ -31,11 +31,11 @@
   function browserDemo(imageClass, imageStyle) {
     const image = el('img', {
       className: imageClass ? 'browser-window-image ' + imageClass : 'browser-window-image',
-      attrs: { src: 'tutorial.jpg' },
+      attrs: { src: 'images/tutorial.jpg' },
       style: imageStyle,
     });
     return el('div', { className: 'browser' }, [
-      el('img', { className: 'browser-bar', attrs: { src: 'chrome-window-transparent.png' } }),
+      el('img', { className: 'browser-bar', attrs: { src: 'images/chrome-window-transparent.png' } }),
       el('div', { className: 'browser-window' }, [image]),
     ]);
   }
@@ -60,7 +60,7 @@
     return el('a', {
       className: 'button-next',
       text: t('tutorial_settings'),
-      attrs: { href: 'options.html' },
+      attrs: { href: '../options/options.html' },
     });
   }
 
@@ -72,37 +72,37 @@
     () => ({
       description: [paragraph(t('tutorial_zoom'))],
       browser: browserDemo('zoom'),
-      icons: [icon('scroll.png')],
+      icons: [icon('images/scroll.png')],
       buttons: [buttonPrevious(() => go(0)), buttonNext(() => go(2))],
     }),
     () => ({
       description: [paragraph(t('tutorial_pan'))],
       browser: browserDemo('pan'),
-      icons: [icon('left-click-move.png')],
+      icons: [icon('images/left-click-move.png')],
       buttons: [buttonPrevious(() => go(1)), buttonNext(() => go(3))],
     }),
     () => ({
       description: [paragraph(t('tutorial_scrollVertically'))],
       browser: browserDemo('scroll-vertically'),
-      icons: [icon('ctrl.png'), icon('scroll.png')],
+      icons: [icon('images/ctrl.png'), icon('images/scroll.png')],
       buttons: [buttonPrevious(() => go(2)), buttonNext(() => go(4))],
     }),
     () => ({
       description: [paragraph(t('tutorial_scrollHorizontally'))],
       browser: browserDemo('scroll-horizontally'),
-      icons: [icon('shift.png'), icon('scroll.png')],
+      icons: [icon('images/shift.png'), icon('images/scroll.png')],
       buttons: [buttonPrevious(() => go(3)), buttonNext(() => go(5))],
     }),
     () => ({
       description: [paragraph(t('tutorial_resetZoom'))],
       browser: browserDemo('reset-zoom'),
-      icons: [icon('left-click.png')],
+      icons: [icon('images/left-click.png')],
       buttons: [buttonPrevious(() => go(4)), buttonNext(() => go(6))],
     }),
     () => ({
       description: [paragraph(t('tutorial_rotate'))],
       browser: browserDemo('rotate'),
-      icons: [icon('alt.png'), icon('scroll.png')],
+      icons: [icon('images/alt.png'), icon('images/scroll.png')],
       buttons: [buttonPrevious(() => go(5)), buttonNext(() => go(7))],
     }),
     () => ({
@@ -110,15 +110,15 @@
       browser: (() => {
         const image = el('img', {
           className: 'browser-window-image',
-          attrs: { src: 'options.png' },
+          attrs: { src: 'images/options.png' },
           style: 'width: 100%; height: auto;',
         });
         return el('div', { className: 'browser' }, [
-          el('img', { className: 'browser-bar', attrs: { src: 'chrome-window-transparent.png' } }),
+          el('img', { className: 'browser-bar', attrs: { src: 'images/chrome-window-transparent.png' } }),
           el('div', { className: 'browser-window' }, [image]),
         ]);
       })(),
-      icons: [icon('settings.png')],
+      icons: [icon('images/settings.png')],
       buttons: [buttonPrevious(() => go(6)), buttonSettings()],
     }),
   ];

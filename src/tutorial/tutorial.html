@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- height: 100% is needed because transform doesn't adjust image size effect on overflow and scrollbars. -->
+<html style="height: 100%;">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, minimum-scale=0.1">
+
+    <link href="../fonts/dm-sans.css" rel="stylesheet">
+    <link href="tutorial.css" rel="stylesheet">
+
+    <!-- Prefetch instruction icons. -->
+    <link rel="prefetch" href="images/ctrl.png">
+    <link rel="prefetch" href="images/shift.png">
+    <link rel="prefetch" href="images/alt.png">
+    <link rel="prefetch" href="images/scroll.png">
+    <link rel="prefetch" href="images/left-click.png">
+    <link rel="prefetch" href="images/left-click-move.png">
+    <link rel="prefetch" href="images/settings.png">
+
+    <!-- Prefetch tutorial image. -->
+    <link rel="preload" href="images/tutorial.jpg" as="image">
+
+    <script src="../defaults.js" defer></script>
+    <script src="../content/content.js" defer></script>
+    <script src="tutorial.js" defer></script>
+</head>
+
+<body style="background-color: #0e0e0e;">
+    <img id="eiv-image-tutorial" src="images/tutorial.jpg">
+</body>
+
+</html>

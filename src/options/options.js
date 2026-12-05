@@ -370,7 +370,7 @@
 
   function titleBar() {
     return el('h1', { className: 'title' }, [
-      el('img', { attrs: { src: 'icons/icon64.png' } }),
+      el('img', { attrs: { src: '/icons/icon64.png' } }),
       document.createTextNode(t('menu_title')),
     ]);
   }

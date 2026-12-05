@@ -6,13 +6,13 @@
     "default_title": "Enhanced Image Viewer"
   },
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "src/background.js"
   },
   "content_scripts": [
     {
       "js": [
-        "defaults.js",
-        "content.js"
+        "src/defaults.js",
+        "src/content/content.js"
       ],
       "matches": [
         "<all_urls>"
@@ -46,7 +46,7 @@
   "name": "__MSG_manifest_name__",
   "options_ui": {
     "open_in_tab": true,
-    "page": "options.html"
+    "page": "src/options/options.html"
   },
   "permissions": [
     "contextMenus",
@@ -62,7 +62,7 @@
         "<all_urls>"
       ],
       "resources": [
-        "show-review-modal.css"
+        "src/content/show-review-modal.css"
       ]
     },
     {
@@ -70,7 +70,7 @@
         "https://*.reddit.com/*"
       ],
       "resources": [
-        "run-embedded-enhance-reddit.css"
+        "src/content/run-embedded-enhance-reddit.css"
       ]
     },
     {
@@ -78,7 +78,7 @@
         "https://*.fandom.com/*"
       ],
       "resources": [
-        "run-embedded-enhance-fandom.css"
+        "src/content/run-embedded-enhance-fandom.css"
       ]
     },
     {
@@ -86,7 +86,7 @@
         "https://x.com/*"
       ],
       "resources": [
-        "run-embedded-enhance-x.css"
+        "src/content/run-embedded-enhance-x.css"
       ]
     }
   ]
