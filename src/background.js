@@ -100,7 +100,7 @@ chrome.storage.onChanged.addListener((changes, area) => {
 /* ------------------------------------------------------------------ */
 
 function openImageInCurrentTab(tabId, srcUrl) {
-  if (srcUrl.startsWith('data:image') || srcUrl.startsWith('blob:')) openViewerForBlobOrDataUrl(tabId, srcUrl);
+  if (srcUrl.startsWith('data:image') || srcUrl.startsWith('blob:')) openViewerPage(tabId, srcUrl);
   else updateTabUrl(tabId, srcUrl, 'Error opening image in current tab');
 }
 
@@ -166,7 +166,7 @@ function openOptionsPage() {
   });
 }
 
-function openViewerForBlobOrDataUrl(tabId, url) {
+function openViewerPage(tabId, url) {
   if (!url) return;
   updateTabUrl(
     tabId,
@@ -182,7 +182,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     const tab = sender && sender.tab;
     const tabId = tab && tab.id;
     if (tabId !== undefined) {
-      openViewerForBlobOrDataUrl(tabId, tab.url || (sender && sender.url) || '');
+      openViewerPage(tabId, tab.url || (sender && sender.url) || '');
     }
     sendResponse(true);
     return false;
@@ -239,6 +239,13 @@ chrome.webNavigation.onBeforeNavigate.addListener((details) => {
   if (details.frameId !== 0) return;
   const url = details.url;
 
+  // Redirect before the request starts: letting the SVG document load first renders it raw for a moment.
+  // SVGs served without an .svg path are still redirected by the content script once they load.
+  if (/\.svg$/i.test(new URL(url).pathname)) {
+    openViewerPage(details.tabId, url);
+    return;
+  }
+
   const photos = url.match(GOOGLE_PHOTOS_REGEX);
   if (photos && photos.length === 2 && !url.includes('=s0-d-I')) {
     const fullSize = 'https://photos.fife.usercontent.google.com/pw/' + photos[1] + '=s0';
@@ -266,6 +273,7 @@ chrome.webNavigation.onBeforeNavigate.addListener((details) => {
     { hostEquals: 'lh3.googleusercontent.com' },
     { hostSuffix: '.hdslb.com' },
     { hostEquals: 'pic.bstarstatic.com' },
+    { schemes: ['http', 'https'], pathSuffix: '.svg' },
   ],
 });
 
@@ -282,7 +290,7 @@ chrome.webNavigation.onCommitted.addListener((details) => {
       .then((response) => response.blob())
       .then((blob) => {
         if ((blob.type || '').startsWith('image')) {
-          openViewerForBlobOrDataUrl(details.tabId, url);
+          openViewerPage(details.tabId, url);
         }
       })
       .catch(logError('Error fetching blob url'));
@@ -290,7 +298,7 @@ chrome.webNavigation.onCommitted.addListener((details) => {
   }
 
   if (url.startsWith('data:image')) {
-    openViewerForBlobOrDataUrl(details.tabId, url);
+    openViewerPage(details.tabId, url);
   }
 }, { url: [{ schemes: ['blob', 'data'] }] });
 

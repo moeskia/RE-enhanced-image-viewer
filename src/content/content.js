@@ -317,6 +317,9 @@
     let resizeTimer = 0;
     let savedCssText = '';
 
+    // Untransformed until initialize() finishes (SVGs also await a fetch), so it would flash at natural size.
+    image.style.visibility = 'hidden';
+
     /* ---------------- geometry ---------------- */
 
     const containerRect = () => container.getBoundingClientRect();
@@ -963,7 +966,8 @@
 
     async function resolveSvgIntrinsicSize(src) {
       try {
-        const response = await fetch(src);
+        // After the image has loaded, so this is served from the HTTP cache instead of a second download.
+        const response = await fetch(src, { cache: 'force-cache' });
         if (response.status !== 200) {
           console.error('Got non-200 status when fetching SVG source | Url: ' + src + ' | Status: ' + response.status);
           return null;
@@ -1075,6 +1079,7 @@
       setTransformImmediate(identity);
       setTransformImmediate(applyStartZoom(identity));
       clampToViewport();
+      image.style.visibility = '';
 
       registerEvents();
 
@@ -1085,6 +1090,7 @@
     return {
       destroy() {
         destroyed = true;
+        image.style.visibility = '';
         for (const detach of listeners) detach();
         listeners.length = 0;
         if (animationFrame) cancelAnimationFrame(animationFrame);
