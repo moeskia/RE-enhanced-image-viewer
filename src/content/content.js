@@ -285,6 +285,8 @@
     const state = {
       intrinsicSize: { width: 0, height: 0 },
       adjustAfterResize: true,
+      // Set once the user pans; rotate/zoom then keep the image where it is instead of snapping to options.position.
+      moved: false,
       animationInProgress: null,
       panning: {
         distanceMoved: 0,
@@ -543,6 +545,7 @@
       const leftAtZero = width / 2 - state.intrinsicSize.width / 2;
 
       const transform = parseTransform(image);
+      if (!moveFreely) state.moved = false;
 
       const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
 
@@ -610,15 +613,16 @@
 
     function rotateBy(degrees, anchorEvent) {
       const current = targetTransform();
-      changeTransform({ ...current, rotate: current.rotate + degrees }, anchorEvent);
+      changeTransform({ ...current, rotate: current.rotate + degrees }, anchorEvent, state.moved);
     }
 
     function zoomBy(factor, anchorEvent) {
       const current = targetTransform();
-      changeTransform({ ...current, scaleX: current.scaleX * factor, scaleY: current.scaleY * factor }, anchorEvent);
+      changeTransform({ ...current, scaleX: current.scaleX * factor, scaleY: current.scaleY * factor }, anchorEvent, state.moved);
     }
 
     function translateBy(dx, dy) {
+      state.moved = true;
       const current = targetTransform();
       changeTransform({ ...current, translateX: current.translateX + dx, translateY: current.translateY + dy }, null, true);
     }
@@ -683,6 +687,7 @@
         translateY: transform.translateY - panDelta.y,
       });
       panDelta = { x: 0, y: 0 };
+      state.moved = true;
       if (options.keepInsideViewport) clampToViewport(true);
       state.adjustAfterResize = false;
     }
@@ -751,6 +756,7 @@
         translateX: transform.translateX - moveX,
         translateY: transform.translateY - moveY,
       });
+      state.moved = true;
       if (options.keepInsideViewport) clampToViewport(true);
       middleFrame = requestAnimationFrame(runMiddleButtonPanning);
     }
